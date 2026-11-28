@@ -1241,6 +1241,7 @@
 - <img src='https://icon.horse/icon/www.nordnet.se' width='16'/> [Nordnet](https://www.nordnet.se/security-disclosure) 🏅
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [NordVPN](https://hackerone.com/nordsecurity) 💰
 - <img src='https://icon.horse/icon/www.northseaport.com' width='16'/> [North Sea Port](https://www.northseaport.com/responsible-disclosure) 🏅
+- <img src='https://icon.horse/icon/northern.tech' width='16'/> [Northern.tech](https://northern.tech) 💰
 - <img src='https://icon.horse/icon/www.northwesternmutual.com' width='16'/> [Northwestern Mutual](https://www.northwesternmutual.com/responsible-disclosure-policy/) 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Northwestern Mutual - Public Bug Bounty](https://bugcrowd.com/engagements/northwestern-mutual-mbb-og) 💰
 - <img src='https://icon.horse/icon/over.nos.nl' width='16'/> [NOS](https://over.nos.nl/organisatie/regelgeving/) 💰
