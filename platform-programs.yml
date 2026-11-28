@@ -1836,6 +1836,29 @@ companies:
   rewards:
   - '*bounty'
   max_payout: 50000.0
+- company: Aspira VDP
+  url: https://www.intigriti.com/programs/aspira/aspiravdp/detail
+  handle: aspiravdp
+  contact: https://www.intigriti.com/programs/aspira/aspiravdp/detail
+  rewards: []
+  currency: USD
+  domains:
+  - albertarelm.com
+  - app.fireflyreservations.com
+  - aspirafocus.com
+  - campitks.com
+  - campitks.gov
+  - can-psapi-rest.reserveamerica.com
+  - larimercamping.com
+  - licenses.wildlife.ca.gov
+  - parks.saskatchewan.ca
+  - peiprovincialparks.ca
+  - psapi-rest.reserveamerica.com
+  - reserveamerica.com
+  - saskatchewanhal.ca
+  - shop.albertaparks.ca
+  - utahdraws.com
+  - vtstateparks-visit.com
 - company: Assa Abloy Americas
   url: http://www.assaabloy.com
   handle: assa_abloy_americas
@@ -2884,18 +2907,19 @@ companies:
   - '*recognition'
   managed: false
   domains:
-  - addons.mozilla.org
-  - addons.opera.com
   - api.bitwarden.com
   - bitwarden.com
   - com.8bit.bitwarden
   - com.bitwarden.authenticator
   - com.x8bit.bitwarden
-  - github.com
+  - community.bitwarden.com
+  - contributing.bitwarden.com
   - help.bitwarden.com
   - identity.bitwarden.com
-  - npmjs.com
-  - safari-extensions.apple.com
+  - passkeyindex.io
+  - scim.bitwarden.com
+  - send.bitwarden.com
+  - sso.bitwarden.com
   - vault.bitwarden.com
 - company: Bizmerlin
   url: https://www.bizmerlin.com/responsible-disclosure-policy/
@@ -5769,7 +5793,7 @@ companies:
   handle: dailypay_vdp
   contact: https://hackerone.com/dailypay_vdp
   rewards: []
-  managed: true
+  managed: false
   domains:
   - api.dailypay.com
   - api.dpfriday.com
@@ -5828,7 +5852,7 @@ companies:
   domains:
   - apps.apple.com
   - m.dana.id
-  - mgs-gw.dana.id
+  - mgs-gw.m.dana.id
   - play.google.com
 - company: Danske Bank
   url: https://danskebank.com/responsible-disclosure
@@ -7775,14 +7799,9 @@ companies:
   safe_harbor: full
   max_payout: 15000.0
   domains:
-  - com.etoro.openbook
+  - com.etoro.etoroplus
   - com.etoro.wallet
-  - delta.app
   - etoro.com
-  - etoropartners.com
-  - etorox.com
-  - io.getdelta.android
-  - io.getdelta.ios
 - company: etsi.org
   url: https://www.etsi.org/standards/coordinated-vulnerability-disclosure
   contact: mailto:ETSI_CVD@etsi.org
@@ -9234,6 +9253,17 @@ companies:
   contact: mailto:security@ea-foundation.org
   rewards: []
   safe_harbor: full
+- company: GCash Vulnerability Disclosure
+  url: https://gcash.com/
+  handle: gcash_vdp
+  contact: https://hackerone.com/gcash_vdp
+  rewards: []
+  managed: false
+  domains:
+  - fuselending.com
+  - gcash.com
+  - mynt.com.ph
+  - mynt.xyz
 - company: gchq.gov.uk
   url: https://www.ncsc.gov.uk/information/vulnerability-reporting
   contact: https://www.ncsc.gov.uk/vulnerability-reporting
@@ -10228,9 +10258,11 @@ companies:
   domains:
   - account.api.here.com
   - account.here.com
+  - api.naksha.here.com
   - data.api.platform.here.com
   - here.com
   - hereapi.com
+  - interactive.data.api.platform.here.com
   - listing.here.com
   - mapcreator.here.com
   - metrics.platform.here.com
@@ -11063,7 +11095,7 @@ companies:
   - '*bounty'
   - '*recognition'
   managed: true
-  safe_harbor: full
+  safe_harbor: partial
   max_payout: 10000.0
   domains:
   - apis.indeed.com
@@ -11756,7 +11788,7 @@ companies:
   - '*bounty'
   - '*recognition'
   managed: true
-  safe_harbor: full
+  safe_harbor: partial
   max_payout: 4500.0
   domains:
   - apps.apple.com
@@ -12364,6 +12396,7 @@ companies:
   managed: true
   domains:
   - apps.apple.com
+  - atlantichealthvirtualcare.org
   - csconnect.org
   - hhc247.org
   - hmh247.org
@@ -12373,8 +12406,11 @@ companies:
   - northwellprimarycarenow.com
   - novanthealthvirtualprimarycare.org
   - org.hartfordhealthcare.hhc247
+  - patientgpt.pennmedicine.k-test.connect-visit.com
   - pennmedicine.connect-visit.com
+  - pennmedicine.k-test.connect-visit.com
   - primarycareondemand.mayoclinic.org
+  - uvahealthpcod.org
 - company: Kiln (dApp/Infra)
   url: https://immunefi.com/bug-bounty/kiln-webapp/
   contact: https://immunefi.com/bug-bounty/kiln-webapp/
@@ -15911,6 +15947,16 @@ companies:
   url: https://hackerone.com/nori_e1xxl?view_policy=true
   contact: mailto:security@nori.com
   rewards: []
+- company: Northern.tech
+  url: https://northern.tech
+  handle: northerntechhq
+  contact: https://hackerone.com/northerntechhq
+  rewards:
+  - '*bounty'
+  managed: false
+  domains:
+  - github.com
+  - staging.hosted.mender.io
 - company: Northwestern Mutual
   url: https://www.northwesternmutual.com/responsible-disclosure-policy/
   contact: mailto:security@northwesternmutual.com
@@ -16023,6 +16069,7 @@ companies:
   - nu.com.co
   - nu.com.mx
   - nubank.com.br
+  - nubank.world
   - nuinvest.com.br
 - company: Nucla
   url: https://www.federacy.com/nucla
@@ -16309,7 +16356,7 @@ companies:
   - '*bounty'
   - '*recognition'
   managed: true
-  safe_harbor: full
+  safe_harbor: partial
   max_payout: 75000.0
   domains:
   - app.scaleft.com
@@ -18192,15 +18239,21 @@ companies:
   min_payout: 100.0
   currency: EUR
   domains:
+  - admin.postikuori.posti.fi
   - api.posti.fi
+  - api.postikuori.posti.fi
   - auth-service.posti.fi
   - cdn.posti.fi
+  - cms.postikuori.posti.fi
   - connect.posti.fi
   - console.posti.com
   - developer.posti.com
   - elma.elma.fi
+  - etavarasto.posti.fi
   - fi.itella.posti.android
   - gateway.posti.fi
+  - iam.postikuori.posti.fi
+  - iamapp.postikuori.posti.fi
   - id.posti.fi
   - jakelu.posti.fi
   - kontakti.posti.fi
@@ -18211,12 +18264,6 @@ companies:
   - my.smartposti.lt
   - my.smartposti.lv
   - netposti.fi
-  - nextshipping.posti.fi
-  - oma.posti.fi
-  - orgadmin-ext.prd.account.posticloud.fi
-  - partnerselfservice.posti.fi
-  - picc.posti.fi
-  - posti.com
 - company: Postman
   url: https://www.postman.com/security/vulnerability-reporting/
   contact: mailto:security@postman.com
@@ -18395,7 +18442,7 @@ companies:
   contact: https://yeswehack.com/programs/programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd
   rewards:
   - '*bounty'
-  max_payout: 3000.0
+  max_payout: 2000.0
   domains:
   - auth-ywh.it.authentification.si.gouv.qc.ca
   - cyber.gouv.qc.ca
@@ -20217,7 +20264,7 @@ companies:
   - '*bounty'
   - '*recognition'
   managed: true
-  safe_harbor: full
+  safe_harbor: partial
   max_payout: 10000.0
   domains:
   - aips-internal.com
@@ -21364,7 +21411,7 @@ companies:
   - '*bounty'
   - '*recognition'
   managed: true
-  safe_harbor: full
+  safe_harbor: partial
   max_payout: 18000.0
   domains:
   - square.com
@@ -22390,9 +22437,7 @@ companies:
   - '*bounty'
   max_payout: 6000.0
   domains:
-  - api-app.telenor.se
   - api.vimla.se
-  - apis.telenor.se
   - bredbandsbolaget.se
   - europolitan.se
   - foretagsportalen.telenor.se
@@ -22652,6 +22697,8 @@ companies:
   managed: true
   safe_harbor: full
   max_payout: 1500.0
+  domains:
+  - marketplace.atlassian.com
 - company: The Pokémon Company
   url: https://www.pokemon.com/us/vulnerability-disclosure-program/
   contact: https://www.pokemon.com/us/vulnerability-disclosure-program/
@@ -22714,6 +22761,7 @@ companies:
   managed: true
   domains:
   - abcspotdepot.com
+  - debut.disney.com
   - disneyauditions.com
   - disneyland.disney.go.com
   - disneyplus.link
@@ -23890,7 +23938,6 @@ companies:
   - '*bounty'
   managed: true
   domains:
-  - accountshomolog.acesso.io
   - api.humantoken.unico.app
   - backend-sdk.prod.private.unico.run
   - backend-sdk.uat.private.unico.run
@@ -23898,14 +23945,7 @@ companies:
   - dashboard.unico.app
   - developer.unico.io
   - humantoken.unico.app
-  - idcash-uat.unico.io
-  - identityhomolog.acesso.io
-  - idpay-uat.unico.io
-  - issuer.idpay-uat.unico.io
   - sdk-h1.unico.io
-  - secure.unico.io
-  - uat.unico.app
-  - unico.io
 - company: Unikrn
   url: https://hackerone.com/unikrn
   contact: https://hackerone.com/unikrn
