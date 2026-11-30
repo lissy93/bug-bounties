@@ -1358,6 +1358,26 @@ companies:
   standards:
   - Dutch NCSC guidelines
 
+- company: Danfoss
+  url: https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/
+  contact: mailto:security@danfoss.com
+  rewards:
+  - '*recognition'
+  program_type: vdp
+  status: active
+  allows_disclosure: true
+  pgp_key: https://file.danfoss.com/download/dgit/security/Danfoss_PSIRT_0x905E5A79_public.asc
+  description: Danfoss takes vulnerability reports on any of its products and services, whatever their lifecycle status, through a form on its site or by email (PGP key available). Anonymous reports are accepted, but Danfoss can't keep you updated on them. Confirmed issues get a fix planned by severity and a security advisory once resolved, and reporters who opt in are credited in the Hall of Thanks. No service disruption, no high-intensity or invasive scanning, and no going public before an agreed timeline.
+  excluded_methods:
+  - dos
+  - automated_scanning
+  out_of_scope:
+  - Products or services licensed or transferred to a third party by Danfoss
+  - Security incidents or attacks
+  - Technical support requests
+  hall_of_fame_url: https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/hall-of-thanks/
+  reporting_url: https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/report-a-vulnerability/
+
 - company: Darktrace
   url: https://www.darktrace.com/legal/vulnerability-disclosure-policy
   contact: mailto:vulnerability-disclosure@darktrace.com
