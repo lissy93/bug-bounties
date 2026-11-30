@@ -469,6 +469,7 @@
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [Dailymotion public bug bounty](https://yeswehack.com/programs/dailymotion-public-bug-bounty) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Daimo Pay](https://immunefi.com/bug-bounty/daimo-pay/) 💰
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [DANA Bug Bounty Program](https://yeswehack.com/programs/dana-bug-bounty-program) 💰
+- <img src='https://icon.horse/icon/www.danfoss.com' width='16'/> [Danfoss](https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/) 🏅
 - <img src='https://icon.horse/icon/danskebank.com' width='16'/> [Danske Bank](https://danskebank.com/responsible-disclosure) 💰
 - <img src='https://icon.horse/icon/www.darktrace.com' width='16'/> [Darktrace](https://www.darktrace.com/legal/vulnerability-disclosure-policy) 🏅
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Dashlane](https://hackerone.com/dashlane) 💰 🏅
