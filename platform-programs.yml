@@ -5310,6 +5310,39 @@ companies:
   contact: https://hackerone.com/cornershop
   rewards:
   - '*bounty'
+- company: Corporate Tools
+  url: http://corporatetools.com
+  handle: corporatetools
+  contact: https://hackerone.com/corporatetools
+  rewards:
+  - '*bounty'
+  managed: false
+  domains:
+  - 2fa-enroll.corporatetools.com
+  - accounts.epik.com
+  - accounts.northwestregisteredagent.com
+  - accounts.registeredagentsinc.com
+  - adm.epik.com
+  - agentprocessing.com
+  - alpha.kc.epik.com
+  - alpha2.kc.epik.com
+  - api-authed.epik.com
+  - api.agentprocessing.com
+  - api.corporatetools.com
+  - api.epik.com
+  - ats.corporatetools.com
+  - beta.kc.epik.com
+  - builder-api.corporatetools.com
+  - builder.corporatetools.com
+  - cartographer.corporatetools.com
+  - chat-agent.corporatetools.com
+  - chat.corporatetools.com
+  - com.corporatetools.phoneservice
+  - comms-email-webhooks.corporatetools.com
+  - comms-livechat.corporatetools.com
+  - con-troll.epik.com
+  - corp-appointment-scheduling.com
+  - corporatetools.com
 - company: Cosmos
   url: https://cosmoslabs.io
   handle: cosmos
@@ -5771,6 +5804,10 @@ companies:
   - '*bounty'
   managed: true
   domains:
+  - pid-provider.bundesdruckerei.de
+  - pidp-tsl.pid-provider.bundesdruckerei.de
+  - pidp-tsl.preprod.pid-provider.bundesdruckerei.de
+  - preprod.pid-provider.bundesdruckerei.de
   - wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com
 - company: D66
   url: https://d66.nl/responsible-disclosure/
@@ -6957,7 +6994,7 @@ companies:
   contact: https://www.intigriti.com/programs/dstny/dstnybugbounty/detail
   rewards:
   - '*bounty'
-  max_payout: 1100.0
+  max_payout: 770.0
   currency: EUR
   domains:
   - docs.google.com
@@ -9596,6 +9633,7 @@ companies:
   - bankaccountdata.gocardless.com
   - connect-sandbox.gocardless.com
   - docs.gocardless.com
+  - gc4x-api-sandbox.gocardless.com
   - github.com
   - gocardless-cicd.io
   - gocardless-lab.io
@@ -9608,6 +9646,7 @@ companies:
   - pay-sandbox.gocardless.com
   - payer-details-sandbox.gocardless.com
   - sso-demo.gocardless-staging.io
+  - xero-sandbox.gocardless.com
 - company: GoCD
   url: https://hackerone.com/gocd
   contact: ''
@@ -10385,6 +10424,7 @@ companies:
   contact: https://hackerone.com/hex
   rewards: []
   managed: true
+  currency: USD
   domains:
   - app.hex.tech
   - hex.tech
@@ -10561,12 +10601,10 @@ companies:
   managed: false
   safe_harbor: full
   domains:
-  - agents.hostinger.com
   - ai-builder.hostinger.com
   - builder.hostinger.com
   - cpanel.hostinger.com
   - ecommerce.hostinger.com
-  - horizons.hostinger.com
   - hostinger.com
   - hpanel.hostinger.com
   - mail.hostinger.com
@@ -12429,6 +12467,14 @@ companies:
   rewards:
   - '*bounty'
   max_payout: 1000000.0
+- company: KiloCode Vulnerability Disclosure Program
+  url: https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail
+  handle: kilocodevulnerabilitydisclosureprogram
+  contact: https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail
+  rewards: []
+  currency: USD
+  domains:
+  - github.com
 - company: Kinde
   url: https://kinde.com/docs/important-information/vulnerability-disclosure-policy/
   contact: mailto:security@kinde.com
@@ -12710,8 +12756,6 @@ companies:
   - help.krisp.ai
   - krisp.ai
   - resources.krisp.ai
-  - teams.krisp.ai
-  - upld.krisp.ai
 - company: Kroger
   url: https://www.kroger.com/.well-known/security.txt
   contact: mailto:isoc@kroger.com
@@ -16456,7 +16500,7 @@ companies:
   handle: 'on'
   contact: https://hackerone.com/on
   rewards: []
-  managed: true
+  managed: false
   domains:
   - on-app-backend.on-running.com
   - on-app-backend.on.com
@@ -19610,6 +19654,7 @@ companies:
   - defi.ripio.com
   - etherscan.io
   - kyc.ripio.com
+  - platform.ripio.com
   - ripio.com
   - ripiotrade.co
   - sandbox-b2b.ripio.com
@@ -20346,14 +20391,9 @@ companies:
   domains:
   - berush.com
   - investors.semrush.com
-  - myinsights.io
   - prowly.com
-  - scatec.io
-  - sellzone.com
   - semrush.com
   - semrush.net
-  - seoab.io
-  - seoquake.com
   - workflows.semrush.com
 - company: Semtech
   url: https://www.semtech.com
@@ -21724,6 +21764,7 @@ companies:
   currency: EUR
   domains:
   - aipmanagement.dk
+  - api.contentflow.prod.storebrand.nobly.dk
   - capitalbolig.dk
   - capitalinvestment.dk
   - cubera.no
@@ -21747,7 +21788,6 @@ companies:
   - skagenfunds.is
   - skagenfunds.it
   - skagenfunds.lu
-  - skagenfunds.nl
 - company: Strala
   url: https://www.strala.com/responsible-disclosure
   contact: mailto:security@strala.com
@@ -22860,7 +22900,7 @@ companies:
   contact: https://yeswehack.com/programs/thuringer-aufbaubank-bug-bounty-program
   rewards:
   - '*bounty'
-  max_payout: 3500.0
+  max_payout: 2000.0
   domains:
   - login.aufbaubank.de
   - thueringer-foerderportal.eu
@@ -22924,7 +22964,6 @@ companies:
   - '*bounty'
   managed: true
   domains:
-  - academy-outbound-ads.tiktok.com
   - ads.tiktok.com
   - affiliate-id.tokopedia.com
   - business.tiktok.com
@@ -22949,6 +22988,7 @@ companies:
   - shop.tiktok.com
   - soundon.global
   - tiktok.com
+  - tiktokcdn.com
 - company: Tinder
   url: https://www.gotinder.com/security
   handle: tinder
@@ -23288,8 +23328,6 @@ companies:
   - api.forms-formulaires.alpha.canada.ca
   - api.login-connexion.canada.ca
   - api.migration.login-connexion.canada.ca
-  - app.login-connexion.canada.ca
-  - app.migration.login-connexion.canada.ca
   - articles.alpha.canada.ca
   - auth.cdssandbox.xyz
   - auth.forms-formulaires.alpha.canada.ca
@@ -25718,20 +25756,26 @@ companies:
   rewards:
   - '*bounty'
   - '*swag'
-  managed: true
+  managed: false
   domains:
   - accounts.x.ai
   - ai.x.grok
+  - ai.x.grok.bot
   - ai.x.grokapp
   - chat.x.com
+  - co.anysphere.cursor
+  - co.anysphere.sand
   - com.atebits.tweetie2
   - com.twitter.android
   - console.x.ai
   - console.x.com
+  - cursor.com
+  - cursor.sh
   - grok.com
   - grokipedia.com
   - money.x.com
   - pscp.tv
+  - spacexsi.com
   - t.co
   - twimg.com
   - twitter.com
