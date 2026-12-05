@@ -428,6 +428,7 @@
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Copper](https://hackerone.com/copper) 🏅
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Coreum](https://immunefi.com/bug-bounty/coreum/) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Cornershop](https://hackerone.com/cornershop) 💰
+- <img src='https://icon.horse/icon/corporatetools.com' width='16'/> [Corporate Tools](http://corporatetools.com) 💰
 - <img src='https://icon.horse/icon/cosmoslabs.io' width='16'/> [Cosmos](https://cosmoslabs.io) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Council on Foreign Relations](https://bugcrowd.com/engagements/cfr) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Coupang](https://hackerone.com/coupang) 💰
