@@ -79,9 +79,13 @@ const payoutTableRows = formatPayoutTable(
   program.currency,
 );
 
-const pageTitle = `${program.company} Bug Bounty Program - Bug Bounties`;
+const programKind =
+  program.program_type === "vdp"
+    ? "Vulnerability Disclosure Program"
+    : "Bug Bounty Program";
+const pageTitle = `${program.company} ${programKind} - Bug Bounties`;
 const pageDescription = [
-  `${program.company} bug bounty program.`,
+  `${program.company} ${programKind.toLowerCase()}.`,
   payout ? `Payouts: ${payout}.` : null,
   program.safe_harbor ? `Safe harbor: ${program.safe_harbor}.` : null,
   program.rewards?.length
