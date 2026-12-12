@@ -16060,12 +16060,6 @@ companies:
   rewards:
   - '*bounty'
   - '*recognition'
-- company: PERL (Bug Bounty)
-  url: https://hackerone.com/ibb-perl
-  contact: mailto:perl5-security-report@perl.org
-  rewards:
-  - '*bounty'
-  - '*recognition'
 - company: Perpetual
   url: https://immunefi.com/bug-bounty/perpetual/
   contact: https://immunefi.com/bug-bounty/perpetual/
@@ -16144,12 +16138,6 @@ companies:
   - support.phonepe.com
 - company: PHP
   url: https://bugs.php.net/report.php?bug_type=Security
-  contact: mailto:security@php.net
-  rewards:
-  - '*bounty'
-  - '*recognition'
-- company: PHP (Bug Bounty)
-  url: https://hackerone.com/ibb-php
   contact: mailto:security@php.net
   rewards:
   - '*bounty'
