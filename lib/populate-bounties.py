@@ -27,7 +27,6 @@ import requests
 import tldextract
 import yaml
 from jsonschema.validators import validator_for
-from rapidfuzz import fuzz
 from requests.adapters import HTTPAdapter
 from urllib3.util import Retry
 
@@ -496,44 +495,25 @@ def _merge_group(group: list[dict]) -> dict:
 
 
 def deduplicate(entries: list[dict]) -> list[dict]:
-    """Three-pass dedup: exact name -> domain -> fuzzy."""
+    """Two-pass dedup: by name, then by site."""
     entries = sorted(entries, key=lambda e: e["company"].lower())
 
-    # Pass 1: exact normalized name
+    # Pass 1: name, ignoring spaces and punctuation
     by_name: dict[str, list[dict]] = {}
     for e in entries:
-        by_name.setdefault(normalize_name(e["company"]), []).append(e)
+        name = normalize_name(e["company"])
+        key = re.sub(r"[\W_]+", "", name) or name
+        by_name.setdefault(key, []).append(e)
     pass1 = [_merge_group(g) for _, g in sorted(by_name.items())]
 
-    # Pass 2: group by domain (skip platform domains)
-    by_domain: dict[str, list[dict]] = {}
-    ungrouped = []
+    # Pass 2: company domain, or program URL for platform-hosted programs
+    by_site: dict[str, list[dict]] = {}
     for e in pass1:
-        d = extract_domain(e["url"])
-        if d and d not in PLATFORM_DOMAINS:
-            by_domain.setdefault(d, []).append(e)
-        else:
-            ungrouped.append(e)
-    pass2 = [_merge_group(g) for _, g in sorted(by_domain.items())]
-    pass2.extend(ungrouped)
-
-    # Pass 3: fuzzy name match
-    pass2.sort(key=lambda e: e["company"].lower())
-    used: set[int] = set()
-    final = []
-    for i, e in enumerate(pass2):
-        if i in used:
-            continue
-        group = [e]
-        name_i = normalize_name(e["company"])
-        for j in range(i + 1, len(pass2)):
-            if j in used:
-                continue
-            if fuzz.token_sort_ratio(name_i, normalize_name(pass2[j]["company"])) >= 85:
-                group.append(pass2[j])
-                used.add(j)
-        used.add(i)
-        final.append(_merge_group(group))
+        key = extract_domain(e["url"])
+        if not key or key in PLATFORM_DOMAINS:
+            key = e["url"].lower().rstrip("/")
+        by_site.setdefault(key, []).append(e)
+    final = [_merge_group(g) for _, g in sorted(by_site.items())]
 
     logger.debug(f"Deduplicated {len(entries)} -> {len(final)} entries")
     return final
