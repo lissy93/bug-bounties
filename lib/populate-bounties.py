@@ -27,7 +27,6 @@ import requests
 import tldextract
 import yaml
 from jsonschema.validators import validator_for
-from rapidfuzz import fuzz
 from requests.adapters import HTTPAdapter
 from urllib3.util import Retry
 
@@ -52,8 +51,8 @@ PLATFORM_DOMAINS = {
     "hackerone.com", "bugcrowd.com", "intigriti.com", "yeswehack.com",
     "federacy.com", "synack.com", "cobalt.io", "yogosha.com", "immunefi.com",
     "hackenproof.com", "zerocopter.com", "openbugbounty.org", "bugbounty.ch",
-    "responsibledisclosure.com", "gobugfree.com", "bugv.io",
-    "github.com", "medium.com", "zendesk.com",
+    "responsibledisclosure.com", "gobugfree.com", "bugv.io", "bugbase.in",
+    "compass-security.com", "github.com", "medium.com", "zendesk.com",
 }
 
 # More removals than this in one run means an upstream fault, not closures
@@ -488,48 +487,33 @@ def _merge_group(group: list[dict]) -> dict:
     if rewards:
         merged["rewards"] = sorted(rewards)
 
+    # Upstream rows behind the entry, each matched to existing entries later
+    merged["_rows"] = []
+    for e in group:
+        merged["_rows"] += e.get("_rows", [e])
     return merged
 
 
 def deduplicate(entries: list[dict]) -> list[dict]:
-    """Three-pass dedup: exact name -> domain -> fuzzy."""
+    """Two-pass dedup: by name, then by site."""
     entries = sorted(entries, key=lambda e: e["company"].lower())
 
-    # Pass 1: exact normalized name
+    # Pass 1: name, ignoring spaces and punctuation
     by_name: dict[str, list[dict]] = {}
     for e in entries:
-        by_name.setdefault(normalize_name(e["company"]), []).append(e)
+        name = normalize_name(e["company"])
+        key = re.sub(r"[\W_]+", "", name) or name
+        by_name.setdefault(key, []).append(e)
     pass1 = [_merge_group(g) for _, g in sorted(by_name.items())]
 
-    # Pass 2: group by domain (skip platform domains)
-    by_domain: dict[str, list[dict]] = {}
-    ungrouped = []
+    # Pass 2: company domain, or program URL for platform-hosted programs
+    by_site: dict[str, list[dict]] = {}
     for e in pass1:
-        d = extract_domain(e["url"])
-        if d and d not in PLATFORM_DOMAINS:
-            by_domain.setdefault(d, []).append(e)
-        else:
-            ungrouped.append(e)
-    pass2 = [_merge_group(g) for _, g in sorted(by_domain.items())]
-    pass2.extend(ungrouped)
-
-    # Pass 3: fuzzy name match
-    pass2.sort(key=lambda e: e["company"].lower())
-    used: set[int] = set()
-    final = []
-    for i, e in enumerate(pass2):
-        if i in used:
-            continue
-        group = [e]
-        name_i = normalize_name(e["company"])
-        for j in range(i + 1, len(pass2)):
-            if j in used:
-                continue
-            if fuzz.token_sort_ratio(name_i, normalize_name(pass2[j]["company"])) >= 85:
-                group.append(pass2[j])
-                used.add(j)
-        used.add(i)
-        final.append(_merge_group(group))
+        key = extract_domain(e["url"])
+        if not key or key in PLATFORM_DOMAINS:
+            key = e["url"].lower().rstrip("/")
+        by_site.setdefault(key, []).append(e)
+    final = [_merge_group(g) for _, g in sorted(by_site.items())]
 
     logger.debug(f"Deduplicated {len(entries)} -> {len(final)} entries")
     return final
@@ -590,43 +574,65 @@ def load_existing(path: str | Path) -> tuple[list[str], list[dict]]:
     return header_lines, data.get("companies") or []
 
 
-def merge_entries(existing: list[dict], incoming: list[dict]
+def merge_entries(existing: list[dict], deduplicated: list[dict]
                   ) -> tuple[list[dict], list[dict], list[dict]]:
-    """Match incoming to existing entries by name, then domain, and refresh matches.
+    """Match upstream rows to existing entries by name, else domain, and refresh
+    entries from their rows. Rows are matched one by one, as dedup can group a
+    program under another program's name.
     Returns (listed existing, new, existing no longer listed upstream)."""
     by_name: dict[str, list[int]] = {}
     by_domain: dict[str, list[int]] = {}
-    for i, e in enumerate(existing):
-        by_name.setdefault(normalize_name(e.get("company", "")), []).append(i)
-        d = extract_domain(e.get("url", ""))
+
+    def index(i: int, entry: dict) -> None:
+        by_name.setdefault(normalize_name(entry.get("company", "")), []).append(i)
+        d = extract_domain(entry.get("url", ""))
         if d and d not in PLATFORM_DOMAINS:
             by_domain.setdefault(d, []).append(i)
 
-    upstream: dict[int, list[dict]] = {}
-    new_entries = []
-    for inc in incoming:
-        matches = by_name.get(normalize_name(inc.get("company", "")))
-        if not matches:
-            d = extract_domain(inc.get("url", ""))
-            if d and d not in PLATFORM_DOMAINS:
-                matches = by_domain.get(d)
-        for i in matches or []:
-            upstream.setdefault(i, []).append(inc)
-        if not matches:
-            new_entries.append(inc)
+    def matches(entry: dict) -> tuple[list[int], bool]:
+        """Entries matching by name, else by domain, and whether it was by name."""
+        found = by_name.get(normalize_name(entry.get("company", "")))
+        if found:
+            return found, True
+        d = extract_domain(entry.get("url", ""))
+        if d in PLATFORM_DOMAINS:
+            return [], False
+        return by_domain.get(d, []), False
 
-    listed, unlisted = [], []
     for i, e in enumerate(existing):
-        if i in upstream:
-            refresh_entry(e, _merge_group(upstream[i]))
-            listed.append(e)
-        else:
-            unlisted.append(e)
+        index(i, e)
+
+    new_entries = []
+    for e in deduplicated:
+        if not any(matches(row)[0] for row in e["_rows"]):
+            new_entries.append(e)
+
+    # Refresh new entries too, so the next run changes nothing
+    entries = existing + new_entries
+    for i, e in enumerate(new_entries, len(existing)):
+        index(i, e)
+
+    upstream: dict[int, list[dict]] = {}
+    listed_ids: set[int] = set()
+    for e in deduplicated:
+        for row in e["_rows"]:
+            found, named = matches(row)
+            listed_ids.update(found)
+            # A domain shared by several entries can't tell them apart
+            if named or len(found) == 1:
+                for i in found:
+                    upstream.setdefault(i, []).append(row)
+    for i, group in upstream.items():
+        refresh_entry(entries[i], _merge_group(group))
+
+    listed = [e for i, e in enumerate(existing) if i in listed_ids]
+    unlisted = [e for i, e in enumerate(existing) if i not in listed_ids]
     return listed, new_entries, unlisted
 
 
 class OrderedDumper(yaml.SafeDumper):
-    pass
+    def ignore_aliases(self, data: object) -> bool:
+        return True
 
 
 def _dict_representer(dumper: yaml.SafeDumper, data: dict) -> yaml.Node:

@@ -4297,6 +4297,23 @@ companies:
   status: active
   description: Pulumi asks security researchers to email reports of vulnerabilities in its platform or services to its security address, including a description of the vulnerability, the impacted software or service and its version, and proof-of-concept code or detailed steps to reproduce. Reports can be encrypted with the PGP key published on the same page. Public security notifications are posted in the Pulumi Community Slack.
 
+- company: Python
+  url: https://www.python.org/dev/security/
+  contact: mailto:security@python.org
+  program_type: vdp
+  status: active
+  allows_disclosure: true
+  description: The Python Security Response Team triages reports sent to security@python.org, and only its members see them. It accepts reports for CPython releases from python.org, including end-of-life versions, and for pip. Fixes ship in a new release, followed by an advisory on the security-announce mailing list and in an OSV database on GitHub. The Python Software Foundation does not run a bug bounty.
+  scope:
+  - target: CPython
+    type: other
+  - target: pip
+    type: other
+  out_of_scope:
+  - Pre-release versions
+  - Third-party redistributions of Python or pip
+  - PyPI and projects hosted on it, which have their own reporting process
+
 - company: QNAP
   url: https://www.qnap.com/en/security-bounty-program
   contact: mailto:security@qnap.com

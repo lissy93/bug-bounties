@@ -2294,7 +2294,6 @@ Huge thanks to the following kind people, for their ongoing support in funding t
 - [Astro](https://astro.build) + [Svelte](https://svelte.dev) - website
 - [PyYAML](https://pyyaml.org) - YAML parsing
 - [jsonschema](https://python-jsonschema.readthedocs.io) - schema validation
-- [rapidfuzz](https://github.com/rapidfuzz/RapidFuzz) - fuzzy deduplication
 - [requests](https://requests.readthedocs.io) - HTTP client
 
 ---
