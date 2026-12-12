@@ -51,8 +51,8 @@ PLATFORM_DOMAINS = {
     "hackerone.com", "bugcrowd.com", "intigriti.com", "yeswehack.com",
     "federacy.com", "synack.com", "cobalt.io", "yogosha.com", "immunefi.com",
     "hackenproof.com", "zerocopter.com", "openbugbounty.org", "bugbounty.ch",
-    "responsibledisclosure.com", "gobugfree.com", "bugv.io",
-    "github.com", "medium.com", "zendesk.com",
+    "responsibledisclosure.com", "gobugfree.com", "bugv.io", "bugbase.in",
+    "compass-security.com", "github.com", "medium.com", "zendesk.com",
 }
 
 # More removals than this in one run means an upstream fault, not closures
