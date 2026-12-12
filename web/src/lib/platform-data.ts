@@ -13,7 +13,6 @@ const SOURCES = {
   bugcrowd: `${GITHUB_RAW}/arkadiyt/bounty-targets-data/main/data/bugcrowd_data.json`,
   intigriti: `${GITHUB_RAW}/arkadiyt/bounty-targets-data/main/data/intigriti_data.json`,
   yeswehack: `${GITHUB_RAW}/arkadiyt/bounty-targets-data/main/data/yeswehack_data.json`,
-  federacy: `${GITHUB_RAW}/arkadiyt/bounty-targets-data/main/data/federacy_data.json`,
 };
 
 const H1_TYPE_MAP: Record<string, string> = {
@@ -57,13 +56,6 @@ const YWH_TYPE_MAP: Record<string, string> = {
   "open-source": "other",
   application: "other",
   other: "other",
-};
-
-const FEDERACY_TYPE_MAP: Record<string, string> = {
-  website: "web",
-  api: "api",
-  mobile: "mobile",
-  desktop: "other",
 };
 
 interface RawHackerOneProgram {
@@ -149,13 +141,6 @@ interface RawYesWeHackProgram {
   max_bounty?: number;
   min_bounty?: number;
   managed?: boolean;
-}
-
-interface RawFederacyProgram {
-  name?: string;
-  url?: string;
-  targets?: { in_scope?: RawSimpleTarget[]; out_of_scope?: RawSimpleTarget[] };
-  offers_awards?: boolean;
 }
 
 async function fetchJSON<T>(url: string): Promise<T | null> {
@@ -387,21 +372,6 @@ function normalizeYWH(program: RawYesWeHackProgram): PlatformScopeData | null {
   };
 }
 
-function normalizeFederacy(
-  program: RawFederacyProgram,
-): PlatformScopeData | null {
-  if (!program.targets) return null;
-  const base = normalizeSimpleScope(program.targets, FEDERACY_TYPE_MAP);
-  if (!base) return null;
-
-  const rewards: Reward[] = program.offers_awards ? ["*bounty"] : [];
-
-  return {
-    ...base,
-    rewards: rewards.length > 0 ? rewards : undefined,
-  };
-}
-
 function extractHandle(url: string): string | null {
   try {
     const u = new URL(url);
@@ -422,9 +392,6 @@ function extractHandle(url: string): string | null {
       if (parts.length >= 2 && parts[0] === "programs")
         return parts[1].toLowerCase();
       return parts[0]?.toLowerCase() || null;
-    }
-    if (u.hostname === "www.federacy.com" || u.hostname === "federacy.com") {
-      return u.pathname.replace(/^\//, "").split("/")[0].toLowerCase() || null;
     }
   } catch {
     return null;
@@ -469,15 +436,13 @@ export async function fetchAllPlatformData(
   if (cachedResult) return cachedResult;
 
   try {
-    log.info("platform-data", "Fetching upstream JSON from 5 platforms...");
-    const [h1Data, bcData, intigritiData, ywhData, federacyData] =
-      await Promise.all([
-        fetchJSON<RawHackerOneProgram[]>(SOURCES.hackerone),
-        fetchJSON<RawBugcrowdProgram[]>(SOURCES.bugcrowd),
-        fetchJSON<RawIntigritiProgram[]>(SOURCES.intigriti),
-        fetchJSON<RawYesWeHackProgram[]>(SOURCES.yeswehack),
-        fetchJSON<RawFederacyProgram[]>(SOURCES.federacy),
-      ]);
+    log.info("platform-data", "Fetching upstream JSON from 4 platforms...");
+    const [h1Data, bcData, intigritiData, ywhData] = await Promise.all([
+      fetchJSON<RawHackerOneProgram[]>(SOURCES.hackerone),
+      fetchJSON<RawBugcrowdProgram[]>(SOURCES.bugcrowd),
+      fetchJSON<RawIntigritiProgram[]>(SOURCES.intigriti),
+      fetchJSON<RawYesWeHackProgram[]>(SOURCES.yeswehack),
+    ]);
 
     // Build lookup maps keyed by handle/slug
     const h1ByHandle = new Map<string, RawHackerOneProgram>();
@@ -527,24 +492,6 @@ export async function fetchAllPlatformData(
       }
     }
 
-    const federacyBySlug = new Map<string, RawFederacyProgram>();
-    const federacyByName = new Map<string, RawFederacyProgram>();
-    if (federacyData) {
-      for (const p of federacyData) {
-        try {
-          const slug = new URL(p.url || "").pathname
-            .replace(/^\//, "")
-            .split("/")[0]
-            .toLowerCase();
-          if (slug) federacyBySlug.set(slug, p);
-        } catch {
-          /* skip malformed URLs */
-        }
-        const name = (p.name || "").toLowerCase().trim();
-        if (name) federacyByName.set(name, p);
-      }
-    }
-
     const results = new Map<string, PlatformScopeData>();
 
     // Each platform: source key, handle lookup map, name lookup map, normalizer
@@ -579,14 +526,6 @@ export async function fetchAllPlatformData(
         byHandle: ywhById,
         byName: ywhByName,
         normalize: normalizeYWH as (raw: never) => PlatformScopeData | null,
-      },
-      {
-        source: "federacy",
-        byHandle: federacyBySlug,
-        byName: federacyByName,
-        normalize: normalizeFederacy as (
-          raw: never,
-        ) => PlatformScopeData | null,
       },
     ];
 

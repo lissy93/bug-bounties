@@ -37,9 +37,8 @@ SOURCES = {
     "bugcrowd":         f"{GITHUB_RAW}/arkadiyt/bounty-targets-data/main/data/bugcrowd_data.json",
     "intigriti":        f"{GITHUB_RAW}/arkadiyt/bounty-targets-data/main/data/intigriti_data.json",
     "yeswehack":        f"{GITHUB_RAW}/arkadiyt/bounty-targets-data/main/data/yeswehack_data.json",
-    "federacy":         f"{GITHUB_RAW}/arkadiyt/bounty-targets-data/main/data/federacy_data.json",
     "disclose":         f"{GITHUB_RAW}/disclose/diodb/master/program-list.json",
-    "projectdiscovery": f"{GITHUB_RAW}/projectdiscovery/public-bugbounty-programs/main/chaos-bugbounty-list.json",
+    "projectdiscovery": f"{GITHUB_RAW}/projectdiscovery/public-bugbounty-programs/main/dist/data.json",
     "immunefi":         f"{GITHUB_RAW}/pratraut/Immunefi-Bug-Bounty-Programs-Snapshots/main/projects.json",
 }
 
@@ -339,21 +338,6 @@ def normalize_yeswehack(data: list[dict]) -> list[dict]:
     return entries
 
 
-def normalize_federacy(data: list[dict]) -> list[dict]:
-    """Normalize Federacy program data."""
-    entries = []
-    for p in data:
-        name, url = _get(p, "name"), _get(p, "url")
-        if not name or not url:
-            continue
-        rewards = ["*bounty"] if p.get("offers_awards") else []
-        entries.append(make_entry(
-            name, url,
-            contact=url, rewards=rewards,
-        ))
-    return entries
-
-
 def normalize_disclose(data: list | dict) -> list[dict]:
     """Normalize Disclose.io program data."""
     entries = []
@@ -432,7 +416,6 @@ NORMALIZERS = {
     "bugcrowd": normalize_bugcrowd,
     "intigriti": normalize_intigriti,
     "yeswehack": normalize_yeswehack,
-    "federacy": normalize_federacy,
     "disclose": normalize_disclose,
     "projectdiscovery": normalize_projectdiscovery,
     "immunefi": normalize_immunefi,
