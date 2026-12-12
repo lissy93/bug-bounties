@@ -24,6 +24,7 @@ import jsonschema
 import requests
 import tldextract
 import yaml
+from jsonschema.validators import validator_for
 from rapidfuzz import fuzz
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -531,10 +532,11 @@ def deduplicate(entries: list[dict]) -> list[dict]:
 
 def validate_entries(entries: list[dict], schema: dict) -> list[dict]:
     """Validate entries against schema, drop invalid ones."""
+    validator = validator_for(schema)(schema)
     valid = []
     for e in entries:
         try:
-            jsonschema.validate(e, schema)
+            validator.validate(e)
             valid.append(e)
         except jsonschema.ValidationError as err:
             logger.debug(f"Dropping invalid: {e.get('company', '?')}: {err.message}")
