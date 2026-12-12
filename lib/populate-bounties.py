@@ -1,6 +1,7 @@
 """
 Fetches bug bounty program data from public sources, normalizes,
-deduplicates, validates, and merges into bounties.yml.
+deduplicates, validates, and syncs it into platform-programs.yml:
+new programs are added, listed ones refreshed, delisted ones removed.
 
 Usage:
     python lib/populate-bounties.py [--dry-run] [--verbose] [--output PATH]
@@ -26,6 +27,8 @@ import tldextract
 import yaml
 from jsonschema.validators import validator_for
 from rapidfuzz import fuzz
+from requests.adapters import HTTPAdapter
+from urllib3.util import Retry
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 BOUNTIES_PATH = SCRIPT_DIR / ".." / "platform-programs.yml"
@@ -51,6 +54,9 @@ PLATFORM_DOMAINS = {
     "responsibledisclosure.com", "gobugfree.com", "bugv.io",
     "github.com", "medium.com", "zendesk.com",
 }
+
+# More removals than this in one run means an upstream fault, not closures
+MAX_REMOVAL_RATIO = 0.2
 
 NAME_SUFFIXES = re.compile(
     r"\s*\b(bug\s*bounty\s*(program)?|vulnerability\s*disclosure\s*(program|policy)?|"
@@ -93,6 +99,8 @@ logger = logging.getLogger(__name__)
 
 SESSION = requests.Session()
 SESSION.headers["User-Agent"] = "populate-bounties/1.0 (github.com/lissy93/bounties)"
+SESSION.mount("https://", HTTPAdapter(max_retries=Retry(
+    total=3, backoff_factor=2, status_forcelist=(429, 500, 502, 503, 504))))
 
 
 def normalize_name(name: str) -> str:
@@ -422,8 +430,9 @@ NORMALIZERS = {
 }
 
 
-def normalize_all(raw_data: dict[str, list | dict]) -> tuple[list[dict], dict[str, int]]:
-    """Run all source normalizers, return entries and per-source counts."""
+def normalize_all(raw_data: dict[str, list | dict], schema: dict
+                  ) -> tuple[list[dict], dict[str, int]]:
+    """Run all source normalizers, return valid entries and per-source counts."""
     all_entries = []
     counts = {}
     for name, data in raw_data.items():
@@ -431,7 +440,7 @@ def normalize_all(raw_data: dict[str, list | dict]) -> tuple[list[dict], dict[st
         if not fn:
             logger.warning(f"No normalizer for {name}")
             continue
-        entries = fn(data)
+        entries = validate_entries(fn(data), schema)
         counts[name] = len(entries)
         logger.debug(f"Normalized {name}: {len(entries)} entries")
         all_entries.extend(entries)
@@ -541,28 +550,19 @@ def validate_entries(entries: list[dict], schema: dict) -> list[dict]:
     return valid
 
 
-def enrich_entry(existing: dict, incoming: dict) -> None:
-    """Enrich an existing entry with incoming data (curated values win).
-    Derived platform fields are refreshed, since upstream is authoritative."""
-    # Contact: only fill gaps
-    if not existing.get("contact") and incoming.get("contact"):
-        existing["contact"] = incoming["contact"]
-
-    # Handle: only fill gaps (needed for non-platform-URL matching)
-    if "handle" not in existing and incoming.get("handle"):
-        existing["handle"] = incoming["handle"]
-
+def refresh_entry(existing: dict, upstream: dict) -> None:
+    """Upstream owns bounty status and derived fields; curated fields only fill gaps."""
+    for key in ("contact", "handle"):
+        if not existing.get(key) and upstream.get(key):
+            existing[key] = upstream[key]
     for key in DERIVED_FIELDS:
-        if incoming.get(key) is not None:
-            existing[key] = incoming[key]
-
-    # Rewards: union
-    items = set(existing.get("rewards") or [])
-    items.update(incoming.get("rewards", []))
-    if items:
-        existing["rewards"] = sorted(items)
-    else:
-        existing["rewards"] = []
+        if key in upstream:
+            existing[key] = upstream[key]
+        else:
+            existing.pop(key, None)
+    # Every source reports bounties, but few report swag or a hall of fame
+    kept = {r for r in existing.get("rewards") or [] if r != "*bounty"}
+    existing["rewards"] = sorted(kept | set(upstream.get("rewards", [])))
 
 
 def load_existing(path: str | Path) -> tuple[list[str], list[dict]]:
@@ -589,16 +589,19 @@ def load_existing(path: str | Path) -> tuple[list[str], list[dict]]:
     return header_lines, data.get("companies") or []
 
 
-def merge_entries(existing: list[dict], incoming: list[dict]) -> tuple[list[dict], int]:
-    """Merge incoming into existing. Existing data always wins. Returns (merged, new_count)."""
-    by_name: dict[str, list[dict]] = {}
-    by_domain: dict[str, list[dict]] = {}
-    for e in existing:
-        by_name.setdefault(normalize_name(e.get("company", "")), []).append(e)
+def merge_entries(existing: list[dict], incoming: list[dict]
+                  ) -> tuple[list[dict], list[dict], list[dict]]:
+    """Match incoming to existing entries by name, then domain, and refresh matches.
+    Returns (listed existing, new, existing no longer listed upstream)."""
+    by_name: dict[str, list[int]] = {}
+    by_domain: dict[str, list[int]] = {}
+    for i, e in enumerate(existing):
+        by_name.setdefault(normalize_name(e.get("company", "")), []).append(i)
         d = extract_domain(e.get("url", ""))
         if d and d not in PLATFORM_DOMAINS:
-            by_domain.setdefault(d, []).append(e)
+            by_domain.setdefault(d, []).append(i)
 
+    upstream: dict[int, list[dict]] = {}
     new_entries = []
     for inc in incoming:
         matches = by_name.get(normalize_name(inc.get("company", "")))
@@ -606,13 +609,19 @@ def merge_entries(existing: list[dict], incoming: list[dict]) -> tuple[list[dict
             d = extract_domain(inc.get("url", ""))
             if d and d not in PLATFORM_DOMAINS:
                 matches = by_domain.get(d)
-        if matches:
-            for match in matches:
-                enrich_entry(match, inc)
-        else:
+        for i in matches or []:
+            upstream.setdefault(i, []).append(inc)
+        if not matches:
             new_entries.append(inc)
 
-    return list(existing) + new_entries, len(new_entries)
+    listed, unlisted = [], []
+    for i, e in enumerate(existing):
+        if i in upstream:
+            refresh_entry(e, _merge_group(upstream[i]))
+            listed.append(e)
+        else:
+            unlisted.append(e)
+    return listed, new_entries, unlisted
 
 
 class OrderedDumper(yaml.SafeDumper):
@@ -650,7 +659,8 @@ def write_bounties(entries: list[dict], output_path: str | Path,
 
 
 def print_stats(raw_data: dict[str, list | dict], norm_counts: dict[str, int],
-                deduplicated: list[dict], merged_count: int, new_count: int) -> None:
+                deduplicated: list[dict], merged_count: int, new_count: int,
+                removed_count: int) -> None:
     """Print a formatted summary of the population run."""
     print("\nBug Bounty Program Population Summary")
     print("=" * 42)
@@ -668,6 +678,7 @@ def print_stats(raw_data: dict[str, list | dict], norm_counts: dict[str, int],
     print(f"Deduplicated:   {len(deduplicated)}")
     print(f"Merged total:   {merged_count}")
     print(f"New entries:    {new_count}")
+    print(f"Removed:        {removed_count}")
 
 
 def main() -> None:
@@ -701,14 +712,16 @@ def main() -> None:
     logger.info("Fetching %d sources (skip=%s)",
                 len(planned_sources), args.skip_sources or "none")
     raw_data = fetch_all(skip=args.skip_sources)
-    if not raw_data:
-        logger.error("No sources fetched, aborting")
-        sys.exit(1)
     logger.info("Fetched %d/%d sources successfully",
                 len(raw_data), len(planned_sources))
 
-    normalized, norm_counts = normalize_all(raw_data)
-    deduplicated = validate_entries(deduplicate(normalized), schema)
+    normalized, norm_counts = normalize_all(raw_data, schema)
+    missing = [n for n in planned_sources if not norm_counts.get(n)]
+    if missing:
+        logger.error("No entries from %s, aborting so their programs aren't removed",
+                     ", ".join(missing))
+        sys.exit(1)
+    deduplicated = deduplicate(normalized)
     logger.info("Normalized %d entries; deduplicated to %d",
                 len(normalized), len(deduplicated))
 
@@ -727,23 +740,37 @@ def main() -> None:
         except Exception as e:
             logger.warning(f"Failed to load independent programs: {e}")
 
-    # Add independent entries to lookup indexes so merge_entries skips them
-    all_existing = list(existing) + independent_entries
-    merged, new_count = merge_entries(all_existing, deduplicated)
-    # Remove independent entries from the merged output (they stay in their own file)
+    # Independent entries are matched so upstream copies aren't added,
+    # but they stay in their own file
+    listed, new_entries, unlisted = merge_entries(existing + independent_entries, deduplicated)
     independent_names = {normalize_name(e.get("company", "")) for e in independent_entries}
-    merged = [e for e in merged if normalize_name(e.get("company", "")) not in independent_names]
-    merged = validate_entries(merged, schema)
-    logger.info("Merged: %d total (%d new)", len(merged), new_count)
+    listed = [e for e in listed if normalize_name(e.get("company", "")) not in independent_names]
+    unlisted = [e for e in unlisted if normalize_name(e.get("company", "")) not in independent_names]
+
+    if args.skip_sources:  # Skipped sources' programs would look delisted
+        listed, unlisted = listed + unlisted, []
+    if len(unlisted) > MAX_REMOVAL_RATIO * len(existing):
+        logger.error("%d of %d entries are no longer listed upstream, over the %.0f%% "
+                     "safety limit, aborting", len(unlisted), len(existing),
+                     MAX_REMOVAL_RATIO * 100)
+        sys.exit(1)
+    for e in unlisted:
+        logger.debug(f"Removing {e.get('company')}: no longer listed upstream")
+
+    merged = validate_entries(listed + new_entries, schema)
+    logger.info("Merged: %d total (%d new, %d removed)",
+                len(merged), len(new_entries), len(unlisted))
 
     if args.stats:
-        print_stats(raw_data, norm_counts, deduplicated, len(merged), new_count)
+        print_stats(raw_data, norm_counts, deduplicated, len(merged),
+                    len(new_entries), len(unlisted))
     if args.dry_run:
         print(f"\nDry run: would write {len(merged)} entries to {args.output}")
         return
 
     write_bounties(merged, args.output, header_lines or None)
-    print(f"Done: {len(merged)} entries written ({new_count} new)")
+    print(f"Done: {len(merged)} entries written "
+          f"({len(new_entries)} new, {len(unlisted)} removed)")
 
 
 if __name__ == "__main__":
