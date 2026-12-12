@@ -16,8 +16,8 @@ export { OPTIONS, ALL };
 
 const VALID_REGISTRIES = new Set<PackageRegistry>(["npm", "pypi", "crates"]);
 
-export const GET: APIRoute = async ({ url, request }) => {
-  const limited = enforceRateLimit(request);
+export const GET: APIRoute = async ({ url, request, clientAddress }) => {
+  const limited = enforceRateLimit(request, clientAddress);
   if (limited) return limited;
 
   const name = url.searchParams.get("name");

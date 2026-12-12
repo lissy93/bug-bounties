@@ -15,8 +15,8 @@ const json = (status: number, payload: unknown) =>
 // Server-side proxy for gitGost anonymous-issue submissions. Browsers can't
 // call gitgost.fly.dev directly because of CORS, so the form posts here
 // and we forward the request with the anonymous key header.
-export const POST: APIRoute = async ({ request }) => {
-  const limited = enforceRateLimit(request, "submit:");
+export const POST: APIRoute = async ({ request, clientAddress }) => {
+  const limited = enforceRateLimit(request, clientAddress, "submit:");
   if (limited) return limited;
 
   let payload: { title?: unknown; body?: unknown };
