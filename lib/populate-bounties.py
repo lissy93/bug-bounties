@@ -488,8 +488,10 @@ def _merge_group(group: list[dict]) -> dict:
     if rewards:
         merged["rewards"] = sorted(rewards)
 
-    # The upstream rows behind it, used to match existing entries
-    merged["_rows"] = [r for e in group for r in e.get("_rows", [e])]
+    # Upstream rows behind the entry, each matched to existing entries later
+    merged["_rows"] = []
+    for e in group:
+        merged["_rows"] += e.get("_rows", [e])
     return merged
 
 
@@ -594,9 +596,9 @@ def load_existing(path: str | Path) -> tuple[list[str], list[dict]]:
 
 def merge_entries(existing: list[dict], deduplicated: list[dict]
                   ) -> tuple[list[dict], list[dict], list[dict]]:
-    """Match each deduplicated entry to existing entries through any of its upstream
-    rows, by name, else domain, as dedup can merge a program under another name.
-    Matched entries are refreshed, and deduplicated entries matching nothing are new.
+    """Match upstream rows to existing entries by name, else domain, and refresh
+    entries from their rows. Rows are matched one by one, as dedup can group a
+    program under another program's name.
     Returns (listed existing, new, existing no longer listed upstream)."""
     by_name: dict[str, list[int]] = {}
     by_domain: dict[str, list[int]] = {}
@@ -613,30 +615,33 @@ def merge_entries(existing: list[dict], deduplicated: list[dict]
         if found:
             return found, True
         d = extract_domain(entry.get("url", ""))
-        return (by_domain.get(d, []) if d not in PLATFORM_DOMAINS else []), False
+        if d in PLATFORM_DOMAINS:
+            return [], False
+        return by_domain.get(d, []), False
 
     for i, e in enumerate(existing):
         index(i, e)
-    new_entries = [e for e in deduplicated
-                   if not any(matches(r)[0] for r in e.get("_rows", [e]))]
+
+    new_entries = []
+    for e in deduplicated:
+        if not any(matches(row)[0] for row in e["_rows"]):
+            new_entries.append(e)
+
+    # Refresh new entries too, so the next run changes nothing
     entries = existing + new_entries
     for i, e in enumerate(new_entries, len(existing)):
         index(i, e)
 
     upstream: dict[int, list[dict]] = {}
     listed_ids: set[int] = set()
-    for merged in deduplicated:
-        refreshed: set[int] = set()
-        for row in merged.get("_rows", [merged]):
+    for e in deduplicated:
+        for row in e["_rows"]:
             found, named = matches(row)
             listed_ids.update(found)
-            # A domain shared by several entries can't say which one this row is
+            # A domain shared by several entries can't tell them apart
             if named or len(found) == 1:
-                refreshed.update(found)
                 for i in found:
                     upstream.setdefault(i, []).append(row)
-        for i in refreshed:  # Fills gaps from rows that only fuzzy-matched
-            upstream[i].append(merged)
     for i, group in upstream.items():
         refresh_entry(entries[i], _merge_group(group))
 
