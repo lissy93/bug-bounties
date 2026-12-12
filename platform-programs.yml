@@ -220,6 +220,12 @@ companies:
   - api.8x8.com
   - apps.8x8.com
   - bridge.8x8.com
+- company: 98 Point 6
+  url: https://www.98point6.com/responsible-disclosure-policy/
+  contact: mailto:security@98point6.com
+  rewards:
+  - '*recognition'
+  safe_harbor: partial
 - company: 98point6
   url: https://www.98point6.com/responsible-disclosure-policy/
   contact: mailto:security@98point6.com
@@ -363,6 +369,14 @@ companies:
 - company: Acorns Grow
   url: https://bugcrowd.com/acorns
   contact: https://bugcrowd.com/acorns
+  rewards:
+  - '*bounty'
+  managed: true
+  safe_harbor: full
+  max_payout: 4000.0
+- company: Acorns Grow, Inc.
+  url: https://bugcrowd.com/engagements/acorns
+  contact: https://bugcrowd.com/engagements/acorns
   rewards:
   - '*bounty'
   managed: true
@@ -888,6 +902,41 @@ companies:
   - tmall.com
   - tudou.com
   - uc.cn
+- company: Aliexpress
+  url: https://security.alibaba.com/
+  handle: alibaba_vdp
+  contact: mailto:security@service.alibaba.com
+  rewards:
+  - '*bounty'
+  - '*recognition'
+  managed: true
+  safe_harbor: partial
+  domains:
+  - 1688.com
+  - 9apps.com
+  - alibaba-inc.com
+  - alibaba.com
+  - alibabagroup.com
+  - alibabapictures.com
+  - aliexpress.com
+  - aligames.com
+  - alimama.com
+  - alios.cn
+  - alisports.com
+  - aliyun.com
+  - amap.com
+  - cainiao.com
+  - damai.cn
+  - dingtalk.com
+  - ele.me
+  - fliggy.com
+  - shuqi.com
+  - shuqireader.com
+  - sm.cn
+  - taobao.com
+  - tmall.com
+  - tudou.com
+  - uc.cn
 - company: Aliter Technologies
   url: https://www.aliter.com/vulnerability-disclosure-policy/
   contact: mailto:vulnerability@aliter.com
@@ -1061,8 +1110,15 @@ companies:
   rewards:
   - '*bounty'
   - '*swag'
+- company: Amazon Web Services
+  url: https://aws.amazon.com/security/vulnerability-reporting
+  handle: amazonvrp
+  contact: mailto:aws-security@amazon.com
+  rewards:
+  - '*bounty'
+  - '*swag'
   managed: false
-  domains: &id001
+  domains:
   - amazon.ae
   - amazon.ca
   - amazon.cl
@@ -1088,15 +1144,6 @@ companies:
   - amazon.pl
   - amazon.sa
   - amazon.se
-- company: Amazon Web Services
-  url: https://aws.amazon.com/security/vulnerability-reporting
-  handle: amazonvrp
-  contact: mailto:aws-security@amazon.com
-  rewards:
-  - '*bounty'
-  - '*swag'
-  managed: false
-  domains: *id001
 - company: AMD
   url: https://www.amd.com/en/corporate/product-security-incident-response-team
   contact: https://www.amd.com/en/corporate/contact-product-security
@@ -1161,6 +1208,13 @@ companies:
   contact: ''
   rewards: []
   safe_harbor: full
+- company: Android
+  url: https://www.google.com/about/appsecurity/android-rewards/
+  contact: https://www.google.com/appserve/security-bugs/m2/new
+  rewards:
+  - '*bounty'
+  - '*recognition'
+  - '*swag'
 - company: Anduril Industries
   url: https://www.anduril.com
   handle: anduril_industries
@@ -2091,6 +2145,38 @@ companies:
   managed: true
   safe_harbor: full
   max_payout: 20000.0
+- company: Axon
+  url: https://www.axon.com/penetration-testing--vulnerability-disclosure
+  handle: aon
+  contact: mailto:infosec@axon.com
+  rewards: []
+  managed: true
+  domains:
+  - 360survey.aonanalytics.tech
+  - 42.vbonlineaon.com
+  - abs.uat.affinity.kentico.aon.com
+  - academy.aon.de
+  - ad.aonverzekeringen.nl
+  - ada.aon.fr
+  - adminsite.hbemdev.vbonlineaon.com
+  - adviser.aonannuityfinder.co.uk
+  - affinity.accessplansusa.com
+  - affinity.kentico.aon.com
+  - ahnleads-prod.aon.comcreate
+  - aiche.myaonaccount.aon.com
+  - airflow.aonmylearning.com
+  - alcon.aonfocus.ie
+  - altasybajas-qc.aon.com
+  - altasybajas.aon.com
+  - anacofi.aonassurances.com
+  - analyticshub.aon.com
+  - aon-ext.okta.com
+  - aon-mclagan-investor-surveys.azurewebsites.net
+  - aon.co.za
+  - aon.com
+  - aon.com.au
+  - aon.it
+  - aon.makeityoursource.com
 - company: Ayden
   url: https://www.adyen.help/hc/en-us/articles/115001187330-How-do-I-report-a-possible-security-issue-to-Adyen
   contact: https://support.adyen.com/hc/en-us/requests/new
@@ -2460,6 +2546,11 @@ companies:
   contact: mailto:security@binder.works
   rewards: []
   safe_harbor: partial
+- company: Bing
+  url: https://technet.microsoft.com/en-us/security/ff852094.aspx
+  contact: mailto:secure@microsoft.com
+  rewards:
+  - '*bounty'
 - company: BingX Exchange
   url: https://hackenproof.com/bingx/bingx-exchange
   contact: https://hackenproof.com/bingx/bingx-exchange
@@ -2554,6 +2645,20 @@ companies:
   rewards:
   - '*bounty'
   - '*recognition'
+- company: BitGo Managed Public Bug Bounty Engagement
+  url: https://bugcrowd.com/engagements/bitgo-mbb-og-public
+  contact: https://bugcrowd.com/engagements/bitgo-mbb-og-public
+  rewards:
+  - '*bounty'
+  managed: true
+  safe_harbor: full
+  max_payout: 4500.0
+  domains:
+  - app.bitgo-test.com
+  - app.bitgo.com
+  - bitgo.ae
+  - bitgo.com
+  - usdstandard.com
 - company: BitGo Mobile Apps Bug Bounty Engagement
   url: https://bugcrowd.com/engagements/bitgo-mobileapps-mbb-og
   contact: https://bugcrowd.com/engagements/bitgo-mobileapps-mbb-og
@@ -2621,10 +2726,13 @@ companies:
   rewards:
   - '*bounty'
   managed: true
-  safe_harbor: partial
-  max_payout: 4500.0
+  safe_harbor: full
+  max_payout: 7500.0
   domains:
-  - app.aurory.io
+  - bitso.com
+  - nvio.ar
+  - nvio.mx
+  - onchain.cc
 - company: Bitsoffreedom
   url: https://www.bitsoffreedom.nl/coordinated-vulnerability-disclosure-en/
   contact: mailto:security@bof.nl
@@ -2804,6 +2912,13 @@ companies:
   url: https://oneiroi.co.uk/.well-known/policy.txt
   contact: mailto:security@oneiroi.co.uk
   rewards: []
+- company: Blogger
+  url: https://www.google.com/about/appsecurity/reward-program/
+  contact: https://www.google.com/appserve/security-bugs/m2/new?rl=&key=
+  rewards:
+  - '*bounty'
+  - '*recognition'
+  - '*swag'
 - company: Bloompeak's Bug Bounty
   url: https://bugcrowd.com/engagements/bloompeak
   contact: https://bugcrowd.com/engagements/bloompeak
@@ -3776,6 +3891,11 @@ companies:
   managed: true
   safe_harbor: full
   max_payout: 7000.0
+- company: Centers for Medicare and Medicaid Services
+  url: https://www.cms.gov/Research-Statistics-Data-and-Systems/CMS-Information-Technology/CIO-Directives-and-Policies/Downloads/CMS-Vulnerability-Disclosure-Policy.pdf
+  contact: mailto:cms_it_service_desk@cms.hhs.gov
+  rewards: []
+  safe_harbor: partial
 - company: Central Bank
   url: https://www.centralbank.net/personal/security/responsible-disclosure/
   contact: mailto:responsible.disclosure@centralbank.net
@@ -3988,6 +4108,19 @@ companies:
   contact: https://circleci.com/security/#concerns
   rewards:
   - '*bounty'
+  managed: true
+  domains:
+  - api.circle.com
+  - app.circle.com
+  - console.circle.com
+  - github.com
+- company: CircleCi
+  url: https://circleci.com/security
+  handle: circle-bbp
+  contact: https://circleci.com/security/#concerns
+  rewards:
+  - '*bounty'
+  - '*swag'
   managed: true
   domains:
   - api.circle.com
@@ -4439,6 +4572,17 @@ companies:
   contact: https://hackerone.com/coalition
   rewards:
   - '*recognition'
+  managed: false
+  domains:
+  - api.thecoalition.com
+  - app.wirespeed.co
+  - coalitioninc.com
+  - platform.thecoalition.com
+- company: Coalition, Inc.
+  url: https://www.coalitioninc.com/
+  handle: coalition
+  contact: https://hackerone.com/coalition
+  rewards: []
   managed: false
   domains:
   - api.thecoalition.com
@@ -5955,6 +6099,12 @@ companies:
   contact: https://www.db.com/legal-resources/responsible-disclosure-process
   rewards: []
   safe_harbor: full
+- company: Deutsche Telekom
+  url: https://www.telekom.com/en/corporate-responsibility/data-protection-data-security/security/details/closing-security-gaps-360054
+  contact: mailto:bugbounty@t-mobile.cz
+  rewards:
+  - '*bounty'
+  - '*recognition'
 - company: DevAcrobats
   url: https://bugcrowd.com/engagements/devacrobats-market
   contact: https://bugcrowd.com/engagements/devacrobats-market
@@ -6201,6 +6351,11 @@ companies:
   domains:
   - discover.com
   - discoverfinancial.com
+- company: District of Columbia Government
+  url: https://octo.dc.gov/sites/default/files/dc/sites/octo/publication/attachments/Responsible%20Disclosure%20Policy%20.pdf
+  contact: mailto:responsibledisclosure@dc.gov
+  rewards: []
+  safe_harbor: partial
 - company: Divvy Homes
   url: http://divvyhomes.com
   handle: divvy-homes
@@ -6225,6 +6380,13 @@ companies:
   url: https://www.dnnsoftware.com/platform/share/bug-reporting
   contact: https://www.dnnsoftware.com/services/customer-support
   rewards: []
+- company: DNSimple
+  url: https://dnsimple.com/security
+  contact: mailto:security@dnsimple.com
+  rewards:
+  - '*bounty'
+  - '*recognition'
+  safe_harbor: partial
 - company: Docker
   url: https://www.docker.com/legal/security
   contact: mailto:security@docker.com
@@ -6476,6 +6638,11 @@ companies:
   rewards: []
   safe_harbor: partial
 - company: Duo
+  url: https://duo.com/support/security-and-reliability/security-response
+  contact: mailto:psirt@duosecurity.com
+  rewards: []
+  safe_harbor: partial
+- company: Duo Security
   url: https://duo.com/support/security-and-reliability/security-response
   contact: mailto:psirt@duosecurity.com
   rewards: []
@@ -6806,6 +6973,23 @@ companies:
 - company: Elementor
   url: https://bugcrowd.com/elementor
   contact: https://bugcrowd.com/elementor
+  rewards:
+  - '*bounty'
+  managed: true
+  safe_harbor: full
+  max_payout: 4000.0
+  domains:
+  - activitylog.io
+  - developers.elementor.com
+  - elementor.careers
+  - go.elementor.com
+  - library.elementor.com
+  - my.elementor.com
+  - send2.co
+  - translate.elementor.com
+- company: 'Elementor: Bug Bounty Program'
+  url: https://bugcrowd.com/engagements/elementor
+  contact: https://bugcrowd.com/engagements/elementor
   rewards:
   - '*bounty'
   managed: true
@@ -7521,6 +7705,11 @@ companies:
   contact: mailto:security@f-secure.com
   rewards:
   - '*bounty'
+- company: F-Secure
+  url: https://labs.f-secure.com/vulnerability-disclosure-policy/
+  contact: https://labs.f-secure.com/vulnerability-disclosure-policy/
+  rewards:
+  - '*bounty'
 - company: F5 Networks
   url: https://support.f5.com/csp/article/K4602
   contact: mailto:f5sirt@f5.com
@@ -7709,6 +7898,10 @@ companies:
   rewards:
   - '*bounty'
 - company: Fermi Laboratory
+  url: https://computing.fnal.gov/cybersecurity/vulnerability-disclosure-policy/
+  contact: mailto:cybersecurity@fnal.gov
+  rewards: []
+- company: Fermi National Accelerator Laboratory
   url: https://computing.fnal.gov/cybersecurity/vulnerability-disclosure-policy/
   contact: mailto:cybersecurity@fnal.gov
   rewards: []
@@ -7925,6 +8118,18 @@ companies:
   max_payout: 1500.0
   domains:
   - marketplace.atlassian.com
+- company: Fing Bug Bounty Program
+  url: https://www.intigriti.com/programs/lansweeper/fing/detail
+  handle: fing
+  contact: https://www.intigriti.com/programs/lansweeper/fing/detail
+  rewards:
+  - '*bounty'
+  max_payout: 3500.0
+  min_payout: 50.0
+  currency: EUR
+  domains:
+  - app.fing.com
+  - service.fing.com
 - company: Finleap Connect
   url: https://connect.finleap.com/responsible-disclosure-statement/
   contact: mailto:responsibledisclosure-connect@finleap.com
@@ -7974,6 +8179,13 @@ companies:
   domains:
   - ews.qa.finra.org
   - finra.org
+- company: Firebase
+  url: https://firebase.google.com/support/contact/
+  contact: https://firebase.google.com/support/contact/
+  rewards:
+  - '*bounty'
+  - '*swag'
+  safe_harbor: partial
 - company: Fireblocks MPC Managed Bug Bounty Engagement
   url: https://bugcrowd.com/engagements/fireblocks-mbb-og2
   contact: https://bugcrowd.com/engagements/fireblocks-mbb-og2
@@ -8406,8 +8618,18 @@ companies:
   contact: mailto:security@foursquare.com
   rewards:
   - '*recognition'
+- company: Fox-IT
+  url: https://www.fox-it.com/en/responsible-disclosure/
+  contact: mailto:security-alert@fox-it.com
+  rewards: []
+  safe_harbor: partial
 - company: Foxit
   url: https://www.foxitsoftware.com/support/report-security-vulnerabilities.html
+  contact: mailto:security-ml@foxitsoftware.com
+  rewards: []
+  safe_harbor: partial
+- company: Foxit Software
+  url: https://www.foxitsoftware.com/support/responsible-disclosure-policy.html
   contact: mailto:security-ml@foxitsoftware.com
   rewards: []
   safe_harbor: partial
@@ -8674,6 +8896,11 @@ companies:
   rewards:
   - '*recognition'
   safe_harbor: full
+- company: General Services Administration
+  url: https://www.gsa.gov/vulnerability-disclosure-policy
+  contact: mailto:gsa-vulnerability@gsa.gov
+  rewards: []
+  safe_harbor: full
 - company: Genetec
   url: https://www.genetec.com/trust-cybersecurity/bug-bounty
   contact: https://www.genetec.com/trust-cybersecurity/bug-bounty
@@ -8870,6 +9097,12 @@ companies:
   rewards:
   - '*bounty'
   max_payout: 2000000.0
+- company: GO-JEK
+  url: https://bugcrowd.com/gojek
+  contact: https://bugcrowd.com/gojek/report
+  rewards:
+  - '*bounty'
+  safe_harbor: partial
 - company: GObugfree
   url: https://gobugfree.com/programs/bbh
   contact: https://gobugfree.com/programs/bbh
@@ -8978,6 +9211,25 @@ companies:
   - com.goodrx
   - com.goodrx.iphone
   - goodrx.com
+- company: Google
+  url: https://www.google.com/about/appsecurity/
+  contact: https://www.google.com/appserve/security-bugs/m2/new?rl=&key=
+  rewards:
+  - '*bounty'
+  - '*swag'
+- company: Google Chrome
+  url: https://www.google.com/about/appsecurity/chrome-rewards/
+  contact: https://code.google.com/p/chromium/issues/entry?template=Security%20Bug
+  rewards:
+  - '*bounty'
+  - '*recognition'
+  - '*swag'
+- company: Google PRP
+  url: https://www.google.com/about/appsecurity/patch-rewards/index.html
+  contact: https://docs.google.com/forms/d/e/1FAIpQLSd5TlIXAiWRmbsHtPDR-8aDYKAZVgkJ5tcn6Dh-ym79r4iUxA/viewform
+  rewards:
+  - '*bounty'
+  - '*swag'
 - company: Government of Netherlands
   url: https://www.government.nl/topics/cybercrime/fighting-cybercrime-in-the-netherlands/responsible-disclosure
   contact: mailto:cert@ncsc.nl
@@ -9046,6 +9298,15 @@ companies:
   url: https://www.intigriti.com/programs/grafanalabs/grafanaossbbp/detail
   handle: grafanaossbbp
   contact: https://www.intigriti.com/programs/grafanalabs/grafanaossbbp/detail
+  rewards:
+  - '*bounty'
+  currency: USD
+  domains:
+  - github.com
+- company: Grafana Labs - Vulnerability Disclosure Program (VDP)
+  url: https://www.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail
+  handle: grafanalabsvdp
+  contact: https://www.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail
   rewards:
   - '*bounty'
   currency: USD
@@ -9123,6 +9384,10 @@ companies:
 - company: group.jumia.com
   url: https://group.jumia.com/security/
   contact: mailto:security@jumia.com
+  rewards: []
+- company: Groupe Renault
+  url: https://group.renault.com/en/vulnerability-disclosure-policy/
+  contact: mailto:alert.cyber-security@renault.com
   rewards: []
 - company: growsumo.com
   url: https://www.partnerstack.com/policies#security-practices
@@ -9254,6 +9519,12 @@ companies:
   - reviewer.pullrequest.com
   - vpn.hackerone.net
   - wearehackerone.com
+- company: HackerRank
+  url: https://www.hackerrank.com/trust/security/
+  contact: mailto:security@hackerrank.com
+  rewards:
+  - '*bounty'
+  - '*swag'
 - company: Hacking-Lab
   url: https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty
   contact: https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty
@@ -9562,7 +9833,7 @@ companies:
   contact: https://www.hpe.com/h41268/live/index_e.aspx?qid=11503
   rewards: []
   managed: true
-  domains: &id002
+  domains:
   - alpha.infosight.hpe.com
   - aoe-ext-itg.it.hpe.com
   - aoe-ext-itg.wip.it.hpe.com
@@ -9594,7 +9865,32 @@ companies:
   contact: https://www.hpe.com/h41268/live/index_e.aspx?qid=11503
   rewards: []
   managed: true
-  domains: *id002
+  domains:
+  - alpha.infosight.hpe.com
+  - aoe-ext-itg.it.hpe.com
+  - aoe-ext-itg.wip.it.hpe.com
+  - aoe-ext1-itg-vip.it.hpe.com
+  - aoe-ext1-itg.it.hpe.com
+  - api-cip-sgw-dc01-vip.it.hpe.com
+  - api-cip-sgw-dc01.it.hpe.com
+  - api-cip-sgw.ext.hpe.com
+  - api-cip-sgw.it.hpe.com
+  - api-cip-sgw.wip.it.hpe.com
+  - api-csc-itg-sgw.it.hpe.com
+  - api-csc-stg-sgw-vip.it.hpe.com
+  - api-csc-stg-sgw.ext.hpe.com
+  - api-csc-stg-sgw.it.hpe.com
+  - api-ext-dr.it.hpe.com
+  - api-ext-dr.support.hpe.com
+  - api-ext-pro-gtm.wip.it.hpe.com
+  - api-ext-pro.support.hpe.com
+  - api-ext-pro.wip.it.hpe.com
+  - api-ext.support.hpe.com
+  - api-gateway.support.hpe.com
+  - api-gw-ext-dr.it.hpe.com
+  - api-gw-ext-dr.support.hpe.com
+  - api-gw-ext-pro.it.hpe.com
+  - api-gw-ext-pro.support.hpe.com
 - company: Hex
   url: https://hex.tech
   handle: hex
@@ -11166,6 +11462,15 @@ companies:
   url: https://joyus.zendesk.com/hc/en-us/articles/115005402923-Responsible-Disclosure-of-Security-Vulnerabilities-
   contact: https://joyus.zendesk.com/hc/en-us/requests/new
   rewards: []
+- company: Jruby
+  url: https://www.jruby.org/security
+  handle: ruby
+  contact: mailto:security@jruby.org
+  rewards:
+  - '*bounty'
+  managed: false
+  domains:
+  - github.com
 - company: JSOF
   url: https://www.jsof-tech.com/vulnerability-disclosure-policy/
   contact: mailto:security@jsof-tech.com
@@ -11967,6 +12272,18 @@ companies:
   contact: mailto:psirt@lenovo.com
   rewards:
   - '*recognition'
+- company: Letgo
+  url: https://we.letgo.com/responsible-disclosure-policy
+  contact: https://we.letgo.com/responsible-disclosure-policy
+  rewards: []
+  safe_harbor: partial
+- company: Letsbuild
+  url: https://letsbuild.com/responsible-disclosure
+  contact: mailto:security@letsbuild.com
+  rewards:
+  - '*recognition'
+  - '*swag'
+  safe_harbor: full
 - company: LetsExchange
   url: https://hackenproof.com/letsexchange/letsexchange-web-and-api
   contact: https://hackenproof.com/letsexchange/letsexchange-web-and-api
@@ -12135,6 +12452,12 @@ companies:
   - business.linkedin.com
   - com.linkedin.android
   - linkedin.com
+- company: Linksys
+  url: https://www.belkin.com/us/security/
+  contact: mailto:security@linksys.com
+  rewards:
+  - '*recognition'
+  safe_harbor: partial
 - company: Linktree
   url: https://bugcrowd.com/linktree-mbb-og
   contact: https://bugcrowd.com/linktree-mbb-og
@@ -13325,6 +13648,17 @@ companies:
   url: https://www.microfocus.com/support-and-services/report-security/
   contact: https://softwaresupport.softwaregrp.com/psrt
   rewards: []
+- company: Microsoft (bounty programs)
+  url: https://technet.microsoft.com/en-US/security/dn425036
+  contact: mailto:secure@microsoft.com
+  rewards:
+  - '*bounty'
+- company: Microsoft (Online Services)
+  url: https://technet.microsoft.com/en-us/security/dn800983
+  contact: mailto:secure@microsoft.com
+  rewards:
+  - '*bounty'
+  - '*recognition'
 - company: MicroStrategy
   url: https://www.microstrategy.com/us/bug-bounty-program
   contact: https://share.microstrategy.com/filedrop/vulnerabilityreporting
@@ -13888,6 +14222,11 @@ companies:
   rewards:
   - '*bounty'
   - '*recognition'
+- company: myetherwallet.com
+  url: https://www.myetherwallet.com/security-policy
+  contact: mailto:security@myetherwallet.com
+  rewards:
+  - '*bounty'
 - company: MyFitnessPal Managed Bug Bounty
   url: https://bugcrowd.com/engagements/myfitnesspal-mbb
   contact: https://bugcrowd.com/engagements/myfitnesspal-mbb
@@ -13984,6 +14323,13 @@ companies:
   contact: mailto:support@responsibledisclosure.com
   rewards: []
   safe_harbor: full
+- company: National Cyber Security Center (Netherlands)
+  url: https://www.ncsc.nl/security
+  contact: mailto:ert@ncsc.nl
+  rewards:
+  - '*bounty'
+  - '*swag'
+  safe_harbor: partial
 - company: National Endowment for the Arts
   url: https://www.arts.gov/vulnerability-disclosure-policy
   contact: mailto:security@arts.gov
@@ -14535,6 +14881,16 @@ companies:
   contact: mailto:security@noctula.org
   rewards: []
   safe_harbor: full
+- company: Node.js
+  url: https://hackerone.com/nodejs
+  handle: nodejs
+  contact: mailto:security@nodejs.org
+  rewards:
+  - '*bounty'
+  - '*recognition'
+  managed: false
+  domains:
+  - github.com
 - company: Nokia
   url: https://www.nokia.com/responsible-disclosure/
   contact: mailto:security-alert@nokia.com
@@ -14935,6 +15291,12 @@ companies:
   contact: https://www.olacabs.com/whitehat?page=reportIssue
   rewards:
   - '*bounty'
+- company: OLAcabs
+  url: https://www.olacabs.com/whitehat
+  contact: https://www.olacabs.com/whitehat?page=reportIssue
+  rewards:
+  - '*bounty'
+  - '*recognition'
 - company: Olark
   url: https://www.olark.com/customer/portal/articles/1237352
   contact: mailto:support+security@olark.com
@@ -14993,6 +15355,28 @@ companies:
   - enlivenhealth.co
   - myomnicell.com
   - omnicell.com
+- company: Omnipod
+  url: https://www.myomnipod.com/Coordinated-Disclosure-Process
+  handle: insulet_corporation
+  contact: https://www.myomnipod.com/Coordinated-Disclosure-Process
+  rewards: []
+  managed: true
+  domains:
+  - aprms.insulet.com
+  - com.insulet.myblue.pdm
+  - eu-aprms.omnipodapps.com
+  - eu-prod-device.omnipodcloud.com
+  - eu-prod-internal.omnipodapps.com
+  - eu-prod.omnipodapps.com
+  - eu-prod.omnipodcloud.com
+  - insulet.com
+  - insuletid.com
+  - omnipod.com
+  - poddercentral.com
+  - prod-device.omnipodcloud.com
+  - prod-internal.omnipodapps.com
+  - prod.omnipodapps.com
+  - prod.omnipodcloud.com
 - company: Omron
   url: https://immunefi.com/bug-bounty/omron/
   contact: https://immunefi.com/bug-bounty/omron/
@@ -15413,6 +15797,16 @@ companies:
   - speedtest-rockingham.optusnet.com.au
   - speedtest-sydney.optusnet.com.au
   - speedtest-townsville.optusnet.com.au
+- company: Opus Guard Marketplace Managed Bug Bounty Engagement
+  url: https://bugcrowd.com/engagements/opus-guard-market
+  contact: https://bugcrowd.com/engagements/opus-guard-market
+  rewards:
+  - '*bounty'
+  managed: true
+  safe_harbor: full
+  max_payout: 1500.0
+  domains:
+  - marketplace.atlassian.com
 - company: Oracle
   url: https://www.oracle.com/africa/corporate/security-practices/assurance/vulnerability/reporting.html
   contact: mailto:secalert_us@oracle.com
@@ -15438,6 +15832,14 @@ companies:
   - '*bounty'
   managed: true
   safe_harbor: partial
+  max_payout: 9000.0
+- company: 'Orderly Network: Bug Bounty Program'
+  url: https://bugcrowd.com/engagements/orderlynetwork-mbb-og
+  contact: https://bugcrowd.com/engagements/orderlynetwork-mbb-og
+  rewards:
+  - '*bounty'
+  managed: true
+  safe_harbor: full
   max_payout: 9000.0
 - company: Orgnostic Inc.
   url: https://orgnostic.com/vulnerability-disclosure
@@ -15508,6 +15910,16 @@ companies:
   url: https://www.oshkoshcorp.com/contact/Contacts~CyberSecurity.html
   contact: mailto:sirt@oshkoshcorp.com
   rewards: []
+- company: OSL Managed Public Bug Bounty Engagement
+  url: https://bugcrowd.com/engagements/osl-mbb-og1
+  contact: https://bugcrowd.com/engagements/bitgo-mbb-og-public
+  rewards:
+  - '*bounty'
+  managed: true
+  safe_harbor: full
+  max_payout: 1500.0
+  domains:
+  - osl.com
 - company: OSLO BORS
   url: https://www.oslobors.no/ob_eng/Oslo-Boers/About-Oslo-Boers/Responsible-Disclosure
   contact: mailto:security@oslobors.no
@@ -15640,6 +16052,38 @@ companies:
   contact: mailto:IT-Sikkerhetsgruppe@nrk.no
   rewards: []
   safe_harbor: full
+- company: PA Department of State
+  url: https://www.dos.pa.gov/VotingElections/BEST/Pages/Responsible-Disclosure.aspx
+  handle: us-department-of-state
+  contact: mailto:RA-STBEST@pa.gov
+  rewards: []
+  managed: true
+  safe_harbor: full
+  domains:
+  - ais.usvisa-info.com
+  - america.gov
+  - casadmin.peckham.org
+  - devtestfan1.gov
+  - elguardia.net
+  - fan.gov
+  - fsgb.gov
+  - github.com
+  - iawg.gov
+  - ibwc.gov
+  - osac.gov
+  - pepfar.gov
+  - preprodfan.gov
+  - rewardsforjustice.net
+  - securitytestfan.gov
+  - state.gov
+  - supportfan.gov
+  - usconsulate.gov
+  - usdoscloud.gov
+  - usembassy.gov
+  - usmission.gov
+  - ustraveldocs.com
+  - usvisaappt.com
+  - usvisascheduling.com
 - company: Paddle.com Public Bug Bounty Program
   url: https://yeswehack.com/programs/paddle-com-public-bug-bounty-program
   contact: https://yeswehack.com/programs/paddle-com-public-bug-bounty-program
@@ -16484,6 +16928,12 @@ companies:
   contact: https://hackenproof.com/pointpay/pointpay-web-and-mobile
   rewards:
   - '*bounty'
+- company: Polar SSL
+  url: https://tls.mbed.org/bug-bounty-program
+  contact: mailto:support.mbedtls@arm.com
+  rewards:
+  - '*bounty'
+  safe_harbor: partial
 - company: Poli
   url: https://www.polipayments.com/VulnerabilityDisclosurePolicy
   contact: mailto:security@polipayments.com
@@ -16896,6 +17346,12 @@ companies:
   - nav.naspers.com
   - peopleview.naspers.com
   - tracker.naspers.com
+- company: Proton
+  url: https://proton.me/blog/responsible-vulnerability-disclosure
+  contact: mailto:security@protonmail.com
+  rewards:
+  - '*bounty'
+  safe_harbor: full
 - company: ProtonVPN
   url: https://protonvpn.com/blog/bug-bounty-program/
   contact: https://protonvpn.com/blog/bug-bounty-program/
@@ -16932,6 +17388,11 @@ companies:
 - company: Puppet
   url: https://puppet.com/blog/responsible-disclosure-of-security-vulnerabilities
   contact: mailto:security@puppetlabs.com
+  rewards:
+  - '*recognition'
+- company: Puppet Labs
+  url: https://puppet.com/security
+  contact: mailto:security-infrastructure@puppet.com
   rewards:
   - '*recognition'
 - company: PureVPN
@@ -16985,6 +17446,12 @@ companies:
   url: https://hackerone.com/pyca
   contact: https://hackerone.com/pyca
   rewards: []
+- company: Q Blockchain
+  url: https://immunefi.com/bug-bounty/qblockchain/
+  contact: https://immunefi.com/bug-bounty/qblockchain/
+  rewards:
+  - '*bounty'
+  max_payout: 5000.0
 - company: QC VDP
   url: https://www.intigriti.com/programs/quadcode/qcvdp/detail
   handle: qcvdp
@@ -17431,6 +17898,10 @@ companies:
   contact: mailto:security@red-gate.com
   rewards: []
   safe_harbor: partial
+- company: Red Hat
+  url: https://access.redhat.com/security/team/contact
+  contact: https://access.redhat.com/security/team/contact
+  rewards: []
 - company: Redbubble
   url: https://help.redbubble.com/hc/en-us/articles/214531243-Report-a-Website-Security-Vulnerability
   contact: https://help.redbubble.com/hc/en-us/requests/new?ticket_form_id=16465
@@ -17839,6 +18310,10 @@ companies:
   - uat-www.unique.be
   - uat-www.uniqueselect.be
   - uat-www.usgprofessionals.be
+- company: RGhost
+  url: https://hackerone.com/rghost
+  contact: https://hackerone.com/rghost
+  rewards: []
 - company: Rhino.fi
   url: https://immunefi.com/bug-bounty/rhinofi/
   contact: https://immunefi.com/bug-bounty/rhinofi/
@@ -17978,6 +18453,12 @@ companies:
   contact: https://www.robeco.com/en/responsible-disclosure.html
   rewards: []
   safe_harbor: partial
+- company: Robinhood
+  url: https://hackerone.com/robinhood
+  contact: https://hackerone.com/robinhood
+  rewards:
+  - '*bounty'
+  - '*recognition'
 - company: Robinhood Markets
   url: http://robinhood.com
   handle: robinhood_markets
@@ -18513,6 +18994,11 @@ companies:
   url: https://securiti.ai/security/
   contact: mailto:security@securiti.ai
   rewards: []
+- company: Securities and Exchange Commission
+  url: https://www.sec.gov/vulnerability-disclosure-policy
+  contact: mailto:security@sec.gov
+  rewards: []
+  safe_harbor: full
 - company: Security Innovation
   url: https://www.securityinnovation.com/about/security/
   contact: mailto:security@securityinnovation.com
@@ -18669,6 +19155,10 @@ companies:
 - company: Sense of Security
   url: https://www.senseofsecurity.com.au/resources/vulnerability-disclosure-policy/
   contact: https://www.senseofsecurity.com.au/contact
+  rewards: []
+- company: Sentropy
+  url: https://www.sentropy.com/disclosure
+  contact: mailto:security@sentropy.com
   rewards: []
 - company: Sentry
   url: https://sentry.io/security/
@@ -18884,6 +19374,12 @@ companies:
   contact: mailto:security@signal.org
   rewards:
   - '*bounty'
+- company: SignalFX
+  url: https://www.signalfx.com/trust/security/responsible-disclosure
+  contact: mailto:security@signalfx.com
+  rewards:
+  - '*bounty'
+  - '*recognition'
 - company: Signicat Responsible Disclosure
   url: https://www.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail
   handle: signicatresponsibledisclosure
@@ -18900,6 +19396,12 @@ companies:
   rewards:
   - '*recognition'
   safe_harbor: partial
+- company: Signup.com
+  url: https://signup.com/responsible-disclosure-policy
+  contact: mailto:security@Signup.com
+  rewards:
+  - '*recognition'
+  safe_harbor: full
 - company: Silo Finance V2
   url: https://immunefi.com/bug-bounty/silofinance-v2/
   contact: https://immunefi.com/bug-bounty/silofinance-v2/
@@ -19259,6 +19761,11 @@ companies:
   domains:
   - namejet.com
   - snapnames.com
+- company: SNS Bank
+  url: https://www.devolksbank.nl/veiligheid.html
+  contact: mailto:responsible-disclosure@devolksbank.nl
+  rewards:
+  - '*bounty'
 - company: Snyk
   url: https://snyk.io/docs/security
   contact: mailto:report@snyk.io
@@ -19434,10 +19941,10 @@ companies:
   url: https://www.spaceapegames.com/privacy-policy
   contact: mailto:security@spaceapegames.com
   rewards: []
-- company: Spacelift.io
-  url: https://yeswehack.com/programs/spacelift-io-bug-bounty-program
+- company: Spacelift
+  url: https://www.federacy.com/spacelift
   handle: spaceliftvdp
-  contact: https://www.intigriti.com/programs/spacelift/spaceliftvdp/detail
+  contact: https://www.federacy.com/spacelift
   rewards:
   - '*bounty'
   currency: USD
@@ -19792,6 +20299,28 @@ companies:
   contact: mailto:bugbounty@starleaf.com
   rewards:
   - '*bounty'
+- company: Starling Bank Limited
+  url: https://hackerone.com/starling_bank
+  handle: starling_bank
+  contact: https://hackerone.com/starling_bank
+  rewards:
+  - '*recognition'
+  - '*swag'
+  managed: false
+  safe_harbor: full
+  domains:
+  - api-openbanking.starlingbank.com
+  - api.starlingbank.com
+  - app.starlingbank.com
+  - com.starlingbank.android
+  - developer.starlingbank.com
+  - help.starlingbank.com
+  - oauth.starlingbank.com
+  - openbanking.starlingbank.com
+  - payment-api.starlingbank.com
+  - starlingbank.com
+  - token-api.starlingbank.com
+  - uk.co.starlingbank.starling
 - company: starlingbank.com
   url: https://starlingbank.com
   handle: starling_bank
@@ -19843,6 +20372,14 @@ companies:
   domains:
   - manage.statuspage.io
   - statuspage.io
+- company: StatusPage.io
+  url: https://bugcrowd.com/statuspage
+  contact: https://bugcrowd.com/statuspage/report
+  rewards:
+  - '*bounty'
+  - '*recognition'
+  - '*swag'
+  safe_harbor: full
 - company: stefanvd.net
   url: https://www.stefanvd.net/privacy/
   contact: https://www.stefanvd.net/support/
@@ -20313,6 +20850,12 @@ companies:
   url: https://syncthing.net/security/
   contact: mailto:security@syncthing.net
   rewards: []
+- company: Synk
+  url: https://support.snyk.io/hc/en-us/articles/360005918418-Snyk-vulnerability-disclosure-program
+  contact: mailto:security@snyk.io
+  rewards:
+  - '*bounty'
+  safe_harbor: partial
 - company: Synology
   url: https://www.synology.com/de-de/security/bounty_program#scope_and_reward
   contact: mailto:bounty@synology.com
@@ -20838,6 +21381,11 @@ companies:
   rewards:
   - '*bounty'
   max_payout: 200000.0
+- company: The Standard
+  url: https://www.standard.com/about-standard/responsible-disclosure-program
+  contact: https://www.standard.com/individual/report-vulnerability
+  rewards:
+  - '*recognition'
 - company: The Telegraph VDP
   url: https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail
   handle: thetelegraphvdp
@@ -22854,6 +23402,40 @@ companies:
   contact: https://www.virtru.com/responsible-disclosure/
   rewards:
   - '*recognition'
+- company: Visa
+  url: https://usa.visa.com/about-visa/vulnerability-disclosure.html
+  handle: visa
+  contact: https://usa.visa.com/about-visa/vulnerability-disclosure.html
+  rewards:
+  - '*bounty'
+  managed: true
+  safe_harbor: partial
+  domains:
+  - admin-portal.api-xperience.com
+  - africa.visa.com
+  - askpeopleteam.visa.com
+  - atmlocatoradmin.visaonline.com
+  - authorize.net
+  - bd.visa.com
+  - by.visa.com
+  - capability.prod.innovexperiments.com
+  - cis.visa.com
+  - codeofconduct.visa.com
+  - console.tink.com
+  - currencycloud.com
+  - cybersource.com
+  - developer.authorize.net
+  - developer.currencycloud.com
+  - developer.cybersource.com
+  - developer.plus.authorize.net
+  - developer.visa.com
+  - developers.pismo.io
+  - direct-demo.currencycloud.com
+  - dwy.visa.com
+  - ebc2test.cybersource.com
+  - ebctest.cybersource.com
+  - feeschedule.visaonline.com
+  - forms.cybersource.com
 - company: visier.com
   url: https://trust.visier.com/responsible-disclosure/
   contact: mailto:security@visier.com
@@ -23028,13 +23610,9 @@ companies:
   - '*bounty'
   managed: true
   safe_harbor: full
-  max_payout: 4500.0
+  max_payout: 5000.0
   domains:
-  - app.bitgo-test.com
-  - app.bitgo.com
-  - bitgo.ae
-  - bitgo.com
-  - usdstandard.com
+  - vr.fi
 - company: VRT
   url: https://www.vrt.be/en/responsible-disclosure-policy-english-version/
   handle: vrtnv
@@ -23247,6 +23825,15 @@ companies:
   contact: https://hackerone.com/weblate
   rewards:
   - '*recognition'
+  managed: false
+  domains:
+  - github.com
+  - hosted.weblate.org
+- company: weblate.org
+  url: https://docs.weblate.org/en/latest/contributing/issues.html#security
+  handle: weblate
+  contact: https://hackerone.com/weblate
+  rewards: []
   managed: false
   domains:
   - github.com
@@ -23605,6 +24192,11 @@ companies:
   url: https://www.xerox.com/perl-bin/formeng.pl?form=product_security_information_request_7285
   contact: https://www.xerox.com/perl-bin/formeng.pl?form=product_security_information_request_7285
   rewards: []
+- company: Xfinity
+  url: https://my.xfinity.com/vulnerabilityreport
+  contact: https://my.xfinity.com/vulnerabilityreport
+  rewards: []
+  safe_harbor: partial
 - company: Xfinity Home & xFi
   url: https://bugcrowd.com/xfinity-home
   contact: https://bugcrowd.com/xfinity-home
@@ -23732,6 +24324,11 @@ companies:
   url: https://app.intigriti.com/programs/yahoo/yahoobugbounty/detail
   handle: yahoobugbounty
   contact: https://www.intigriti.com/programs/yahoo/yahoobugbounty/detail
+  rewards:
+  - '*bounty'
+- company: Yammer
+  url: https://technet.microsoft.com/en-us/security/dn800983
+  contact: https://technet.microsoft.com/en-us/security/dn800983
   rewards:
   - '*bounty'
 - company: Yandex
