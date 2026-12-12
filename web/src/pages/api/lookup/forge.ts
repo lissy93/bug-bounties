@@ -13,8 +13,8 @@ import {
 export const prerender = false;
 export { OPTIONS, ALL };
 
-export const GET: APIRoute = async ({ url, request }) => {
-  const limited = enforceRateLimit(request);
+export const GET: APIRoute = async ({ url, request, clientAddress }) => {
+  const limited = enforceRateLimit(request, clientAddress);
   if (limited) return limited;
 
   const input = url.searchParams.get("repo");
