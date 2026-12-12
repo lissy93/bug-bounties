@@ -19,6 +19,7 @@ import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from typing import Any
 from urllib.parse import urlparse
 
 import jsonschema
@@ -132,7 +133,7 @@ def extract_domain(url: str) -> str:
     return host
 
 
-def safe_float(val: object, default: float = 0) -> float:
+def safe_float(val: Any, default: float = 0) -> float:
     """Safely convert a value (or dict with 'value' key) to float."""
     if isinstance(val, dict):
         val = val.get("value", default)
@@ -628,7 +629,7 @@ class OrderedDumper(yaml.SafeDumper):
     pass
 
 
-def _dict_representer(dumper: yaml.Dumper, data: dict) -> yaml.Node:
+def _dict_representer(dumper: yaml.SafeDumper, data: dict) -> yaml.Node:
     pairs = [(k, data[k]) for k in FIELD_ORDER if k in data]
     return dumper.represent_mapping("tag:yaml.org,2002:map", pairs)
 
