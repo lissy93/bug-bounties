@@ -626,7 +626,8 @@ def merge_entries(existing: list[dict], incoming: list[dict]
 
 
 class OrderedDumper(yaml.SafeDumper):
-    pass
+    def ignore_aliases(self, data: object) -> bool:
+        return True
 
 
 def _dict_representer(dumper: yaml.SafeDumper, data: dict) -> yaml.Node:
