@@ -42,9 +42,13 @@ SOURCES = {
     "immunefi":         f"{GITHUB_RAW}/pratraut/Immunefi-Bug-Bounty-Programs-Snapshots/main/projects.json",
 }
 
+# Hosts of many unrelated programs, so their domain can't identify a company
 PLATFORM_DOMAINS = {
     "hackerone.com", "bugcrowd.com", "intigriti.com", "yeswehack.com",
     "federacy.com", "synack.com", "cobalt.io", "yogosha.com", "immunefi.com",
+    "hackenproof.com", "zerocopter.com", "openbugbounty.org", "bugbounty.ch",
+    "responsibledisclosure.com", "gobugfree.com", "bugv.io",
+    "github.com", "medium.com", "zendesk.com",
 }
 
 NAME_SUFFIXES = re.compile(
