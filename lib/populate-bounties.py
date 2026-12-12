@@ -488,6 +488,8 @@ def _merge_group(group: list[dict]) -> dict:
     if rewards:
         merged["rewards"] = sorted(rewards)
 
+    # The upstream rows behind it, used to match existing entries
+    merged["_rows"] = [r for e in group for r in e.get("_rows", [e])]
     return merged
 
 
@@ -590,38 +592,56 @@ def load_existing(path: str | Path) -> tuple[list[str], list[dict]]:
     return header_lines, data.get("companies") or []
 
 
-def merge_entries(existing: list[dict], incoming: list[dict]
+def merge_entries(existing: list[dict], deduplicated: list[dict]
                   ) -> tuple[list[dict], list[dict], list[dict]]:
-    """Match incoming to existing entries by name, then domain, and refresh matches.
+    """Match each deduplicated entry to existing entries through any of its upstream
+    rows, by name, else domain, as dedup can merge a program under another name.
+    Matched entries are refreshed, and deduplicated entries matching nothing are new.
     Returns (listed existing, new, existing no longer listed upstream)."""
     by_name: dict[str, list[int]] = {}
     by_domain: dict[str, list[int]] = {}
-    for i, e in enumerate(existing):
-        by_name.setdefault(normalize_name(e.get("company", "")), []).append(i)
-        d = extract_domain(e.get("url", ""))
+
+    def index(i: int, entry: dict) -> None:
+        by_name.setdefault(normalize_name(entry.get("company", "")), []).append(i)
+        d = extract_domain(entry.get("url", ""))
         if d and d not in PLATFORM_DOMAINS:
             by_domain.setdefault(d, []).append(i)
 
-    upstream: dict[int, list[dict]] = {}
-    new_entries = []
-    for inc in incoming:
-        matches = by_name.get(normalize_name(inc.get("company", "")))
-        if not matches:
-            d = extract_domain(inc.get("url", ""))
-            if d and d not in PLATFORM_DOMAINS:
-                matches = by_domain.get(d)
-        for i in matches or []:
-            upstream.setdefault(i, []).append(inc)
-        if not matches:
-            new_entries.append(inc)
+    def matches(entry: dict) -> tuple[list[int], bool]:
+        """Entries matching by name, else by domain, and whether it was by name."""
+        found = by_name.get(normalize_name(entry.get("company", "")))
+        if found:
+            return found, True
+        d = extract_domain(entry.get("url", ""))
+        return (by_domain.get(d, []) if d not in PLATFORM_DOMAINS else []), False
 
-    listed, unlisted = [], []
     for i, e in enumerate(existing):
-        if i in upstream:
-            refresh_entry(e, _merge_group(upstream[i]))
-            listed.append(e)
-        else:
-            unlisted.append(e)
+        index(i, e)
+    new_entries = [e for e in deduplicated
+                   if not any(matches(r)[0] for r in e.get("_rows", [e]))]
+    entries = existing + new_entries
+    for i, e in enumerate(new_entries, len(existing)):
+        index(i, e)
+
+    upstream: dict[int, list[dict]] = {}
+    listed_ids: set[int] = set()
+    for merged in deduplicated:
+        refreshed: set[int] = set()
+        for row in merged.get("_rows", [merged]):
+            found, named = matches(row)
+            listed_ids.update(found)
+            # A domain shared by several entries can't say which one this row is
+            if named or len(found) == 1:
+                refreshed.update(found)
+                for i in found:
+                    upstream.setdefault(i, []).append(row)
+        for i in refreshed:  # Fills gaps from rows that only fuzzy-matched
+            upstream[i].append(merged)
+    for i, group in upstream.items():
+        refresh_entry(entries[i], _merge_group(group))
+
+    listed = [e for i, e in enumerate(existing) if i in listed_ids]
+    unlisted = [e for i, e in enumerate(existing) if i not in listed_ids]
     return listed, new_entries, unlisted
 
 
