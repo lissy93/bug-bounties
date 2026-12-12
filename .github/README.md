@@ -60,10 +60,11 @@
 - <img src='https://icon.horse/icon/airtable.com' width='16'/> [Airtable](https://airtable.com/security) 💰
 - <img src='https://icon.horse/icon/airvpn.org' width='16'/> [AirVPN](https://airvpn.org/security_policy/) 💰
 - <img src='https://icon.horse/icon/help.airwallex.com' width='16'/> [Airwallex](https://help.airwallex.com/hc/en-gb/articles/900004502526-Bug-Bounty-Program-Rules) 💰
-- <img src='https://icon.horse/icon/www.aven.com' width='16'/> [Aiven](https://www.aven.com/) 💰
+- <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Aiven](https://hackerone.com/aiven_ltd) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Aiven Managed Bug Bounty](https://bugcrowd.com/engagements/aiven-mbb-og) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Akeles Marketplace Bug Bounty](https://bugcrowd.com/engagements/akeles) 💰
 - <img src='https://icon.horse/icon/www.alaan.com' width='16'/> [Alaan](https://www.alaan.com/responsible-disclosure-policy) 💰 🏅
+- <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [Alasco GmbH](https://yeswehack.com/programs/alasco-gmbh-bug-bounty-program) 💰
 - <img src='https://icon.horse/icon/www.alaskaair.com' width='16'/> [Alaska Air](https://www.alaskaair.com/content/about-us/site-info/report-site-security-issues) 🏅
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Alchemix](https://immunefi.com/bug-bounty/alchemix/) 💰
 - <img src='https://icon.horse/icon/www.alcyon.nl' width='16'/> [Alcyon](https://www.alcyon.nl/responsible-disclosure/) 🎁
@@ -73,6 +74,7 @@
 - <img src='https://icon.horse/icon/www.algolia.com' width='16'/> [Algolia](https://www.algolia.com/security) 💰 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Algorand](https://bugcrowd.com/algorand) 💰
 - <img src='https://icon.horse/icon/security.alibaba.com' width='16'/> [Alibaba](https://security.alibaba.com/) 💰 🏅
+- <img src='https://icon.horse/icon/security.alibaba.com' width='16'/> [Aliexpress](https://security.alibaba.com/) 💰 🏅
 - <img src='https://icon.horse/icon/www.aliter.com' width='16'/> [Aliter Technologies](https://www.aliter.com/vulnerability-disclosure-policy/) 🏅
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [Allbridge](https://hackenproof.com/allbridge/allbridge) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Allegro](https://hackerone.com/allegro) 💰
@@ -87,12 +89,14 @@
 - <img src='https://icon.horse/icon/www.alwaysdata.com' width='16'/> [AlwaysData](https://www.alwaysdata.com/en/bug-bounty/) 💰
 - <img src='https://icon.horse/icon/amara.org' width='16'/> [Amara](https://amara.org/en/security) 🏅
 - <img src='https://icon.horse/icon/www.amazon.com' width='16'/> [Amazon](https://www.amazon.com/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=201182150) 💰 🎁
-- <img src='https://icon.horse/icon/aws.amazon.com' width='16'/> [Amazon Web Services](https://aws.amazon.com/security/vulnerability-reporting) 💰 🎁
+- <img src='https://icon.horse/icon/aws.amazon.com' width='16'/> [Amazon Web Services](https://aws.amazon.com/security/vulnerability-reporting) 🎁
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [AMERICAN SYSTEMS](https://hackerone.com/american_systems_bbp) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Amitree Inc](https://hackerone.com/amitree_inc) 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Amoeboids](https://bugcrowd.com/engagements/amoeboids) 💰
 - <img src='https://icon.horse/icon/ampcode.com' width='16'/> [AmpCode.com](https://ampcode.com/security/) 💰
+- <img src='https://icon.horse/icon/www.google.com' width='16'/> [Android](https://www.google.com/about/appsecurity/android-rewards/) 💰 🏅
 - <img src='https://icon.horse/icon/www.anduril.com' width='16'/> [Anduril Industries](https://www.anduril.com) 💰 🎁
+- <img src='https://icon.horse/icon/www.anker-in.com' width='16'/> [Anker](https://www.anker-in.com/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Ankr](https://immunefi.com/bug-bounty/ankr/) 💰
 - <img src='https://icon.horse/icon/www.hacktify.eu' width='16'/> [Antavo Loyalty Management Platform](https://www.hacktify.eu/en/public-programs/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Ante Finance](https://immunefi.com/bug-bounty/antefinance/) 💰
@@ -107,7 +111,7 @@
 - <img src='https://icon.horse/icon/www.apsis.com' width='16'/> [Apsis](https://www.apsis.com/bug-bounty) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [APTIS](https://bugcrowd.com/engagements/epicsumup) 💰
 - <img src='https://icon.horse/icon/www.aquasec.com' width='16'/> [Aqua Security](https://www.aquasec.com/trust/security/responsible-disclosure-program/) 💰
-- <img src='https://icon.horse/icon/ark.io' width='16'/> [Aragon](https://ark.io/blog/ark-development-and-security-bounty-program-arkio-blog) 💰
+- <img src='https://icon.horse/icon/blog.aragon.org' width='16'/> [Aragon](https://blog.aragon.org/aragon-network-bug-bounty/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Arbitrum](https://immunefi.com/bug-bounty/arbitrum/) 💰
 - <img src='https://icon.horse/icon/www.arc.io' width='16'/> [Arc](https://www.arc.io) 💰
 - <img src='https://icon.horse/icon/blog.ark.io' width='16'/> [Ark](https://blog.ark.io/ark-github-development-bounty-113806ae9ffe) 💰 🎁
@@ -122,7 +126,6 @@
 - <img src='https://icon.horse/icon/www.artsy.net' width='16'/> [Artsy](https://www.artsy.net/security) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Aruba Networks](https://bugcrowd.com/aruba-public) 💰 🏅
 - <img src='https://icon.horse/icon/asana.com' width='16'/> [Asana](https://asana.com/bounty) 💰
-- <img src='https://icon.horse/icon/www.devolksbank.nl' width='16'/> [ASN Bank](https://www.devolksbank.nl/over-ons/kwetsbaarheden-melden) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Aspida](https://immunefi.com/bug-bounty/aspida/) 💰
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [AssetMantle](https://hackenproof.com/assetmantle/assetmantle) 💰
 - <img src='https://icon.horse/icon/digitalhealthcompliance.com' width='16'/> [Assuring Medical Apps](https://digitalhealthcompliance.com/disclosure-en/) 💰
@@ -145,6 +148,7 @@
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Aura Finance](https://immunefi.com/bug-bounty/aurafinance/) 💰
 - <img src='https://icon.horse/icon/www.aurasell.ai' width='16'/> [aurasell.ai](https://www.aurasell.ai/bug-bounty) 💰
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [Aurora](https://hackenproof.com/aurora) 💰
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Aurory Managed Bug Bounty Engagement (Pu...](https://bugcrowd.com/engagements/aurory-mbb-og2) 💰
 - <img src='https://icon.horse/icon/auspost.com.au' width='16'/> [Australia Post](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) 🏅
 - <img src='https://icon.horse/icon/www.health.gov.au' width='16'/> [Australian Government Department of Heal...](https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy) 🏅
 - <img src='https://icon.horse/icon/auth0.com' width='16'/> [Auth0](https://auth0.com/responsible-disclosure-policy/) 🏅
@@ -219,6 +223,7 @@
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Bitflow](https://immunefi.com/bug-bounty/bitflow/) 💰
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [BitForex](https://hackenproof.com/bitforex/bitforex) 💰
 - <img src='https://icon.horse/icon/www.bitgo.com' width='16'/> [Bitgo](https://www.bitgo.com/bug-bounty) 💰 🏅
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [BitGo Managed Public Bug Bounty Engageme...](https://bugcrowd.com/engagements/bitgo-mbb-og-public) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [BitGo Mobile Apps Bug Bounty Engagement](https://bugcrowd.com/engagements/bitgo-mobileapps-mbb-og) 💰
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [Bitkub](https://hackenproof.com/bitkub/bitkub) 💰
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [BitMart Exchange](https://hackenproof.com/bitmart-exchange) 💰
@@ -245,6 +250,7 @@
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [BlockPI Network](https://immunefi.com/bug-bounty/blockpinetwork/) 💰
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [BloFin](https://hackenproof.com/blofin/blofin-web-and-mobile) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Blofin Crypto Managed Bug Bounty Engagem...](https://bugcrowd.com/engagements/blofin-crypto-mbb-og) 💰
+- <img src='https://icon.horse/icon/www.google.com' width='16'/> [Blogger](https://www.google.com/about/appsecurity/reward-program/) 💰 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Bloompeak's Bug Bounty](https://bugcrowd.com/engagements/bloompeak) 💰
 - <img src='https://icon.horse/icon/bluecanvas.io' width='16'/> [Blue Canvas](https://bluecanvas.io/report-vulnerability) 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Blue Jeans Network](https://bugcrowd.com/bluejeans) 💰
@@ -283,6 +289,7 @@
 - <img src='https://icon.horse/icon/buddy.works' width='16'/> [Buddy](https://buddy.works/disclosure-policy) 🏅
 - <img src='https://icon.horse/icon/buffer.com' width='16'/> [Buffer](https://buffer.com/legal#security) 💰 🏅
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [Bug Bounty Program - BlaBlaCar](https://yeswehack.com/programs/bug-bounty-program-blablacar) 💰
+- <img src='https://icon.horse/icon/bugbase.in' width='16'/> [BugBase](https://bugbase.in/programs/bugbase) 💰 🎁
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Bugcrowd](https://bugcrowd.com/bugcrowd) 💰 🏅
 - <img src='https://icon.horse/icon/bugify.com' width='16'/> [Bugify](https://bugify.com/security) 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [BugPoC](https://bugcrowd.com/bugpoc-mbb) 💰 🏅
@@ -344,7 +351,9 @@
 - <img src='https://icon.horse/icon/chia.net' width='16'/> [Chia Network](http://chia.net) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Chime](https://hackerone.com/chime) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Chime Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/chime) 💰
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Chipotle Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/chipotle-mbb-og) 💰
 - <img src='https://icon.horse/icon/www.circle.com' width='16'/> [Circle](https://www.circle.com/) 💰
+- <img src='https://icon.horse/icon/circleci.com' width='16'/> [CircleCi](https://circleci.com/security) 🎁
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Cisco Meraki](https://bugcrowd.com/ciscomeraki) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Cisco Networking](https://bugcrowd.com/engagements/cisconetworking) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Cisco ThousandEyes Vulnerability Hunting...](https://bugcrowd.com/engagements/thousandeyes-og) 💰
@@ -412,6 +421,7 @@
 - <img src='https://icon.horse/icon/www.commerzbank.de' width='16'/> [Commerzbank](https://www.commerzbank.de/konzern/sec/security-policy.html) 🏅
 - <img src='https://icon.horse/icon/commonsware.com' width='16'/> [Commonsware](https://commonsware.com/bounty.html) 🎁
 - <img src='https://icon.horse/icon/www.compass.com' width='16'/> [Compass](https://www.compass.com/legal/responsible-disclosure/) 💰
+- <img src='https://icon.horse/icon/bugbounty.compass-security.com' width='16'/> [Compass Security](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) 💰
 - <img src='https://icon.horse/icon/www.compose.com' width='16'/> [Compose](https://www.compose.com/security) 🏅
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Compound Finance](https://immunefi.com/bug-bounty/compoundfinance/) 💰
 - <img src='https://icon.horse/icon/www.conclusion.nl' width='16'/> [Conclusion](https://www.conclusion.nl/kleine-lettertjes/responsible-disclosure) 🏅 🎁
@@ -527,6 +537,7 @@
 - <img src='https://icon.horse/icon/discover.responsibledisclosure.com' width='16'/> [Discover Financial Services](https://discover.responsibledisclosure.com/hc/en-us) 🏅
 - <img src='https://icon.horse/icon/divvyhomes.com' width='16'/> [Divvy Homes](http://divvyhomes.com) 🎁
 - <img src='https://icon.horse/icon/security.dji.com' width='16'/> [DJI](https://security.dji.com/policy) 💰 🏅
+- <img src='https://icon.horse/icon/dnsimple.com' width='16'/> [DNSimple](https://dnsimple.com/security) 🏅
 - <img src='https://icon.horse/icon/dnslookup.pro' width='16'/> [DNSLookup](https://dnslookup.pro/security) 🎁
 - <img src='https://icon.horse/icon/docs.range.org' width='16'/> [docs.range.org](https://docs.range.org/resources/bug-bounty) 💰
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [Doctolib](https://yeswehack.com/programs/doctolib-public-bug-bounty-program) 💰
@@ -646,15 +657,17 @@
 - <img src='https://icon.horse/icon/fetlife.com' width='16'/> [Fetlife](https://fetlife.com) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Fiat Chrysler Automobiles](https://bugcrowd.com/fca) 💰 🏅
 - <img src='https://icon.horse/icon/gobugfree.com' width='16'/> [fidentity](https://gobugfree.com/programs/fidentity) 💰
-- <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Fig](https://hackerone.com/fig) 💰
 - <img src='https://icon.horse/icon/figma.com' width='16'/> [Figma](https://figma.com) 💰
 - <img src='https://icon.horse/icon/security.filecoin.io' width='16'/> [Filecoin](https://security.filecoin.io/bug-bounty/) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Files.com](https://hackerone.com/files) 💰 🏅 🎁
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [FileZilla](https://hackerone.com/filezilla_h1c) 💰 🏅
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [Filmio](https://hackenproof.com/filmio) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [FindOut InfoVis AB - Marketplace Bug Bou...](https://bugcrowd.com/engagements/FindOut-infovis) 💰
+- <img src='https://icon.horse/icon/www.intigriti.com' width='16'/> [Fing Bug Bounty Program](https://www.intigriti.com/programs/lansweeper/fing/detail) 💰
 - <img src='https://icon.horse/icon/fintual.com' width='16'/> [Fintual](https://fintual.com/security-policy.txt) 💰 🏅
+- <img src='https://icon.horse/icon/firebase.google.com' width='16'/> [Firebase](https://firebase.google.com/support/contact/) 🎁
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Fireblocks MPC Managed Bug Bounty Engage...](https://bugcrowd.com/engagements/fireblocks-mbb-og2) 💰
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Fireblocks Web Managed Bug Bounty Engage...](https://bugcrowd.com/engagements/fireblocks-mbb-og) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Firedancer](https://immunefi.com/bug-bounty/firedancer/) 💰
 - <img src='https://icon.horse/icon/www.fireeye.com' width='16'/> [Fireeye](https://www.fireeye.com/company/security.html) 🏅
 - <img src='https://icon.horse/icon/www.first.org' width='16'/> [First](https://www.first.org/about/bugs) 🏅
@@ -666,11 +679,11 @@
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Flare Network](https://immunefi.com/bug-bounty/flarenetwork/) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Flickr](https://hackerone.com/flickr) 💰 🏅
 - <img src='https://icon.horse/icon/www.flipkart.com' width='16'/> [Flipkart](https://www.flipkart.com/pages/security) 💰
-- <img src='https://icon.horse/icon/flo.health' width='16'/> [Flo](https://flo.health/responsible-vulnerability-disclosure-program) 💰
 - <img src='https://icon.horse/icon/www.flocksafety.com' width='16'/> [Flock Safety](https://www.flocksafety.com/legal/vulnerability-disclosure-policy) 🏅
 - <img src='https://icon.horse/icon/docs.floor.xyz' width='16'/> [FloorDAO](https://docs.floor.xyz/v/en/protocol/bug-bounty) 💰
 - <img src='https://icon.horse/icon/floqast.com' width='16'/> [FloQast](https://floqast.com) 💰 🎁
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Flourish](https://bugcrowd.com/flourish) 💰
+- <img src='https://icon.horse/icon/flow.com' width='16'/> [Flow](https://flow.com/flow-responsible-disclosure) 💰
 - <img src='https://icon.horse/icon/www.flutter.com' width='16'/> [Flutter UK&I](https://www.flutter.com/our-business/our-divisions) 💰
 - <img src='https://icon.horse/icon/www.intigriti.com' width='16'/> [Fluvius](https://www.intigriti.com/programs/fluvius/fluvius/detail) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Flux Finance](https://immunefi.com/bug-bounty/fluxfinance/) 💰
@@ -725,6 +738,7 @@
 - <img src='https://icon.horse/icon/bounty.github.com' width='16'/> [Github](https://bounty.github.com/) 💰 🏅 🎁
 - <img src='https://icon.horse/icon/about.gitlab.com' width='16'/> [Gitlab](https://about.gitlab.com/security/disclosure/) 💰 🏅
 - <img src='https://icon.horse/icon/www.glassdoor.com' width='16'/> [Glassdoor](https://www.glassdoor.com/) 💰
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Glassdoor Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/glassdoor-ogbb) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Glean Technologies Public Engagement](https://bugcrowd.com/engagements/glean-technologies-public) 💰
 - <img src='https://icon.horse/icon/www.glia.com' width='16'/> [Glia](https://www.glia.com/security-bounty) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Gliffy](https://bugcrowd.com/engagements/gliffy) 💰
@@ -734,16 +748,19 @@
 - <img src='https://icon.horse/icon/bugbounty.gmx.net' width='16'/> [GMX.net](https://bugbounty.gmx.net/) 💰 🏅
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Gnosis Chain](https://immunefi.com/bug-bounty/gnosischain/) 💰
 - <img src='https://icon.horse/icon/www.joindeed.com' width='16'/> [Go Deed Inc](https://www.joindeed.com/security) 🏅
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [GO-JEK](https://bugcrowd.com/gojek) 💰
 - <img src='https://icon.horse/icon/gobugfree.com' width='16'/> [GObugfree](https://gobugfree.com/programs/bbh) 💰
 - <img src='https://icon.horse/icon/gocardless.com' width='16'/> [gocardless.com](https://gocardless.com) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [GoGoPool](https://immunefi.com/bug-bounty/gogopool/) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [GOJEK](https://hackerone.com/gojek) 💰
 - <img src='https://icon.horse/icon/www.goldmansachs.com' width='16'/> [Goldman Sachs](https://www.goldmansachs.com/privacy-and-cookies/global-privacy-policy.html) 💰 🏅 🎁
 - <img src='https://icon.horse/icon/www.goodrx.com' width='16'/> [GoodRx](https://www.goodrx.com) 💰
+- <img src='https://icon.horse/icon/www.google.com' width='16'/> [Google](https://www.google.com/about/appsecurity/) 💰
+- <img src='https://icon.horse/icon/www.google.com' width='16'/> [Google Chrome](https://www.google.com/about/appsecurity/chrome-rewards/) 💰 🏅
+- <img src='https://icon.horse/icon/www.google.com' width='16'/> [Google PRP](https://www.google.com/about/appsecurity/patch-rewards/index.html) 💰
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [GovTech](https://yeswehack.com/programs/govtech-vulnerability-disclosure-programme-policy) 💰
 - <img src='https://icon.horse/icon/www.tech.gov.sg' width='16'/> [Govtech Singapore](https://www.tech.gov.sg/report_vulnerability) 🏅
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Grab](https://hackerone.com/grab) 💰 🏅
-- <img src='https://icon.horse/icon/github.com' width='16'/> [Grafana](https://github.com/grafana/bugbounty) 💰 🏅
 - <img src='https://icon.horse/icon/www.intigriti.com' width='16'/> [Grafana Labs](https://www.intigriti.com/programs/grafanalabs/grafanaossbbp/detail) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Grammarly](https://hackerone.com/grammarly) 💰 🏅
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Granite Protocol](https://immunefi.com/bug-bounty/granite-protocol/) 💰
@@ -767,10 +784,10 @@
 - <img src='https://icon.horse/icon/hackchecks.in' width='16'/> [Hackchecks Infosec Solutions](https://hackchecks.in/responsible-disclosure/) 🏅
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [HackenProof](https://hackenproof.com/hacken/hackenproof) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Hackerone](https://hackerone.com/security) 💰 🏅
-- <img src='https://icon.horse/icon/bugbounty.compass-security.com' width='16'/> [Hacking-Lab](https://bugbounty.compass-security.com/bug-bounties/compass-bug-bounty) 💰
+- <img src='https://icon.horse/icon/www.hackerrank.com' width='16'/> [HackerRank](https://www.hackerrank.com/trust/security/) 🎁
+- <img src='https://icon.horse/icon/bugbounty.compass-security.com' width='16'/> [Hacking-Lab](https://bugbounty.compass-security.com/bug-bounties/hacking-lab-bug-bounty) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Hake Finance](https://immunefi.com/bounty/hakkafinance/) 💰
 - <img src='https://icon.horse/icon/www.halodoc.com' width='16'/> [Halodoc](https://www.halodoc.com/security) 💰 🏅
-- <img src='https://icon.horse/icon/www.atlassian.com' width='16'/> [halp.com](https://www.atlassian.com/trust/security/report-a-vulnerability) 💰
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [HARMAN International](https://yeswehack.com/programs/harman-international-web-applications) 💰
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [HARMAN International - Web Applications](https://yeswehack.com/programs/harman-international-web-applications) 💰
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [Harman International Lifestyle Products ...](https://yeswehack.com/programs/harman-international-public-bug-bounty) 💰
@@ -792,7 +809,7 @@
 - <img src='https://icon.horse/icon/www.hex-rays.com' width='16'/> [Hex-Rays](https://www.hex-rays.com/bugbounty/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Hibachi](https://immunefi.com/bug-bounty/hibachi/) 💰
 - <img src='https://icon.horse/icon/www.hidglobal.com' width='16'/> [HID](https://www.hidglobal.com/security-center) 🏅
-- <img src='https://icon.horse/icon/bugbase.in' width='16'/> [Hike](https://bugbase.in/programs/bugbase) 💰 🎁
+- <img src='https://icon.horse/icon/bugbase.in' width='16'/> [Hike](https://bugbase.in/programs/hike-bugbounty) 💰
 - <img src='https://icon.horse/icon/hilton.com' width='16'/> [Hilton](http://hilton.com) 💰 🎁
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Hilton Bounty](https://hackerone.com/hilton) 💰
 - <img src='https://icon.horse/icon/www.hitachi.com' width='16'/> [Hitachi](https://www.hitachi.com/hirt/) 🏅
@@ -952,6 +969,7 @@
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Kiln (dApp/Infra)](https://immunefi.com/bug-bounty/kiln-webapp/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Kiln DeFi](https://immunefi.com/bug-bounty/kiln-defi/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Kiln On-Chain v1](https://immunefi.com/bug-bounty/kiln-on-chain-v1/) 💰
+- <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Kiln On-Chain v2](https://immunefi.com/bug-bounty/kiln/) 💰
 - <img src='https://icon.horse/icon/www.kindo.ai' width='16'/> [kindo.ai](https://www.kindo.ai/vulnerability-disclosure-program) 💰 🏅 🎁
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Kindred Group](https://hackerone.com/kindred_group) 💰
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [KINZA](https://hackenproof.com/kinza/kinza-smart-contracts) 💰
@@ -1008,8 +1026,10 @@
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Lightspeed Retail](https://bugcrowd.com/engagements/lightspeed-retail) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Lime](https://bugcrowd.com/lime) 💰 🏅
 - <img src='https://icon.horse/icon/bugbounty.linecorp.com' width='16'/> [LINE](https://bugbounty.linecorp.com/en/) 💰 🏅
+- <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Linea](https://immunefi.com/bug-bounty/linea/) 💰
 - <img src='https://icon.horse/icon/linear.app' width='16'/> [Linear](https://linear.app/security/vulnerability) 💰
 - <img src='https://icon.horse/icon/security.linkedin.com' width='16'/> [Linkedin](https://security.linkedin.com/vulnerabilty-disclosure) 💰
+- <img src='https://icon.horse/icon/www.belkin.com' width='16'/> [Linksys](https://www.belkin.com/us/security/) 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Linktree](https://bugcrowd.com/linktree-mbb-og) 💰
 - <img src='https://icon.horse/icon/www.liquidweb.com' width='16'/> [Liquid Web](https://www.liquidweb.com/about-us/policies/bug-bounty-program/) 💰
 - <img src='https://icon.horse/icon/lisk.io' width='16'/> [Lisk](https://lisk.io/bug-bounty-program) 💰
@@ -1104,6 +1124,7 @@
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Metronome](https://immunefi.com/bug-bounty/metronome/) 💰
 - <img src='https://icon.horse/icon/github.com' width='16'/> [MEV-Boost](https://github.com/flashbots/mev-boost/blob/main/SECURITY.md) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [MGM China Holdings Limited Managed Bug B...](https://bugcrowd.com/engagements/mgmmacau-mbb-og) 💰
+- <img src='https://icon.horse/icon/technet.microsoft.com' width='16'/> [Microsoft (Online Services)](https://technet.microsoft.com/en-us/security/dn800983) 🏅
 - <img src='https://icon.horse/icon/www.microstrategy.com' width='16'/> [MicroStrategy](https://www.microstrategy.com/us/bug-bounty-program) 💰
 - <img src='https://icon.horse/icon/www.mimecast.com' width='16'/> [Mimecast](https://www.mimecast.com/responsible-disclosure/) 🏅
 - <img src='https://icon.horse/icon/www.gov.uk' width='16'/> [Ministry of Defence](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) 🎁
@@ -1168,6 +1189,7 @@
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [NEAR](https://hackenproof.com/near) 💰
 - <img src='https://icon.horse/icon/www.nedap.com' width='16'/> [Nedap](https://www.nedap.com/en/coordinated-vulnerability-disclosure-policy) 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Nemetschek](https://bugcrowd.com/engagements/nemetschek) 💰
+- <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Neo](https://immunefi.com/bug-bounty/neo/) 💰
 - <img src='https://icon.horse/icon/neo4j.com' width='16'/> [Neo4j](https://neo4j.com/trust-center/responsible-disclosure/) 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [NEOGOV Public Assets](https://bugcrowd.com/engagements/neohrms) 💰
 - <img src='https://icon.horse/icon/neon.tech' width='16'/> [Neon](http://neon.tech) 💰
@@ -1183,6 +1205,7 @@
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [New Relic](https://hackerone.com/newrelic) 💰 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [New Relic Public Bug Bounty Program](https://bugcrowd.com/engagements/newrelic-mbb-og-public) 💰
 - <img src='https://icon.horse/icon/newegg.com' width='16'/> [Newegg](https://newegg.com) 💰
+- <img src='https://icon.horse/icon/www.intigriti.com' width='16'/> [Nexo](https://www.intigriti.com/programs/nexo/nexo/detail) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Nextcloud](https://hackerone.com/nextcloud) 💰 🏅
 - <img src='https://icon.horse/icon/www.nextiva.com' width='16'/> [Nextiva](https://www.nextiva.com/security-policy.html) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Nextup.ai](https://bugcrowd.com/engagements/nextupai) 💰
@@ -1196,7 +1219,7 @@
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Ninja Kiwi](https://hackerone.com/ninja-kiwi) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Nintendo](https://hackerone.com/nintendo) 💰 🏅
 - <img src='https://icon.horse/icon/www.nn-group.com' width='16'/> [NN Group](https://www.nn-group.com/ethical-hacking-responsible-disclosure) 💰
-- <img src='https://icon.horse/icon/nodejs.org' width='16'/> [no.de](https://nodejs.org/en/security/) 💰
+- <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Node.js](https://hackerone.com/nodejs) 💰 🏅
 - <img src='https://icon.horse/icon/www.nokia.com' width='16'/> [Nokia](https://www.nokia.com/responsible-disclosure/) 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Nord Security Managed Bug Bounty Engagem...](https://bugcrowd.com/engagements/nord-security-mbb) 💰
 - <img src='https://icon.horse/icon/www.nordnet.se' width='16'/> [Nordnet](https://www.nordnet.se/security-disclosure) 🏅
@@ -1208,6 +1231,7 @@
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Notepad++](https://hackerone.com/notepad-plus-plus) 🏅
 - <img src='https://icon.horse/icon/www.notion.so' width='16'/> [Notion](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) 💰
 - <img src='https://icon.horse/icon/www.notion.com' width='16'/> [Notion Labs, Inc.](https://www.notion.com) 💰
+- <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Notional](https://immunefi.com/bug-bounty/notional/) 💰
 - <img src='https://icon.horse/icon/nowpayments.io' width='16'/> [NOWPayments](https://nowpayments.io/doc/NOWPayments_BugBounty_program.pdf) 💰
 - <img src='https://icon.horse/icon/nozbe.com' width='16'/> [Nozbe](https://nozbe.com/bug-bounty/) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Nubank](https://hackerone.com/nubank) 💰
@@ -1281,16 +1305,19 @@
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Optimism](https://immunefi.com/bug-bounty/optimism/) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Optimizely](https://bugcrowd.com/optimizely) 💰 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Optus Managed Bug Bounty](https://bugcrowd.com/engagements/optus-mbb-og) 💰
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Opus Guard Marketplace Managed Bug Bount...](https://bugcrowd.com/engagements/opus-guard-market) 💰
 - <img src='https://icon.horse/icon/www.orangecyberdefense.com' width='16'/> [Orange Cyberdefense](https://www.orangecyberdefense.com/de/vulnerability-disclosure-policy) 🏅
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Orca](https://immunefi.com/bug-bounty/orca/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Orderly Network](https://immunefi.com/bug-bounty/orderlynetwork/) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Orderly Network Public Managed Bug Bount...](https://bugcrowd.com/engagements/orderlynetwork-mbb-og2) 💰
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Orderly Network: Bug Bounty Program](https://bugcrowd.com/engagements/orderlynetwork-mbb-og) 💰
 - <img src='https://icon.horse/icon/der.orf.at' width='16'/> [ORF](https://der.orf.at/vdp100.html) 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Origin Energy](https://bugcrowd.com/originenergy-og1) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Origin Protocol](https://immunefi.com/bug-bounty/originprotocol/) 💰
 - <img src='https://icon.horse/icon/orionhealth.com' width='16'/> [Orion Health](https://orionhealth.com/us/support/responsible-disclosure/) 🏅
-- <img src='https://icon.horse/icon/www.google.com' width='16'/> [Orkut](https://www.google.com/about/appsecurity/reward-program/) 💰 🏅 🎁
+- <img src='https://icon.horse/icon/www.google.com' width='16'/> [Orkut](https://www.google.com/about/appsecurity/reward-program/) 💰 🏅
 - <img src='https://icon.horse/icon/oroinc.com' width='16'/> [Oro](https://oroinc.com/bug-bounty/) 💰
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [OSL Managed Public Bug Bounty Engagement](https://bugcrowd.com/engagements/osl-mbb-og1) 💰
 - <img src='https://icon.horse/icon/www.oslobors.no' width='16'/> [OSLO BORS](https://www.oslobors.no/ob_eng/Oslo-Boers/About-Oslo-Boers/Responsible-Disclosure) 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [OST Consulting SRL Marketplace Managed B...](https://bugcrowd.com/engagements/ost-consulting-market) 💰
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [OTTO.DE Bug Bounty](https://yeswehack.com/programs/otto-de-bug-bounty) 💰
@@ -1420,11 +1447,11 @@
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [PureVPN](https://bugcrowd.com/purevpn) 💰 🏅
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Push Protocol](https://immunefi.com/bug-bounty/pushprotocol/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Pyth Network](https://immunefi.com/bug-bounty/pythnetwork/) 💰
-- <img src='https://icon.horse/icon/www.python.org' width='16'/> [Python](https://www.python.org/news/security/) 💰 🏅
 
 </details>
 <details open><summary><h4>Q</h4></summary>
 
+- <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Q Blockchain](https://immunefi.com/bug-bounty/qblockchain/) 💰
 - <img src='https://icon.horse/icon/www.qiwi.ru' width='16'/> [Qiwi](https://www.qiwi.ru/page/hack.action) 💰
 - <img src='https://icon.horse/icon/cr.yp.to' width='16'/> [Qmail](https://cr.yp.to/qmail/guarantee.html) 💰
 - <img src='https://icon.horse/icon/www.qnap.com' width='16'/> [QNAP](https://www.qnap.com/en/security-bounty-program) 💰 🏅
@@ -1506,6 +1533,7 @@
 - <img src='https://icon.horse/icon/www.riskalyze.com' width='16'/> [Riskalyze](https://www.riskalyze.com/security-response) 🏅
 - <img src='https://icon.horse/icon/www.intigriti.com' width='16'/> [Rivian Bug Bounty](https://www.intigriti.com/programs/rivian/rivianbugbounty/detail) 💰
 - <img src='https://icon.horse/icon/roadie.io' width='16'/> [Roadie](https://roadie.io/security/responsible-disclosure/) 🎁
+- <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Robinhood](https://hackerone.com/robinhood) 💰 🏅
 - <img src='https://icon.horse/icon/robinhood.com' width='16'/> [Robinhood Markets](http://robinhood.com) 💰
 - <img src='https://icon.horse/icon/www.roblox.com' width='16'/> [Roblox](https://www.roblox.com) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Rocket Pool](https://immunefi.com/bug-bounty/rocketpool/) 💰
@@ -1593,7 +1621,7 @@
 - <img src='https://icon.horse/icon/www.sidefx.com' width='16'/> [Sidefx](https://www.sidefx.com/responsible-disclosure-program/) 💰 🏅
 - <img src='https://icon.horse/icon/www.sidn.nl' width='16'/> [sidn](https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach) 🎁
 - <img src='https://icon.horse/icon/new.siemens.com' width='16'/> [Siemens](https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html) 🏅
-- <img src='https://icon.horse/icon/support.signal.org' width='16'/> [Signal](https://support.signal.org/hc/en-us/articles/360007320791-How-can-I-report-a-security-vulnerability-) 💰
+- <img src='https://icon.horse/icon/www.signalfx.com' width='16'/> [SignalFX](https://www.signalfx.com/trust/security/responsible-disclosure) 💰 🏅
 - <img src='https://icon.horse/icon/signup.com' width='16'/> [Signup](https://signup.com/responsible-disclosure-policy) 🏅
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Silo Finance V2](https://immunefi.com/bug-bounty/silofinance-v2/) 💰
 - <img src='https://icon.horse/icon/silvergoldbull.com' width='16'/> [Silvergoldbull](https://silvergoldbull.com/bug-bounty/) 💰
@@ -1628,6 +1656,8 @@
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Snapchat](https://hackerone.com/snapchat) 💰 🏅
 - <img src='https://icon.horse/icon/snapdeploy.dev' width='16'/> [SnapDeploy](https://snapdeploy.dev/blog/bug-bounty-rewards-report-issues) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [SnapNames VDP](https://bugcrowd.com/snapnames-vdp) 💰
+- <img src='https://icon.horse/icon/immunefi.com' width='16'/> [SNS](https://immunefi.com/bug-bounty/sns/) 💰
+- <img src='https://icon.horse/icon/www.devolksbank.nl' width='16'/> [SNS Bank](https://www.devolksbank.nl/veiligheid.html) 💰
 - <img src='https://icon.horse/icon/snyk.io' width='16'/> [Snyk](https://snyk.io/docs/security) 💰 🏅
 - <img src='https://icon.horse/icon/www.intigriti.com' width='16'/> [Social Deal](https://www.intigriti.com/programs/socialdeal/socialdeal/detail) 💰
 - <img src='https://icon.horse/icon/socket.dev' width='16'/> [Socket](https://socket.dev/security/disclosure) 💰
@@ -1645,8 +1675,9 @@
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Soteri Marketplace Bug Bounty](https://bugcrowd.com/engagements/soteri) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [SoundCloud](https://bugcrowd.com/soundcloud) 💰 🏅
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [Spacelift.io](https://yeswehack.com/programs/spacelift-io-bug-bounty-program) 💰
-- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [SpaceX](https://bugcrowd.com/spacex) 💰 🎁
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [SpaceX](https://bugcrowd.com/spacex) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [SpaceX/Starlink](https://bugcrowd.com/engagements/spacex) 💰
+- <img src='https://icon.horse/icon/spacexsi.com' width='16'/> [SpaceXSI](https://spacexsi.com) 💰 🎁
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Spark](https://immunefi.com/bug-bounty/sparklend/) 💰
 - <img src='https://icon.horse/icon/spectrocoin.com' width='16'/> [spectrocoin.com](https://spectrocoin.com/bug-bounty.html) 💰
 - <img src='https://icon.horse/icon/www.spendesk.com' width='16'/> [Spendesk](https://www.spendesk.com/.well-known/security.txt) 💰
@@ -1769,7 +1800,7 @@
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [The Trade Desk](https://bugcrowd.com/engagements/thetradedesk-mbb) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [TheFork Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/thefork-mbb-og) 💰
 - <img src='https://icon.horse/icon/www.thinkful.com' width='16'/> [Thinkful](https://www.thinkful.com/responsible-disclosure/) 🏅
-- <img src='https://icon.horse/icon/gobugfree.com' width='16'/> [Threema](https://gobugfree.com/programs/fidentity) 💰
+- <img src='https://icon.horse/icon/app.gobugfree.com' width='16'/> [Threema](https://app.gobugfree.com/programs/threema) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Threshold Network](https://immunefi.com/bug-bounty/thresholdnetwork/) 💰
 - <img src='https://icon.horse/icon/help.thumbtack.com' width='16'/> [Thumbtack](https://help.thumbtack.com/article/responsible-disclosure-policy) 🏅
 - <img src='https://icon.horse/icon/tiaa.responsibledisclosure.com' width='16'/> [TIAA](https://tiaa.responsibledisclosure.com/hc/en-us) 🏅
@@ -1850,6 +1881,7 @@
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Ubiquiti Networks](https://hackerone.com/ui) 💰 🏅
 - <img src='https://icon.horse/icon/support.udemy.com' width='16'/> [Udemy](https://support.udemy.com/hc/en-us/articles/229232627-Report-a-Security-Vulnerability) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [UiPath](https://hackerone.com/uipath) 🏅
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Ultra Mobile Mobile Apps Bug Bounty Enga...](https://bugcrowd.com/engagements/ultramobile-mobile-apps) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Ultra Mobile Public Bug Bounty Engagemen...](https://bugcrowd.com/engagements/ultramobile-public) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Ultra Mobile Public ECOMM 2025 Bug Bount...](https://bugcrowd.com/engagements/ultramobile-ecomm) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Ultra Mobile Retailer Portal Bug Bounty ...](https://bugcrowd.com/engagements/ultramobile-retailer-portal) 💰
@@ -1898,11 +1930,13 @@
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Valve Software](https://hackerone.com/valve) 💰
 - <img src='https://icon.horse/icon/www.vanlanschotkempen.com' width='16'/> [Van Lanschot Kempen](https://www.vanlanschotkempen.com/en-nl/security/responsible-disclosure-policy) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Vanilla](https://hackerone.com/vanilla) 💰 🏅
+- <img src='https://icon.horse/icon/www.varonis.com' width='16'/> [Varonis](https://www.varonis.com/) 💰
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [Vaultka](https://hackenproof.com/vaultka/vaultka-smart-contracts) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [VeChain](https://immunefi.com/bug-bounty/vechain/) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Vectors Bug Bounty](https://bugcrowd.com/engagements/vectors-marketplace) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Velodrome Finance](https://immunefi.com/bug-bounty/velodromefinance/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Velvet Capital](https://immunefi.com/bug-bounty/velvetcapital/) 💰
+- <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Velvet Capital V2](https://immunefi.com/bug-bounty/velvet-capital-v2/) 💰
 - <img src='https://icon.horse/icon/vend.com' width='16'/> [Vend.com](https://vend.com/responsible-disclosure-policy.txt) 🏅
 - <img src='https://icon.horse/icon/www.veracode.com' width='16'/> [Veracode](https://www.veracode.com/legal-privacy/responsible-disclosure-policy) 🏅
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Vercel](https://hackerone.com/vercel) 💰
@@ -1926,6 +1960,7 @@
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [VINCI SA - Public program](https://yeswehack.com/programs/vincisa-public-program) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Vinted Bug Bounty](https://bugcrowd.com/engagements/vinted-uab-mbb) 💰
 - <img src='https://icon.horse/icon/www.virtru.com' width='16'/> [Virtru](https://www.virtru.com/responsible-disclosure/) 🏅
+- <img src='https://icon.horse/icon/usa.visa.com' width='16'/> [Visa](https://usa.visa.com/about-visa/vulnerability-disclosure.html) 💰
 - <img src='https://icon.horse/icon/www.visma.com' width='16'/> [Visma](https://www.visma.com/trust-centre/smb/security-and-privacy/operational/responsible-disclosure/) 💰 🏅
 - <img src='https://icon.horse/icon/app.intigriti.com' width='16'/> [Visma Public](https://app.intigriti.com/researcher/programs/visma/visma/detail) 💰
 - <img src='https://icon.horse/icon/vista.co' width='16'/> [Vista Entertainment Solutions](https://vista.co/responsible-disclosure-policy/) 🏅
@@ -2015,6 +2050,7 @@
 <details open><summary><h4>Y</h4></summary>
 
 - <img src='https://icon.horse/icon/app.intigriti.com' width='16'/> [Yahoo!](https://app.intigriti.com/programs/yahoo/yahoobugbounty/detail) 💰
+- <img src='https://icon.horse/icon/technet.microsoft.com' width='16'/> [Yammer](https://technet.microsoft.com/en-us/security/dn800983) 💰
 - <img src='https://icon.horse/icon/yandex.com' width='16'/> [Yandex](https://yandex.com/bugbounty/report/) 💰 🏅
 - <img src='https://icon.horse/icon/www.yatra.com' width='16'/> [YATRA](https://www.yatra.com/online/bug-bounty) 💰 🏅
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Yearn Finance](https://immunefi.com/bug-bounty/yearnfinance/) 💰
@@ -2041,6 +2077,7 @@
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [ZECIBLE PUBLIC BUG BOUNTY PROGRAM](https://yeswehack.com/programs/zecible-public-bug-bounty-program) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [ZEIT](https://hackerone.com/zeit) 🏅
 - <img src='https://icon.horse/icon/www.zendesk.de' width='16'/> [Zendesk](https://www.zendesk.de/company/policies-procedures/responsible-disclosure-policy/) 💰 🏅
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Zendesk Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/zendesk) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Zenlink](https://immunefi.com/bug-bounty/zenlink/) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Zenly](https://hackerone.com/zenly) 💰
 - <img src='https://icon.horse/icon/zenya-software.com' width='16'/> [Zenya](https://zenya-software.com/coordinated-vulnerability-disclosure/) 💰
