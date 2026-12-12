@@ -16,7 +16,7 @@ import logging
 import os
 import re
 import sys
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -188,19 +188,14 @@ def fetch_source(name: str, url: str) -> tuple[str, list | dict | None]:
 
 
 def fetch_all(skip: list[str] | None = None) -> dict[str, list | dict]:
-    """Fetch all sources in parallel, returns {name: data}."""
-    skip = set(skip or [])
-    results = {}
+    """Fetch sources in parallel. Returns {name: data} in SOURCES order,
+    which keeps dedup tie-breaks stable between runs."""
+    names = [n for n in SOURCES if n not in (skip or [])]
     with ThreadPoolExecutor(max_workers=8) as pool:
-        futures = {
-            pool.submit(fetch_source, name, url): name
-            for name, url in SOURCES.items() if name not in skip
-        }
-        for future in as_completed(futures):
-            name, data = future.result()
-            if data is not None:
-                results[name] = data
-                logger.debug(f"Fetched {name} ({_count_raw(data)} entries)")
+        fetched = pool.map(fetch_source, names, [SOURCES[n] for n in names])
+    results = {name: data for name, data in fetched if data is not None}
+    for name, data in results.items():
+        logger.debug(f"Fetched {name} ({_count_raw(data)} entries)")
     return results
 
 
