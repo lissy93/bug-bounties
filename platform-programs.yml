@@ -17436,12 +17436,6 @@ companies:
   rewards:
   - '*bounty'
   max_payout: 250000.0
-- company: Python
-  url: https://www.python.org/news/security/
-  contact: mailto:security@python.org
-  rewards:
-  - '*bounty'
-  - '*recognition'
 - company: Python Cryptographic
   url: https://hackerone.com/pyca
   contact: https://hackerone.com/pyca
