@@ -2180,7 +2180,7 @@
 The objective of this repo is to provide a centralized listing of public bounty programs, along with contact details and rewards.
 Which can either be browsed via the [website](https://bug-bounties.as93.net) or integrated into your workflow using [MCP server](https://bug-bounties.as93.net/mcp) or [API](https://bug-bounties.as93.net/api).
 
-We maintain a directory of independently-run programs in [`independent-programs.yml`](https://github.com/Lissy93/bug-bounties/blob/main/independent-programs.yml), and we also aggregate data from public sources (such as HackerOne, Bugcrowd, Intigriti, YesWeHack, Federacy, Disclose, etc), which is then normalized, deduplicated, validated against a schema, and merged into [`platform-programs.yml`](https://github.com/Lissy93/bug-bounties/blob/main/platform-programs.yml).
+We maintain a directory of independently-run programs in [`independent-programs.yml`](https://github.com/Lissy93/bug-bounties/blob/main/independent-programs.yml), and we also aggregate data from public sources (such as HackerOne, Bugcrowd, Intigriti, YesWeHack, Immunefi, Disclose, etc), which is then normalized, deduplicated, validated against a schema, and synced into [`platform-programs.yml`](https://github.com/Lissy93/bug-bounties/blob/main/platform-programs.yml).
 
 ```mermaid
 graph LR
