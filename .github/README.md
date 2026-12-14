@@ -79,6 +79,7 @@
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [Allbridge](https://hackenproof.com/allbridge/allbridge) 💰
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Allegro](https://hackerone.com/allegro) 💰
 - <img src='https://icon.horse/icon/www.alliander.com' width='16'/> [Alliander](https://www.alliander.com/en/coordinated-vulnerability-disclosure) 🎁
+- <img src='https://icon.horse/icon/allswap.io' width='16'/> [AllSwap](https://allswap.io/disclosure) 🏅
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Almarise Marketplace Managed Bug Bounty ...](https://bugcrowd.com/engagements/almarise-market) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Alpen Labs](https://immunefi.com/bug-bounty/alpen-labs/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Alpha Venture DAO](https://immunefi.com/bug-bounty/AlphaVentureDAO/) 💰
