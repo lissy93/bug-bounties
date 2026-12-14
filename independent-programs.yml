@@ -262,6 +262,29 @@ companies:
   reporting_url: https://www.alliander.com/en/contact-form-cvd/
   swag_details: Alliander Security Hoodie
 
+- company: AllSwap
+  url: https://allswap.io/disclosure
+  contact: mailto:service@allswap.io
+  rewards:
+  - '*recognition'
+  program_type: vdp
+  status: active
+  safe_harbor: full
+  allows_disclosure: true
+  description: Non-custodial cross-chain crypto swap aggregator supporting 46 blockchains. Coordinated Vulnerability Disclosure Policy with full safe harbor and acknowledgments.
+  excluded_methods:
+  - dos
+  - social_engineering
+  - phishing
+  - physical_access
+  domains:
+  - allswap.io
+  - api.allswap.io
+  testing_policy_url: https://allswap.io/security
+  hall_of_fame_url: https://allswap.io/disclosure#thanks
+  reporting_url: https://allswap.io/disclosure
+  requires_account: false
+
 - company: AlmaLinux
   url: https://almalinux.org/p/vulnerability-disclosure-policy/
   contact: mailto:security@almalinux.org
