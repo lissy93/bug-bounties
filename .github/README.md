@@ -1934,6 +1934,7 @@
 - <img src='https://icon.horse/icon/hackenproof.com' width='16'/> [Vaultka](https://hackenproof.com/vaultka/vaultka-smart-contracts) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [VeChain](https://immunefi.com/bug-bounty/vechain/) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Vectors Bug Bounty](https://bugcrowd.com/engagements/vectors-marketplace) 💰
+- <img src='https://icon.horse/icon/veerswap.com' width='16'/> [VeerSwap](https://veerswap.com/security) 🏅
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Velodrome Finance](https://immunefi.com/bug-bounty/velodromefinance/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Velvet Capital](https://immunefi.com/bug-bounty/velvetcapital/) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Velvet Capital V2](https://immunefi.com/bug-bounty/velvet-capital-v2/) 💰
