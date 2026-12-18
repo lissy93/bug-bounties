@@ -5952,6 +5952,24 @@ companies:
   - Vulnerabilities solely affecting the marketing website at www.vanta.com
   - Reports that describe theoretical attack vectors without substantiated proof of exploitability
 
+- company: VeerSwap
+  url: https://veerswap.com/security
+  contact: mailto:support@veerswap.com
+  rewards:
+  - '*recognition'
+  program_type: vdp
+  status: active
+  preferred_languages: English
+  description: Non-custodial cross-chain swap service vulnerability disclosure policy covering the public web application and public endpoints. Monetary bug bounties are not currently offered; good-faith reports can be submitted by email.
+  excluded_methods:
+  - dos
+  - social_engineering
+  - phishing
+  - physical_access
+  - automated_scanning
+  domains:
+  - veerswap.com
+
 - company: Vend.com
   url: https://vend.com/responsible-disclosure-policy.txt
   contact: mailto:responsible-disclosure@vend.com
