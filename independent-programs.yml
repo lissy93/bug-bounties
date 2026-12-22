@@ -1891,6 +1891,40 @@ companies:
   - '*.fluxerstatic.com'
   - '*.fluxer.media'
 
+- company: Foresight Convergent Labs
+  url: https://foresightconvergentlabs.com/bug-bounty
+  contact: mailto:admin@foresightconvergentlabs.com
+  rewards:
+  - '*bounty'
+  - '*recognition'
+  program_type: bounty
+  status: paused
+  safe_harbor: full
+  allows_disclosure: true
+  preferred_languages: English
+  description: >-
+    Independent bug bounty for FCL-owned assets (apex/www, account, agent,
+    support subdomains and free tools under /tools/). Bounties are USD value
+    paid in Monero (XMR): Low $3-10, Medium $10-25, High $25-75,
+    Critical $75-200; Informational is credit only. Coordinated disclosure
+    after fix or 90 days. Tickets subdomain and FCL Keyboard are out of scope.
+  domains:
+  - foresightconvergentlabs.com
+  - account.foresightconvergentlabs.com
+  - agent.foresightconvergentlabs.com
+  - support.foresightconvergentlabs.com
+  min_payout: 3
+  max_payout: 200
+  currency: USD
+  payout_table:
+    low: 10
+    medium: 25
+    high: 75
+    critical: 200
+  disclosure_timeline_days: 90
+  testing_policy_url: https://foresightconvergentlabs.com/bug-bounty
+  requires_account: false
+
 - company: forexfactory.com
   url: https://www.forexfactory.com/bug-bounty
   rewards:
