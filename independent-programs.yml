@@ -1898,7 +1898,7 @@ companies:
   - '*bounty'
   - '*recognition'
   program_type: bounty
-  status: active
+  status: paused
   safe_harbor: full
   allows_disclosure: true
   preferred_languages: English
