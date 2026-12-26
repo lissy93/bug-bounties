@@ -734,6 +734,7 @@
 - <img src='https://icon.horse/icon/docs.gitcoin.co' width='16'/> [Gitcoin](https://docs.gitcoin.co/mk_securitybounty/) 💰
 - <img src='https://icon.horse/icon/bounty.github.com' width='16'/> [Github](https://bounty.github.com/) 💰 🏅 🎁
 - <img src='https://icon.horse/icon/about.gitlab.com' width='16'/> [Gitlab](https://about.gitlab.com/security/disclosure/) 💰 🏅
+- <img src='https://icon.horse/icon/www.gladia.io' width='16'/> [gladia.io](https://www.gladia.io/bug-bounty) 💰 🏅
 - <img src='https://icon.horse/icon/www.glassdoor.com' width='16'/> [Glassdoor](https://www.glassdoor.com/) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Glassdoor Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/glassdoor-ogbb) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Glean Technologies Public Engagement](https://bugcrowd.com/engagements/glean-technologies-public) 💰
