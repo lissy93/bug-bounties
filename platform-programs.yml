@@ -2076,7 +2076,7 @@ companies:
   - '*bounty'
   managed: true
   safe_harbor: full
-  max_payout: 20000.0
+  max_payout: 2500.0
 - company: Axon
   url: https://www.axon.com/penetration-testing--vulnerability-disclosure
   contact: mailto:infosec@axon.com
@@ -3389,6 +3389,19 @@ companies:
   rewards:
   - '*bounty'
   max_payout: 250000.0
+- company: Business Insider
+  url: https://www.intigriti.com/programs/axelspringerse/insiderinc/detail
+  handle: insiderinc
+  contact: https://www.intigriti.com/programs/axelspringerse/insiderinc/detail
+  rewards: []
+  currency: EUR
+  domains:
+  - businessinsider.com
+  - i.insider.com
+  - image.businessinsider.com
+  - image.insider.com
+  - insider.com
+  - markets.businessinsider.com
 - company: Buttonwood
   url: https://immunefi.com/bug-bounty/buttonwood/
   contact: https://immunefi.com/bug-bounty/buttonwood/
@@ -4435,7 +4448,7 @@ companies:
   contact: https://www.intigriti.com/programs/cmcom/cmcom/detail
   rewards:
   - '*bounty'
-  max_payout: 2625.0
+  max_payout: 2500.0
   min_payout: 5.0
   currency: EUR
   domains:
@@ -5213,6 +5226,8 @@ companies:
   - flowsecurity.app
   - humio.com
   - hybrid-analysis.com
+  - onum-labs.com
+  - onum.com
   - play.google.com
   - preempt.com
   - preemptsecurity.com
@@ -6384,26 +6399,7 @@ companies:
   - '*bounty'
   - '*recognition'
   safe_harbor: partial
-  max_payout: 10000.0
-  min_payout: 100.0
   currency: USD
-  domains:
-  - api.dropbox.com
-  - app.reclaim.ai
-  - com.dropbox.android
-  - com.dropbox.dash
-  - dash.ai
-  - dash.dropbox.com
-  - docsend.com
-  - dropbox.com
-  - dropboxer.net
-  - dropboxforum.com
-  - dropboxpartners.com
-  - hellofax.com
-  - hellosign.com
-  - helloworks.com
-  - reclaim.ai
-  - sign.dropbox.com
 - company: dropbox.com.go.snip.ly
   url: https://hackerone.com/dropbox/
   contact: https://hackerone.com/dropbox/
@@ -6429,7 +6425,7 @@ companies:
   contact: https://www.intigriti.com/programs/dstny/dstnybugbounty/detail
   rewards:
   - '*bounty'
-  max_payout: 770.0
+  max_payout: 270.0
   currency: EUR
   domains:
   - docs.google.com
@@ -6503,39 +6499,6 @@ companies:
   contact: https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/data-leak-vulnerability-abuse-computer-systems-report
   rewards:
   - '*swag'
-- company: Dyson
-  url: http://dyson.com
-  handle: dyson
-  contact: https://hackerone.com/dyson
-  rewards:
-  - '*bounty'
-  managed: true
-  domains:
-  - api.dyson.at
-  - api.dyson.be
-  - api.dyson.ch
-  - api.dyson.co.uk
-  - api.dyson.com
-  - api.dyson.de
-  - api.dyson.dk
-  - api.dyson.es
-  - api.dyson.fr
-  - api.dyson.ie
-  - api.dyson.it
-  - api.dyson.nl
-  - api.dyson.no
-  - api.dyson.pt
-  - api.dyson.se
-  - api.dysoncanada.ca
-  - api.fi.dyson.com
-  - com.dyson.mobile.android
-  - cp.dyson.com
-  - dyson.ae
-  - dyson.at
-  - dyson.be
-  - dyson.ch
-  - dyson.cn
-  - dyson.co.il
 - company: e-tracker
   url: https://www.intigriti.com/programs/bpost/e-tracker/detail
   handle: e-tracker
@@ -7456,22 +7419,7 @@ companies:
   - '*bounty'
   - '*recognition'
   - '*swag'
-  managed: false
   safe_harbor: full
-  domains:
-  - 4njbets.com
-  - 4njbets.us.betfair.com
-  - com.fanduel.android.self
-  - com.fanduel.casino
-  - com.fanduel.racing
-  - com.fanduel.sportsbook
-  - fanduel.com
-  - inf.fndlsb.net
-  - login-4ngbets.us.betfair.com
-  - login-4njbets.us.betfair.com
-  - mgmt.fndlsb.net
-  - prd.fndlsb.net
-  - tvg.com
 - company: Fannie Mae
   url: https://www.fanniemae.com/about-us/reporting-technology-vulnerability
   contact: https://www.fanniemae.com/form/main-contact-form?recipient=notify_security
@@ -7823,18 +7771,6 @@ companies:
   max_payout: 1500.0
   domains:
   - marketplace.atlassian.com
-- company: Fing Bug Bounty Program
-  url: https://www.intigriti.com/programs/lansweeper/fing/detail
-  handle: fing
-  contact: https://www.intigriti.com/programs/lansweeper/fing/detail
-  rewards:
-  - '*bounty'
-  max_payout: 3500.0
-  min_payout: 50.0
-  currency: EUR
-  domains:
-  - app.fing.com
-  - service.fing.com
 - company: Finleap Connect
   url: https://connect.finleap.com/responsible-disclosure-statement/
   contact: mailto:responsibledisclosure-connect@finleap.com
@@ -7959,6 +7895,7 @@ companies:
   - 1edcu.originate.fiservapps.com
   - 1firstbank-admin.originate.fiservapps.com
   - 1firstbank-p2.onlinebank.com
+  - 1firstbank.onlinebank.com
   - 1firstbank.originate.fiservapps.com
   - 1fsb-admin.originate.fiservapps.com
   - 1fsb.originate.fiservapps.com
@@ -7969,7 +7906,6 @@ companies:
   - 1nbcarlyle.originate.fiservapps.com
   - 1star.businesstrack.com
   - 1stbankseaisle-p2.onlinebank.com
-  - 1stbergen-dc.cert.fec-dc.fiservapps.com
 - company: Fitbit
   url: https://bugcrowd.com/fitbit
   contact: https://bugcrowd.com/fitbit/report
@@ -8823,14 +8759,14 @@ companies:
   handle: gocardless_bbp
   contact: mailto:vuln-disc@gocardless.com
   rewards: []
-- company: Gogo VDP
-  url: http://gogoair.com
-  handle: gogo_vdp
-  contact: https://hackerone.com/gogo_vdp
+- company: GoCD
+  url: https://github.com/gocd/gocd
+  handle: gocd
+  contact: https://hackerone.com/gocd
   rewards: []
   managed: false
   domains:
-  - gogogenius.stage.gogoair.cloud
+  - gocd.org
 - company: GoGoPool
   url: https://immunefi.com/bug-bounty/gogopool/
   contact: https://immunefi.com/bug-bounty/gogopool/
@@ -10657,38 +10593,6 @@ companies:
   contact: https://hackerone.com/ips
   rewards: []
   managed: false
-- company: ION Group
-  url: https://iongroup.com/
-  handle: ion
-  contact: https://hackerone.com/ion
-  rewards: []
-  managed: true
-  domains:
-  - 7apivoexm4xn.wpeproxy.com
-  - a2-access.com
-  - activistmonitor.com
-  - acuris.com
-  - acuriscybercheck.com
-  - acurisdatasolutions.com
-  - acurisriskintelligence.com
-  - acurisstudios.com
-  - advisoryexplorer.com
-  - africapecongress.com
-  - ai-u.spaziodati.eu
-  - ai.spaziodati.eu
-  - alerigb.com
-  - alerigb.net
-  - alerigb.us
-  - aleriglobal.com
-  - aleriglobalbanking.com
-  - aleriglobalbanking.net
-  - aleriglobalbanking.us
-  - alerts.spaziodati.eu
-  - algosys.com
-  - algowealthreport.spaziodati.eu
-  - allegro-dev.com
-  - allegro-learning.com
-  - allegrodev.com
 - company: IOTA
   url: https://bugcrowd.com/iota
   contact: https://bugcrowd.com/iota/report
@@ -11441,15 +11345,7 @@ companies:
   url: https://www.klarna.com/responsible-disclosure/
   handle: klarna
   contact: mailto:responsible-disclosure@klarna.com
-  rewards:
-  - '*bounty'
-  managed: true
-  domains:
-  - app.klarna.com
-  - klarna.com
-  - klarna.net
-  - klarnacdn.net
-  - pricerunner.com
+  rewards: []
 - company: Klaviyo Managed Bug Bounty
   url: https://bugcrowd.com/engagements/klaviyo-og
   contact: https://bugcrowd.com/engagements/klaviyo-og
@@ -11922,10 +11818,6 @@ companies:
   managed: true
   safe_harbor: full
   max_payout: 7500.0
-  domains:
-  - hq.breadcrumb.com
-  - manager.trial.lsk.lightspeed.app
-  - mylightspeed.app
 - company: Lightspeed Retail
   url: https://bugcrowd.com/engagements/lightspeed-retail
   contact: https://bugcrowd.com/engagements/lightspeed-retail
@@ -11934,13 +11826,6 @@ companies:
   managed: true
   safe_harbor: full
   max_payout: 7500.0
-  domains:
-  - app.ecwid.com
-  - apps.apple.com
-  - developers.retail.lightspeed.app
-  - payment-connectors.vendhq.com
-  - play.google.com
-  - store.retail.lightspeed.app
 - company: limawi.io
   url: https://blog.limawi.io/en/security-vulnerability-reporting-policy/
   contact: https://limawi.io/en/contact/dpo
@@ -13553,6 +13438,19 @@ companies:
   contact: https://hackerone.com/monolith
   rewards:
   - '*bounty'
+- company: Monzo Public Bug Bounty Program
+  url: https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail
+  handle: monzopublicbugbountyprogram
+  contact: https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail
+  rewards:
+  - '*bounty'
+  max_payout: 12500.0
+  min_payout: 50.0
+  currency: GBP
+  domains:
+  - co.uk.getmondo
+  - monzo.com
+  - prod-ffs.io
 - company: Moodle
   url: https://docs.moodle.org/dev/Moodle_security_procedures
   contact: mailto:security@moodle.org
@@ -14351,15 +14249,7 @@ companies:
   rewards:
   - '*bounty'
   safe_harbor: full
-  max_payout: 2500.0
-  min_payout: 50.0
   currency: EUR
-  domains:
-  - be.nexuzhealth.mobile.cpv
-  - be.nexuzhealth.mobile.kws
-  - be.nexuzhealth.mobile.mynexuz
-  - liquidfiles.nexuzhealth.com
-  - mynexuz.be
 - company: Nexuzhealth Web PACS
   url: https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail
   handle: nexuzhealthwebpacs
@@ -14884,15 +14774,6 @@ companies:
   rewards:
   - '*bounty'
   - '*recognition'
-  managed: false
-  domains:
-  - api.omise.co
-  - dashboard.omise.co
-  - github.com
-  - offsite.omise.co
-  - omise.co
-  - opn.ooo
-  - vault.omise.co
 - company: Omnicell
   url: http://omnicell.com
   handle: omnicell
@@ -15297,32 +15178,6 @@ companies:
   managed: true
   safe_harbor: full
   max_payout: 5000.0
-  domains:
-  - ddosportal.optus.com.au
-  - dns0.optus.net.au
-  - dns1.optus.net.au
-  - gateway.optus.com.au
-  - naasapi.optus.com.au
-  - ns1.optusnet.com.au
-  - ns2.optusnet.com.au
-  - oes.optusnet.com.au
-  - ogws.optusnet.com.au
-  - optus.com.au
-  - optus.my.site.com
-  - ras1.optus.com.au
-  - speedtest-blacktown.optusnet.com.au
-  - speedtest-brisbane.optusnet.com.au
-  - speedtest-broome.optusnet.com.au
-  - speedtest-eastburwood.optusnet.com.au
-  - speedtest-geelong.optusnet.com.au
-  - speedtest-goldcoast.optusnet.com.au
-  - speedtest-hobart.optusnet.com.au
-  - speedtest-melbourne.optusnet.com.au
-  - speedtest-newcastle.optusnet.com.au
-  - speedtest-perth.optusnet.com.au
-  - speedtest-rockingham.optusnet.com.au
-  - speedtest-sydney.optusnet.com.au
-  - speedtest-townsville.optusnet.com.au
 - company: Opus Guard Marketplace Managed Bug Bounty Engagement
   url: https://bugcrowd.com/engagements/opus-guard-market
   contact: https://bugcrowd.com/engagements/opus-guard-market
@@ -15492,22 +15347,6 @@ companies:
   domains:
   - atlassian.ost-consulting.be
   - marketplace.atlassian.com
-- company: OTTO.DE Bug Bounty
-  url: https://yeswehack.com/programs/otto-de-bug-bounty
-  contact: https://yeswehack.com/programs/otto-de-bug-bounty
-  rewards:
-  - '*bounty'
-  max_payout: 2500.0
-  domains:
-  - apps.apple.com
-  - lascana.de
-  - mmp.otto.de
-  - orbidder.otto.de
-  - otto.de
-  - play.google.com
-  - retail-api.otto.de
-  - supplier-connect.otto.de
-  - teleoptiprd.otto.de
 - company: OURA Vulnerability Disclosure Program
   url: https://www.intigriti.com/programs/ourahealthoy/ouravulnerabilitydisclosureprogram/detail
   handle: ouravulnerabilitydisclosureprogram
@@ -15765,19 +15604,6 @@ companies:
   contact: https://hackerone.com/parrot_sec
   rewards:
   - '*recognition'
-- company: Partena Professional VDP
-  url: https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail
-  handle: partenaprofessionalvdp
-  contact: https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail
-  rewards: []
-  currency: EUR
-  domains:
-  - brightstaffing.be
-  - easypay-group.com
-  - infino.be
-  - minggo.io
-  - parentia.be
-  - partena-professional.be
 - company: Particle
   url: https://www.particle.io/legal/responsible-disclosure/
   contact: mailto:security@particle.io
@@ -15983,18 +15809,6 @@ companies:
   url: https://people.ai/security/reporting/
   contact: https://people.ai/security/reporting/
   rewards: []
-- company: PeopleCert VDP
-  url: https://www.intigriti.com/programs/peoplecert/peoplecert/detail
-  handle: peoplecert
-  contact: https://www.intigriti.com/programs/peoplecert/peoplecert/detail
-  rewards: []
-  currency: EUR
-  domains:
-  - atv.peoplecert.org
-  - hstconboarding.peoplecert.org
-  - languagecert.org
-  - peoplecert.org
-  - selt.languagecert.org
 - company: Pepperfry
   url: https://www.pepperfry.com/whitehat.html
   contact: mailto:security@pepperfry.com
@@ -16056,27 +15870,6 @@ companies:
   rewards:
   - '*bounty'
   safe_harbor: full
-- company: Personio
-  url: https://www.intigriti.com/programs/personio/personio/detail
-  handle: personio
-  contact: https://www.intigriti.com/programs/personio/personio/detail
-  rewards:
-  - '*bounty'
-  max_payout: 5000.0
-  min_payout: 50.0
-  currency: EUR
-  domains:
-  - api.personio-dev.com
-  - api.personio.com
-  - app.personio-dev.com
-  - app.personio.com
-  - community.personio.com
-  - hug.personio.com
-  - personio-internal.de
-  - personio.com
-  - personio.de
-  - personio.tools
-  - personiowhistleblowing.com
 - company: Pexels
   url: https://bugcrowd.com/pexels
   contact: https://bugcrowd.com/pexels
@@ -17141,7 +16934,7 @@ companies:
   handle: r3
   contact: https://hackerone.com/r3
   rewards: []
-  managed: false
+  managed: true
 - company: Rabobank
   url: https://hackerone.com/rabobank
   contact: https://hackerone.com/rabobank
@@ -18211,20 +18004,6 @@ companies:
   url: https://www.salestrail.io/vulnerability
   contact: mailto:support@liid.com
   rewards: []
-- company: Salto Home Solutions
-  url: https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail
-  handle: saltohomesolutions
-  contact: https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail
-  rewards:
-  - '*bounty'
-  max_payout: 2000.0
-  min_payout: 5.0
-  currency: EUR
-  domains:
-  - api.danalock.com
-  - danalock.com
-  - staging.airbnb.danalock.com
-  - staging.api.danalock.com
 - company: Salto Vulnerability Disclosure
   url: https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail
   handle: saltovulnerabilitydisclosure
@@ -18962,15 +18741,6 @@ companies:
   url: https://www.simplybusiness.com/responsible-disclosure/
   contact: mailto:bugreports@simplybusiness.co.uk
   rewards: []
-- company: SimScale
-  url: https://www.intigriti.com/programs/simscale/simscale/detail
-  handle: simscale
-  contact: https://www.intigriti.com/programs/simscale/simscale/detail
-  rewards:
-  - '*bounty'
-  max_payout: 6000.0
-  min_payout: 250.0
-  currency: EUR
 - company: SingleStore
   url: http://singlestore.com
   handle: singlestore
@@ -19032,6 +18802,14 @@ companies:
   contact: mailto:security@skipr.co.
   rewards:
   - '*recognition'
+- company: SKIN.CLUB
+  url: https://bugcrowd.com/engagements/skinclub-public
+  contact: https://bugcrowd.com/engagements/skinclub-public
+  rewards:
+  - '*bounty'
+  managed: true
+  safe_harbor: full
+  max_payout: 3000.0
 - company: Skoodat
   url: https://www.skoodat.com/security
   contact: mailto:security@skoodat.com
@@ -19110,25 +18888,6 @@ companies:
   rewards:
   - '*bounty'
   - '*recognition'
-  managed: false
-  domains:
-  - api.slack.com
-  - app.slack.com
-  - apps.apple.com
-  - com.slack
-  - com.slack.slackmdm
-  - com.tinyspeck.chatlyio
-  - edgeapi.slack.com
-  - github.com
-  - quip.com
-  - salesforce.quip.com
-  - slack-imgs.com
-  - slack-redir.net
-  - slack-status.com
-  - slack.com
-  - slackatwork.com
-  - slackb.com
-  - spaces.pm
 - company: Small Business Administration
   url: https://www.sba.gov/vulnerability-disclosure-policy
   contact: mailto:CISO@sba.gov
@@ -19614,13 +19373,7 @@ companies:
   handle: sqillscorporatewebsite
   contact: mailto:responsibledisclosure@sqills.com
   rewards:
-  - '*bounty'
   - '*recognition'
-  max_payout: 2500.0
-  currency: EUR
-  domains:
-  - sqills.com
-  - sqills.team
 - company: sqreen.io
   url: https://www.sqreen.com/security
   contact: mailto:security@sqreen.com
@@ -20525,19 +20278,6 @@ companies:
   contact: https://www.teamsnap.com/responsible-disclosure-policy
   rewards: []
   safe_harbor: partial
-- company: TeamViewer - Bounty Program
-  url: https://yeswehack.com/programs/teamviewer-bounty-program
-  contact: https://yeswehack.com/programs/teamviewer-bounty-program
-  rewards:
-  - '*bounty'
-  max_payout: 10000.0
-  domains:
-  - account.teamviewer.com
-  - apps.apple.com
-  - login.teamviewer.com
-  - play.google.com
-  - teamviewer.com
-  - web.teamviewer.com
 - company: TechGig
   url: https://www.techgig.com/bugbounty
   contact: https://www.techgig.com/bugbounty#security-issue
@@ -21144,35 +20884,6 @@ companies:
   contact: https://bounty.tokopedia.net/rules
   rewards:
   - '*bounty'
-- company: Tomorrowland
-  url: https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail
-  handle: tomorrowland
-  contact: https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail
-  rewards:
-  - '*bounty'
-  max_payout: 2500.0
-  currency: EUR
-  domains:
-  - belgium.tomorrowland.com
-  - brasil-store.tomorrowland.com
-  - brasil.tomorrowland.com
-  - cas.tomorrowland.com
-  - com.tomorrowland.oneworldradio
-  - components.stag.tomorrowland.com
-  - components.tomorrowland.com
-  - globaljourney.tomorrowland.com
-  - my.tomorrowland.com
-  - sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com
-  - stag.tomorrowland.com
-  - stag.weareone.world
-  - store.tomorrowland.com
-  - tlbe.prod.tomorrowland.com
-  - tlbr.prod.tomorrowland.com
-  - tlfr.prod.tomorrowland.com
-  - tomorrowland.com
-  - weareone.world
-  - winter.tomorrowland.com
-  - winterpackages.tomorrowland.com
 - company: TomTom
   url: https://hackerone.com/tomtom
   handle: tomtom
@@ -21844,11 +21555,6 @@ companies:
   rewards:
   - '*bounty'
   - '*recognition'
-  managed: true
-  domains:
-  - uber.com
-  - ubereats.com
-  - uberinternal.com
 - company: Ubiquiti
   url: https://ui.com
   handle: ui
@@ -22065,17 +21771,6 @@ companies:
   contact: mailto:security@unisynvoting.com
   rewards: []
   safe_harbor: partial
-- company: Unisys Managed Bug Bounty Engagement
-  url: https://bugcrowd.com/engagements/unisys-mbb-og
-  contact: https://bugcrowd.com/engagements/unisys-mbb-og
-  rewards:
-  - '*bounty'
-  managed: true
-  safe_harbor: full
-  max_payout: 4500.0
-  domains:
-  - unifysquare.com
-  - unisys.com
 - company: United Airlines
   url: https://www.united.com/web/en-US/content/contact/bugbounty.aspx
   contact: mailto:bugbounty@united.com
@@ -22164,14 +21859,6 @@ companies:
   contact: mailto:abuse@leidenuniv.nl
   rewards: []
   safe_harbor: partial
-- company: University of Basel VDP
-  url: https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail
-  handle: universityofbaselvdp
-  contact: https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail
-  rewards: []
-  currency: EUR
-  domains:
-  - unibas.ch
 - company: University of Twente
   url: https://www.utwente.nl/en/cyber-safety/responsible/
   contact: mailto:responsible-disclosure@utwente.nl
@@ -22652,12 +22339,14 @@ companies:
   - docswallet.com
   - equatorialguinea-evisa.com
   - evisa.gov.mz
+  - expocitydubaivfs.com
   - indonesiavoa.vfsevisa.id
   - mohesr.vfsglobal.com
   - onevasco.com
   - online.srilankaevisa.lk
   - phlonline.vfsevisa.cn
   - phlportal.vfsevisa.cn
+  - qatarvisacenter.com
   - uketa.vfsglobal.com
   - vc.tasheer.com
   - vfs.mioot.com
@@ -22668,8 +22357,6 @@ companies:
   - vfsforms.mioot.com
   - vfsglobal.by
   - vfsglobalcustomerexperience.com
-  - vfsvisaonline.com
-  - visaforkorea-sl.com
 - company: VGZ
   url: https://app.zerocopter.com/nl/cvd/bda542d5-c421-49f8-8e9c-5e70f5525673
   contact: https://app.zerocopter.com/nl/cvd/bda542d5-c421-49f8-8e9c-5e70f5525673
@@ -23038,17 +22725,8 @@ companies:
   url: https://www.vrt.be/en/responsible-disclosure-policy-english-version/
   handle: vrtnv
   contact: mailto:InfoSec@vrt.be
-  rewards:
-  - '*bounty'
+  rewards: []
   safe_harbor: full
-  max_payout: 2000.0
-  min_payout: 100.0
-  currency: EUR
-  domains:
-  - player.vrt.be
-  - profiel.vrt.be
-  - sporza.be
-  - vrt.be
 - company: VTM GO
   url: https://www.intigriti.com/programs/dpgm/vtmgo/detail
   handle: vtmgo
@@ -23246,10 +22924,10 @@ companies:
   contact: https://hackerone.com/weblate
   rewards:
   - '*recognition'
-  managed: false
-  domains:
-  - github.com
-  - hosted.weblate.org
+- company: weblate.org
+  url: https://docs.weblate.org/en/latest/contributing/issues.html#security
+  contact: https://hackerone.com/weblate
+  rewards: []
 - company: webmethod.nl
   url: https://www.webmethod.nl/juridisch/responsible-disclosure
   contact: mailto:security-external@webmethod.nl
@@ -23925,39 +23603,6 @@ companies:
   url: https://www.zdrojak.cz/redakce/podminky-uzivani
   contact: https://www.zdrojak.cz/redakce/kontakt/
   rewards: []
-- company: Zebra VDP
-  url: http://zebra.com
-  handle: zebra_vdp
-  contact: https://hackerone.com/zebra_vdp
-  rewards:
-  - '*swag'
-  managed: true
-  domains:
-  - antuit.ai
-  - api.zillin.io
-  - artifactory-us.zebra.com
-  - bankofamerica.reflexisinc.com
-  - cortexica.com
-  - cto-si.zebra.com
-  - cvsltc.reflexisinc.com
-  - deutsch.zebra.com
-  - devicetracker-released-internal-demo.firebaseapp.com
-  - dnacloud.zebra.com
-  - elotouch.com
-  - espana.zebra.com
-  - espanol.zebra.com
-  - essmartpackd.zebra.engineering
-  - francais.zebra.com
-  - greece.zebra.com
-  - hartsystems.com
-  - italiano.zebra.com
-  - japanese.zebra.com
-  - jpmc.reflexisinc.com
-  - knlbobs.reflexisinc.com
-  - mcduk.reflexisinc.co.uk
-  - norsk.zebra.com
-  - polski.zebra.com
-  - portal.uvtrace.com
 - company: ZECIBLE PUBLIC BUG BOUNTY PROGRAM
   url: https://yeswehack.com/programs/zecible-public-bug-bounty-program
   contact: https://yeswehack.com/programs/zecible-public-bug-bounty-program
