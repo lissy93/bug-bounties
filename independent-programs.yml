@@ -2018,6 +2018,44 @@ companies:
   max_payout: 500
   currency: USD
 
+- company: gladia.io
+  url: https://www.gladia.io/bug-bounty
+  contact: mailto:security@gladia.io
+  rewards:
+  - '*bounty'
+  - '*recognition'
+  program_type: bounty
+  status: active
+  safe_harbor: full
+  allows_disclosure: true
+  description: |-
+    Gladia processes audio for enterprises - sales calls, medical consultations, customer support, and voice agents. That data is often sensitive, sometimes regulated, and always someone else's. We're SOC 2 and ISO 27001 certified, independently audited for HIPAA compliance, and GDPR compliant, because our customers can't afford a breach.
+
+    No internal team catches everything - our API surface is large and constantly evolving. We run this program because we'd rather hear about a vulnerability from a
+  out_of_scope:
+  - 'Legacy domains api.gladia.io and app.gladia.io: any submission made after December 4, 2026 is out of scope and will not be rewarded'
+  - All other *.gladia.io subdomains
+  - Third-party services (Intercom, Stripe dashboard, Google Workspace)
+  - Social engineering or phishing attacks on staff
+  - Physical security
+  - Denial of Service (DoS/DDoS)
+  - Assets not owned or operated by Gladia
+  - Vulnerabilities requiring physical access
+  - Reports from automated scanners without manual validation
+  domains:
+  - In-scope assets
+  - "Asset\tPriority"
+  - "eu.api.gladia.io, us.api.gladia.io\tHighest"
+  - "eu.app.gladia.io, us.app.gladia.io\tHigh"
+  - "Official SDKs (npm, PyPI)\tMedium"
+  - "gladia.io\tLow"
+  max_payout: 2000
+  payout_table:
+    critical: 2000
+    high: 1000
+    medium: 250
+    low: 47
+
 - company: Glia
   url: https://www.glia.com/security-bounty
   contact: mailto:bounty-hunters@glia.atlassian.net
