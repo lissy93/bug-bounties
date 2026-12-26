@@ -4970,6 +4970,36 @@ companies:
   - Account or user enumeration
   hall_of_fame_url: https://www.skribble.com/security/acknowledgements
 
+- company: Smarfle
+  url: https://www.smarfle.com/about/security
+  contact: mailto:founder@smarfle.com
+  program_type: vdp
+  status: active
+  safe_harbor: partial
+  preferred_languages: English
+  requires_account: true
+  response_sla_days: 5
+  description: Smarfle is field service software for home service businesses. Test with
+    your own free trial account and made-up data. No paid rewards.
+  excluded_methods:
+  - dos
+  - social_engineering
+  - phishing
+  - physical_access
+  - automated_scanning
+  out_of_scope:
+  - Websites, booking pages and phone numbers of businesses that use Smarfle
+  - Third-party services such as Stripe, Twilio and Google
+  domains:
+  - www.smarfle.com
+  scope:
+  - target: www.smarfle.com
+    type: web
+  - target: Smarfle public API
+    type: api
+  - target: Smarfle for Android and iPhone
+    type: mobile
+
 - company: SnapDeploy
   url: https://snapdeploy.dev/blog/bug-bounty-rewards-report-issues
   contact: mailto:contact@snapdeploy.dev
