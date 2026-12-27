@@ -2705,6 +2705,51 @@ companies:
   - juicebox.ai
   - chat.juicebox.work
 
+- company: Kagi
+  url: https://help.kagi.com/kagi/privacy/bug-bounty-program.html
+  contact: mailto:security@kagi.com
+  rewards:
+  - '*bounty'
+  program_type: bounty
+  status: active
+  safe_harbor: full
+  preferred_languages: English
+  description: Kagi pays for security bugs, from $50 for a low severity one up to $1,000 for a high. Email security@kagi.com in plain text, with steps to reproduce and a screenshot, recording or GIF. Test by hand on your own Kagi account, as automated scanners aren't allowed. Only the first report of a bug gets paid, in US dollars by PayPal, Wise or bank transfer once it's fixed. Past payouts cover Kagi Search, Assistant, Translate and the Orion browser.
+  excluded_methods:
+  - dos
+  - social_engineering
+  - physical_access
+  - automated_scanning
+  out_of_scope:
+  - DoS/DDoS attacks
+  - Brute force attempts
+  - Rate limiting issues
+  - Social engineering
+  - Physical security
+  - Self-XSS
+  - Scanner-generated reports
+  - Third-party vulnerabilities
+  - Password complexity issues
+  - DNS configuration issues and missing non-mandatory DNS records
+  - Non-exploitable issues
+  - Clickjacking without impact
+  - CSRF on public actions
+  - Version number and path disclosure
+  - Missing 2FA implementation
+  - Security header issues
+  - Known vulnerabilities in third-party or open-source components that were already public or fixed upstream
+  min_payout: 50
+  max_payout: 1000
+  currency: USD
+  payout_table:
+    high: 1000
+    medium: 500
+    low: 100
+  response_sla_days: 2
+  legal_terms_url: https://help.kagi.com/kagi/privacy/safe-harbor.html
+  hall_of_fame_url: https://help.kagi.com/kagi/privacy/bug-bounty-program.html#rewards
+  requires_account: true
+
 - company: Kahoot!
   url: https://kahoot.com/disclosure-policy.txt
   contact: mailto:security@kahoot.com
