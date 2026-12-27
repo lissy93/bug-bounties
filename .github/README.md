@@ -949,6 +949,7 @@
 <details open><summary><h4>K</h4></summary>
 
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [K15t](https://bugcrowd.com/engagements/k15t) 💰
+- <img src='https://icon.horse/icon/help.kagi.com' width='16'/> [Kagi](https://help.kagi.com/kagi/privacy/bug-bounty-program.html) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Kaleido](https://bugcrowd.com/kaleido) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Kamino](https://immunefi.com/bug-bounty/kamino/) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Kantega SSO](https://bugcrowd.com/engagements/kantega) 💰
