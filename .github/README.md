@@ -693,6 +693,7 @@
 - <img src='https://icon.horse/icon/www.theforage.com' width='16'/> [Forage](https://www.theforage.com/security/disclosure) 🏅
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [Ford](https://hackerone.com/ford) 💰 🏅 🎁
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [ForeScout Technologies](https://hackerone.com/forescout_technologies) 💰 🏅
+- <img src='https://icon.horse/icon/foresightconvergentlabs.com' width='16'/> [Foresight Convergent Labs](https://foresightconvergentlabs.com/bug-bounty) 💰 🏅
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [FormAssembly](https://hackerone.com/formassembly) 🏅 🎁
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Forta Network](https://immunefi.com/bug-bounty/forta/) 💰
 - <img src='https://icon.horse/icon/foundation.xyz' width='16'/> [foundation.xyz](https://foundation.xyz/responsible-disclosure/) 💰
