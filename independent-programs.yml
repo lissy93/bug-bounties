@@ -1891,6 +1891,53 @@ companies:
   - '*.fluxerstatic.com'
   - '*.fluxer.media'
 
+- company: Foresight Convergent Labs
+  url: https://foresightconvergentlabs.com/bug-bounty
+  contact: mailto:admin@foresightconvergentlabs.com
+  rewards:
+  - '*bounty'
+  - '*recognition'
+  program_type: bounty
+  status: paused
+  safe_harbor: full
+  allows_disclosure: true
+  preferred_languages: English
+  description: Covers the Foresight Convergent Labs website, account area, support agent, checkout APIs and free security checkers. Bounties are set in USD and paid in Monero (XMR) to the first valid report of an issue, while informational findings get credit only. The program has been paused since 22 December 2026, so new reports are not accepted or paid until it resumes.
+  excluded_methods:
+  - dos
+  - social_engineering
+  - phishing
+  - physical_access
+  out_of_scope:
+  - tickets.foresightconvergentlabs.com
+  - FCL Keyboard app
+  - Third-party services used by FCL
+  - Attacks on personal accounts or devices
+  - Automated scanning at a rate that degrades the service
+  - Self-XSS
+  - Missing best-practice headers with no exploitable impact
+  - Clickjacking on pages with no sensitive action
+  - SPF or DMARC observations with no demonstrated spoofing
+  - Version or banner disclosure alone
+  domains:
+  - foresightconvergentlabs.com
+  - www.foresightconvergentlabs.com
+  - account.foresightconvergentlabs.com
+  - agent.foresightconvergentlabs.com
+  - support.foresightconvergentlabs.com
+  min_payout: 3
+  max_payout: 200
+  currency: USD
+  payout_table:
+    critical: 200
+    high: 75
+    medium: 25
+    low: 10
+  response_sla_days: 3
+  disclosure_timeline_days: 90
+  testing_policy_url: https://foresightconvergentlabs.com/bug-bounty
+  requires_account: false
+
 - company: forexfactory.com
   url: https://www.forexfactory.com/bug-bounty
   rewards:
