@@ -669,7 +669,7 @@ companies:
   contact: https://www.intigriti.com/programs/aikido/aikido/detail
   rewards:
   - '*bounty'
-  max_payout: 3000.0
+  max_payout: 8000.0
   currency: EUR
   domains:
   - app.aikido.dev
@@ -852,6 +852,12 @@ companies:
   rewards:
   - '*bounty'
   - '*recognition'
+  managed: false
+  domains:
+  - algolia.com
+  - algolia.net
+  - algolianet.com
+  - dashboard.algolia.com
 - company: Algorand
   url: https://bugcrowd.com/algorand
   contact: https://bugcrowd.com/algorand/report
@@ -1041,6 +1047,15 @@ companies:
   - aura-mena-uat.alshaya.com
   - aura-mena.com
   - babelkwt.com
+- company: Altera
+  url: https://www.intigriti.com/programs/altera/altera/detail
+  handle: altera
+  contact: https://www.intigriti.com/programs/altera/altera/detail
+  rewards:
+  - '*bounty'
+  max_payout: 4000.0
+  min_payout: 500.0
+  currency: USD
 - company: Altervista
   url: https://en.altervista.org/feedback.php?who=feedback
   contact: https://en.altervista.org/feedback.php?who=feedback
@@ -1499,11 +1514,7 @@ companies:
   url: https://developer.arm.com/support/arm-security-updates/report-security-vulnerabilities
   handle: arm
   contact: mailto:arm-security@arm.com
-  rewards:
-  - '*bounty'
-  max_payout: 20000.0
-  min_payout: 500.0
-  currency: USD
+  rewards: []
 - company: ARM mBed
   url: https://tls.mbed.org/c-library-bug-bounty-program
   contact: mailto:Support.mbedtls@arm.com
@@ -2248,6 +2259,7 @@ companies:
   - hey.com
   - hey.exe
   - launchpad.37signals.com
+  - mcp.basecamp.com
   - world.hey.com
 - company: BASF
   url: https://www.basf.com/global/en/legal/responsible-disclosure-statement.html
@@ -2586,10 +2598,6 @@ companies:
   rewards:
   - '*bounty'
   - '*swag'
-  managed: true
-  domains:
-  - bitmex.com
-  - testnet.bitmex.com
 - company: Bitpanda Ongoing Bug Bounty
   url: https://bugcrowd.com/engagements/bitpanda-og-bb
   contact: https://bugcrowd.com/engagements/bitpanda-og-bb
@@ -3054,19 +3062,6 @@ companies:
   url: https://www.bostonscientific.com/en-US/customer-service/product-security/responsible-disclosure.html
   contact: mailto:product.security@bsci.com
   rewards: []
-- company: BoursoBank Bug Bounty Program
-  url: https://yeswehack.com/programs/boursobank-bug-bounty-program
-  contact: https://yeswehack.com/programs/boursobank-bug-bounty-program
-  rewards:
-  - '*bounty'
-  max_payout: 3000.0
-  domains:
-  - api.boursobank.com
-  - apps.apple.com
-  - boursobank.com
-  - clients.boursobank.com
-  - play.google.com
-  - tradingboard.boursobank.com
 - company: Box
   url: https://www.box.com/about-us/security/
   handle: box_private
@@ -6345,12 +6340,6 @@ companies:
   contact: https://app.intigriti.com/programs/dpgm/dpgmedia/detail
   rewards:
   - '*bounty'
-  max_payout: 500.0
-  min_payout: 25.0
-  currency: EUR
-  domains:
-  - dpgmedia.be
-  - dpgmedia.nl
 - company: DRACOON
   url: https://security.dracoon.com
   contact: https://yeswehack.com/programs/dracoon-bug-bounty-program
@@ -6425,7 +6414,7 @@ companies:
   contact: https://www.intigriti.com/programs/dstny/dstnybugbounty/detail
   rewards:
   - '*bounty'
-  max_payout: 270.0
+  max_payout: 190.0
   currency: EUR
   domains:
   - docs.google.com
@@ -7665,10 +7654,6 @@ companies:
   contact: https://hackerone.com/fetlife
   rewards:
   - '*bounty'
-  managed: false
-  domains:
-  - fetlife.com
-  - fetlifemail.com
 - company: FFmpeg
   url: https://www.ffmpeg.org/security.html
   contact: mailto:ffmpeg-security@ffmpeg.org
@@ -9400,31 +9385,6 @@ companies:
   url: https://gizlilik-ilkeleri.hesaplama.net/
   contact: https://iletisim.hesaplama.net/
   rewards: []
-- company: Het Laatste Nieuws
-  url: https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail
-  handle: hetlaatstenieuws
-  contact: https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail
-  rewards:
-  - '*bounty'
-  max_payout: 2200.0
-  min_payout: 25.0
-  currency: EUR
-  domains:
-  - hln.be
-  - myaccount.hln.be
-- company: Het Parool
-  url: https://www.intigriti.com/programs/dpgm/hetparool/detail
-  handle: hetparool
-  contact: https://www.intigriti.com/programs/dpgm/hetparool/detail
-  rewards:
-  - '*bounty'
-  max_payout: 2200.0
-  min_payout: 25.0
-  currency: EUR
-  domains:
-  - myaccount.parool.nl
-  - parool.nl
-  - shop.parool.nl
 - company: Hewlett Packard
   url: https://www.hpe.com/us/en/services/security-vulnerability.html
   handle: hpe_vdp
@@ -9649,7 +9609,7 @@ companies:
   handle: hotmartvdp
   contact: https://hackerone.com/hotmartvdp
   rewards: []
-  managed: true
+  managed: false
   domains:
   - buildstaging.com
 - company: Hourglass
@@ -9703,34 +9663,14 @@ companies:
   handle: hubspot
   contact: https://bugcrowd.com/hubspot/report
   rewards:
-  - '*bounty'
   - '*recognition'
-  managed: true
   safe_harbor: partial
-  domains:
-  - chatspot.ai
-  - hubspot.net
-  - hubspotemail.net
-  - hubspotpagebuilder.com
-  - hubspotpagebuilder.eu
 - company: Humble Bundle
   url: https://bugcrowd.com/humblebundle
   contact: https://bugcrowd.com/humblebundle/report
   rewards:
   - '*recognition'
   safe_harbor: partial
-- company: Humo
-  url: https://www.intigriti.com/programs/dpgm/humo/detail
-  handle: humo
-  contact: https://www.intigriti.com/programs/dpgm/humo/detail
-  rewards:
-  - '*bounty'
-  max_payout: 2200.0
-  min_payout: 25.0
-  currency: EUR
-  domains:
-  - humo.be
-  - myaccount.humo.be
 - company: Hunter.io
   url: https://hunter.io/security-bounty-program
   contact: mailto:support@hunter.io
@@ -11295,7 +11235,7 @@ companies:
   rewards:
   - '*bounty'
   - '*swag'
-  managed: true
+  managed: false
   safe_harbor: partial
   domains:
   - auth.skypicker.com
@@ -11450,19 +11390,7 @@ companies:
   url: https://krisp.ai
   handle: krisp
   contact: mailto:security@krisp.ai
-  rewards:
-  - '*bounty'
-  managed: false
-  domains:
-  - account.krisp.ai
-  - analytics.krisp.ai
-  - api.krisp.ai
-  - app.krisp.ai
-  - download.krisp.ai
-  - help-jp.krisp.ai
-  - help.krisp.ai
-  - krisp.ai
-  - resources.krisp.ai
+  rewards: []
 - company: Kroger
   url: https://www.kroger.com/.well-known/security.txt
   contact: mailto:isoc@kroger.com
@@ -11722,17 +11650,6 @@ companies:
   contact: mailto:security@lvrg.ai
   rewards: []
   safe_harbor: partial
-- company: Libelle
-  url: https://www.intigriti.com/programs/dpgm/libelle/detail
-  handle: libelle
-  contact: https://www.intigriti.com/programs/dpgm/libelle/detail
-  rewards:
-  - '*bounty'
-  max_payout: 2200.0
-  min_payout: 25.0
-  currency: EUR
-  domains:
-  - libelle.nl
 - company: Liberapay
   url: https://hackerone.com/liberapay
   contact: https://hackerone.com/liberapay
@@ -12098,17 +12015,6 @@ companies:
   contact: mailto:security@lookout.com
   rewards: []
   safe_harbor: partial
-- company: Louis Vuitton Malletier - Public Bug Bounty Program
-  url: https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program
-  contact: https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program
-  rewards:
-  - '*bounty'
-  max_payout: 3000.0
-  domains:
-  - api.louisvuitton.com
-  - appgallery.huawei.com
-  - apps.apple.com
-  - play.google.com
 - company: Lovable VDP
   url: http://lovable.dev
   handle: lovable-vdp
@@ -12466,6 +12372,9 @@ companies:
   contact: mailto:security@mariadb.org
   rewards:
   - '*recognition'
+  managed: false
+  domains:
+  - mariadb.org
 - company: mariadb.com
   url: https://mariadb.com/security
   contact: mailto:security@mariadb.com
@@ -14703,7 +14612,7 @@ companies:
   contact: https://hackerone.com/okg
   rewards:
   - '*bounty'
-  managed: true
+  managed: false
   domains:
   - github.com
   - oklink.com
@@ -15870,6 +15779,27 @@ companies:
   rewards:
   - '*bounty'
   safe_harbor: full
+- company: Personio
+  url: https://www.intigriti.com/programs/personio/personio/detail
+  handle: personio
+  contact: https://www.intigriti.com/programs/personio/personio/detail
+  rewards:
+  - '*bounty'
+  max_payout: 5000.0
+  min_payout: 50.0
+  currency: EUR
+  domains:
+  - api.personio-dev.com
+  - api.personio.com
+  - app.personio-dev.com
+  - app.personio.com
+  - community.personio.com
+  - hug.personio.com
+  - personio-internal.de
+  - personio.com
+  - personio.de
+  - personio.tools
+  - personiowhistleblowing.com
 - company: Pexels
   url: https://bugcrowd.com/pexels
   contact: https://bugcrowd.com/pexels
@@ -16433,41 +16363,6 @@ companies:
   - github.com
   - mybring.com
   - posten.no
-- company: Posti Bug Bounty
-  url: https://www.intigriti.com/programs/posti/postibugbounty/detail
-  handle: postibugbounty
-  contact: https://www.intigriti.com/programs/posti/postibugbounty/detail
-  rewards:
-  - '*bounty'
-  max_payout: 2000.0
-  min_payout: 100.0
-  currency: EUR
-  domains:
-  - admin.postikuori.posti.fi
-  - api.posti.fi
-  - api.postikuori.posti.fi
-  - auth-service.posti.fi
-  - cdn.posti.fi
-  - cms.postikuori.posti.fi
-  - connect.posti.fi
-  - console.posti.com
-  - developer.posti.com
-  - elma.elma.fi
-  - etavarasto.posti.fi
-  - fi.itella.posti.android
-  - gateway.posti.fi
-  - iam.postikuori.posti.fi
-  - iamapp.postikuori.posti.fi
-  - id.posti.fi
-  - jakelu.posti.fi
-  - kontakti.posti.fi
-  - logout.id.posti.fi
-  - mfa.posti.fi
-  - my.account.posti.fi
-  - my.smartposti.ee
-  - my.smartposti.lt
-  - my.smartposti.lv
-  - netposti.fi
 - company: Postman
   url: https://www.postman.com/security/vulnerability-reporting/
   contact: mailto:security@postman.com
@@ -16714,6 +16609,12 @@ companies:
   domains:
   - pubg.com
   - pubgesports.com
+- company: Publitas
+  url: https://www.publitas.com
+  handle: publitas
+  contact: https://hackerone.com/publitas
+  rewards: []
+  managed: false
 - company: PUMB.UA
   url: https://hackenproof.com/pumb-dot-ua
   contact: https://hackenproof.com/pumb-dot-ua
@@ -17711,10 +17612,7 @@ companies:
   url: https://www.intigriti.com/programs/rivian/rivianbugbounty/detail
   handle: rivianbugbounty
   contact: https://www.intigriti.com/programs/rivian/rivianbugbounty/detail
-  rewards:
-  - '*bounty'
-  max_payout: 5000.0
-  min_payout: 100.0
+  rewards: []
   currency: USD
   domains:
   - basecamp.rivian.com
@@ -19710,12 +19608,6 @@ companies:
   handle: streak_com
   contact: https://hackerone.com/streak_com
   rewards: []
-  managed: false
-  domains:
-  - api.streak.com
-  - mailfoogae.appspot.com
-  - streak.com
-  - streaklinks.com
 - company: strem.io
   url: https://www.stremio.com/security-policy.txt
   contact: mailto:security@stremio.com
@@ -22335,6 +22227,7 @@ companies:
   - agents.tasheer.com
   - biometservices.com
   - cicforms.mioot.com
+  - connect.tasheer.com
   - directverify.in
   - docswallet.com
   - equatorialguinea-evisa.com
@@ -22348,7 +22241,6 @@ companies:
   - phlportal.vfsevisa.cn
   - qatarvisacenter.com
   - uketa.vfsglobal.com
-  - vc.tasheer.com
   - vfs.mioot.com
   - vfsai.com
   - vfseu.mioot.com
